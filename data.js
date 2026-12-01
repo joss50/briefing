@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-01T01:10:53+01:00",
+  "updated": "2026-12-01T19:05:00+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -9,6 +9,12 @@ window.BRIEFING_DATA = {
       "allDay": true,
       "title": "Mulino: Staatsbesuch im Vereinigten Königreich",
       "note": "Dreitägiger Besuch in London ab Dienstag; Werben um Investitionen in Infrastruktur und Seeverkehr"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-01T20:45:00+01:00",
+      "title": "DFB-Pokal-Achtelfinale: Bayern – Hertha BSC",
+      "note": "Allianz Arena, Schiedsrichter Stegemann"
     },
     {
       "country": "pa",
@@ -27,29 +33,21 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-02",
-      "allDay": true,
       "title": "Kabinett zum Spritpreisdeckel",
-      "note": "Entscheidung über Reiches Entwurf (Höchstpreise ab 4. Januar), Kritik von SPD und Experten"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-03",
-      "allDay": true,
-      "title": "Glatteis-Gefahr im Südosten",
-      "note": "Laut DWD-Trend erneut gefrierender Regen in der Südosthälfte"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-04",
-      "allDay": true,
-      "title": "Bundesliga 12. Spieltag: Bayern – Paderborn",
-      "note": "Freitagsspiel; Samstag/Sonntag u. a. Schalke – Dortmund (Revierderby)"
+      "note": "Entscheidung über Reiches Entwurf; Starttermin Januar noch unklar",
+      "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-04T18:00:00+01:00",
       "title": "Handball-EM der Frauen: Deutschland – Schweden",
-      "note": "Auftaktspiel der Frauen-EM"
+      "note": "Auftaktspiel in Bratislava, ZDF"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-04T20:30:00+01:00",
+      "title": "Bundesliga 12. Spieltag: Bayern – Paderborn",
+      "note": "Freitagsspiel"
     },
     {
       "country": "pa",
@@ -59,24 +57,35 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-06T15:30:00+01:00",
+      "title": "Bundesliga: Schalke – Dortmund",
+      "note": "Revierderby, 12. Spieltag (Uhrzeit laut älterer Quelle)"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-06T18:00:00+01:00",
+      "title": "Handball-EM der Frauen: Deutschland – Serbien",
+      "note": "ARD"
+    },
+    {
+      "country": "de",
       "start": "2026-12-07",
-      "allDay": true,
       "title": "Bundestag: Sitzungswoche beginnt",
-      "note": "Anhörungen u. a. zur Neubaustrecke Frankfurt–Mannheim; Plenum 9.–11. Dezember"
+      "note": "Anhörungen u. a. zur Neubaustrecke Frankfurt–Mannheim; Plenum 9.–11. Dezember",
+      "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-08",
-      "allDay": true,
       "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten",
-      "note": "AfD-Kandidat Ulrich Siegmund (39 von 83 Sitzen), BSW will sich laut Berichten enthalten"
+      "note": "AfD-Kandidat Ulrich Siegmund (39 von 83 Sitzen), BSW will sich laut Berichten enthalten",
+      "allDay": true
     },
     {
       "country": "de",
-      "start": "2026-12-09",
-      "allDay": true,
-      "title": "Regierungsbefragung mit Bundeskanzler Merz",
-      "note": "Bundestag, Beginn der Plenarsitzung"
+      "start": "2026-12-08T18:00:00+01:00",
+      "title": "Handball-EM der Frauen: Slowakei – Deutschland",
+      "note": "ARD"
     },
     {
       "country": "pa",
@@ -87,10 +96,17 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-09",
+      "title": "Regierungsbefragung mit Bundeskanzler Merz",
+      "note": "Bundestag, Beginn der Plenarsitzung",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-10",
-      "allDay": true,
       "title": "Destatis: endgültige Inflationszahlen November",
-      "note": "Vorläufig 2,6 %"
+      "note": "Vorläufig 2,6 %; Bundestag stimmt laut Plan über Baugesetzbuch-Novelle ab",
+      "allDay": true
     },
     {
       "country": "pa",
@@ -101,10 +117,17 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-11",
+      "title": "Bundestag: Pflegeneuordnungsgesetz",
+      "note": "Verabschiedung laut Plan am 11. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-13",
-      "allDay": true,
       "title": "Hoffenheim – Bayern München",
-      "note": "Bundesliga, 13. Spieltag"
+      "note": "Bundesliga, 13. Spieltag",
+      "allDay": true
     },
     {
       "country": "pa",
@@ -713,39 +736,76 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Rentenstreit im Kanzleramt, DAX-Novemberbilanz, Inflation 2,6 %, Leverkusen schlägt BVB, Wohnheimbrand in Hannover",
+      "tagline": "Koalition einigt sich bei EEG und Netzpaket, DAX 25.559, Spritpreisdeckel vor dem Kabinett, BGH zu Impfschäden",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-11-30T19:02:12+01:00",
+      "updated": "2026-12-01T19:05:00+01:00",
       "lead": {
-        "title": "Rentenstreit hält die Koalition in Atem – Inflation sinkt auf 2,6 %",
-        "text": "Die Koalition rang am Montagabend im Kanzleramt weiter um die Rente nach 45 Beitragsjahren; Union und SPD blieben bis zuletzt uneins. Wirtschaftlich brachte der Tag eine auf 2,6 % gesunkene Inflationsrate, während der DAX den November mit 25.374 Punkten und rund 1,7 % Minus beschloss. In Hannover rettete die Feuerwehr rund 70 Menschen aus einem brennenden Studentenwohnheim."
+        "title": "Koalition einigt sich bei EEG-Novelle und Netzpaket – DAX legt zu",
+        "text": "Union und SPD verständigten sich am Dienstag auf die EEG-Novelle und das Netzpaket; die Einspeisevergütung für kleine Solaranlagen bleibt zunächst erhalten, offene Detailfragen blieben laut Berichten aber. Am Mittwoch soll das Kabinett über den Spritpreisdeckel entscheiden, im Rentenstreit gibt es weiter keine Einigung. Der DAX schloss 0,73 % im Plus bei 25.559 Punkten."
       },
       "stats": [
         {
           "label": "DAX-Schluss (Xetra)",
-          "value": "25.374",
-          "detail": "−0,27 % am Tag, November −1,7 %"
+          "value": "25.559",
+          "detail": "+0,73 % am Tag; Vortag 25.374"
         },
         {
-          "label": "Inflationsrate November",
-          "value": "2,6 %",
-          "detail": "vorläufig (Destatis); Kernrate 2,2 %, Vormonat 2,8 %"
+          "label": "Arbeitslose November",
+          "value": "2,936 Mio.",
+          "detail": "−19.000 zum Oktober, +51.000 zum Vorjahr"
         },
         {
-          "label": "DFB-Frauen in Argentinien",
-          "value": "1:2",
-          "detail": "Erste Niederlage 2026 im Testspiel in La Plata"
+          "label": "Wachstumsprognose 2027",
+          "value": "1,0 %",
+          "detail": "nach 1,3 % in diesem Jahr (dpa-AFX-Ausblick)"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "today": true,
+          "title": "Koalition einigt sich auf EEG-Novelle und Netzpaket",
+          "text": "Union und SPD haben sich laut Berichten darauf verständigt, die Einspeisevergütung für kleine Solaranlagen vorerst zu erhalten; das Gesetz soll im Januar greifen, wenn die EU zustimmt. Einzelfragen sind nach Medienberichten noch zu klären, die Grünen kritisieren die Einigung.",
+          "src": [
+            {
+              "n": "Tagesspiegel",
+              "u": "https://www.tagesspiegel.de/politik/gerade-noch-rechtzeitig-einigung-der-koalition-bei-eeg-novelle-und-netzpaket-16349387.html"
+            },
+            {
+              "n": "WirtschaftsWoche",
+              "u": "https://www.wiwo.de/politik/deutschland/energiepolitik-koalition-erzielt-einigung-bei-eeg-reform-und-netzpaket/100273855.html"
+            },
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Spritpreisdeckel: Kabinett soll morgen über Reiches Entwurf entscheiden",
+          "text": "Der Entwurf sieht werktägliche bundesweite Höchstpreise für Super E5, E10 und Diesel vor; zum Starttermin (1. oder 4. Januar) widersprechen sich die Berichte. Wirtschaftsministerin Reiche und die SPD streiten weiter über Details, Experten zweifeln an der Wirksamkeit.",
+          "src": [
+            {
+              "n": "Stuttgarter Zeitung",
+              "u": "https://www.stuttgarter-zeitung.de/wirtschaft/bundeswirtschaftsministerium-spritpreisdeckel-soll-mittwoch-vom-kabinett-beschlossen-werden-kritik-haelt-an-79800204.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101555340/drei-modellregionen-so-funktioniert-der-spritpreisdeckel-ab-januar.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-11-30",
           "title": "Rentenstreit: Koalition verhandelt am Abend im Kanzleramt weiter",
           "text": "Im Kern geht es um die abschlagsfreie Rente nach 45 Beitragsjahren; der Entwurf von Arbeitsminister Schweitzer (SPD) stößt in der Union auf Ablehnung. Ein Unions-Kompromissvorschlag, die Regelung nur für Geringverdiener zu erhalten, wies die SPD zurück.",
           "src": [
@@ -756,23 +816,6 @@ window.BRIEFING_DATA = {
             {
               "n": "dpa via ad-hoc-news",
               "u": "https://www.ad-hoc-news.de/politik/rentenreform-koalition-verhandelt-am-abend-im-kanzleramt/70569920"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-30",
-          "today": true,
-          "title": "Bundestag berät Haushaltsgesetz 2027 und Finanzplan; Kürzung bei „Demokratie leben“",
-          "text": "Laut Correctiv wurde der Etat des Programms „Demokratie leben“ um 20 Mio. € auf rund 170 Mio. € gekürzt. Der Bundestag hatte den Kernhaushalt 2027 am 27. November beschlossen.",
-          "src": [
-            {
-              "n": "Correctiv",
-              "u": "https://correctiv.org/aktuelles/afd/2026/11/30/kulturkampf-um-volk-und-land-wie-die-afd-die-zivilgesellschaft-schwaechen-will"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
             }
           ]
         },
@@ -793,58 +836,38 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-11-28",
-          "title": "Spritpreisdeckel: Kabinett soll am Mittwoch über Reiches Entwurf entscheiden",
-          "text": "Ab 4. Januar sollen werktags bundesweite Höchstpreise für Super E5, E10 und Diesel gelten. Experten nennen den Entwurf „zahnlos“, die SPD dringt auf ein Modell mit täglichem Höchstpreis.",
+          "cat": "eco",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "DAX legt zu Dezemberbeginn 0,73 % auf 25.559 Punkte zu",
+          "text": "Der DAX schloss im Xetra-Handel bei 25.558,80 Punkten (Tagesspanne 25.430–25.595). Siemens Energy führte nach einer optimistischen Studie der Bank of America mit +3,9 %.",
           "src": [
             {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/spritpreisdeckel-reiche-koalition-tanken-benzin-koalition-100.html"
+              "n": "finanzen.net",
+              "u": "https://finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-zum-handelsende-gewinne-im-dax-16096452"
             },
             {
-              "n": "Tagesspiegel",
-              "u": "https://www.tagesspiegel.de/politik/spritpreisdeckel-20-auch-reiches-neuer-entwurf-ware-wohl-weitgehend-wirkungslos-16319544.html"
+              "n": "finanzen.at/dpa-AFX",
+              "u": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813898"
             }
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-11-27",
-          "title": "Bundestag beschließt Haushalt 2027 mit 317 zu 260 Stimmen",
-          "text": "Der Kernhaushalt umfasst rund 556 Milliarden Euro; die Nettokreditaufnahme steigt laut ZDF von 98 auf 123 Milliarden Euro.",
+          "cat": "eco",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Ausblick 2027: Ökonomen erwarten 1,0 % Wachstum nach 1,3 % in diesem Jahr",
+          "text": "Laut dpa-AFX-Ausblick rechnen Sachverständigenrat und EU-Kommission mit 1,0 % Wachstum 2027; IW-Ökonom Grömling warnt vor nachlassendem Schwung der Erholung.",
           "src": [
             {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
-            },
-            {
-              "n": "Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890"
+              "n": "onvista/dpa-AFX",
+              "u": "https://www.onvista.de/news/2026/12-01-ausblick-2027-deutsche-wirtschaft-strohfeuer-oder-staerkephase-0-10-26584057"
             }
           ]
         },
         {
           "cat": "eco",
           "date": "2026-11-30",
-          "today": true,
-          "title": "DAX beendet November mit 25.374 Punkten, minus 0,27 % am Tag",
-          "text": "Der Index gab anfängliche Gewinne ab (Tagesspanne 25.360–25.619); belastet von höheren Importpreisen und schwachen Einzelhandelsumsätzen sowie Nvidia-Sorgen. Im November verlor der DAX rund 1,7 %, der MDax schloss bei 29.677 (−0,10 %).",
-          "src": [
-            {
-              "n": "finanzen.net/dpa-AFX",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094038"
-            },
-            {
-              "n": "investing.com/dpa-AFX",
-              "u": "https://de.investing.com/news/stock-market-news/roundupaktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-3790744"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-30",
-          "today": true,
           "title": "Inflationsrate sinkt im November auf 2,6 %",
           "text": "Laut Destatis (vorläufig) fielen die Verbraucherpreise gegenüber Oktober um 0,5 %; die Kerninflation liegt bei 2,2 %, Energie war 9,6 % teurer als vor einem Jahr. Endgültige Zahlen folgen am 10. Dezember.",
           "src": [
@@ -871,33 +894,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-11-27",
-          "title": "DAX schließt 0,9 % höher bei 25.441 Punkten – Wochenplus 2,6 %",
-          "text": "Gefragt waren Halbleiter-, KI- und Rüstungswerte; Rheinmetall, Infineon und Siemens Energy führten.",
-          "src": [
-            {
-              "n": "finanzen.net/dpa-AFX",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-ki-erholung-zieht-auch-dax-weiter-nach-oben-16090883"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-25",
-          "title": "BIP im dritten Quartal nur um 0,1 % gewachsen",
-          "text": "Das Statistische Bundesamt korrigierte die Erstschätzung von 0,2 % nach unten.",
-          "src": [
-            {
-              "n": "Destatis",
-              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-11-30",
-          "today": true,
           "title": "DFB-Frauen verlieren 1:2 in Argentinien – erste Niederlage 2026",
           "text": "Nüsken brachte Deutschland in La Plata in Führung (31.), Holzheier (43.) und Pereyra (57.) drehten die Partie; das DFB-Team traf zweimal Aluminium. Es war die erste Niederlage gegen Argentinien überhaupt und der erste Test unter WM-Bedingungen.",
           "src": [
@@ -968,21 +966,53 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-11-28",
-          "title": "DHB-Frauen trennen sich von Frankreich 34:34 zur EM-Generalprobe",
-          "text": "Trotz früher Roten Karte für Kapitänin Döll holte das Team ein Remis; der EM-Auftakt gegen Schweden folgt am 4. Dezember.",
+          "cat": "soc",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Wetter: ruhiges, nebliges Hochdruckwetter mit Nachtfrost",
+          "text": "Laut Vorhersage bleibt es überwiegend trocken und trüb mit Frost in der Nacht; am Sonntag (6.12.) kann es im Norden regnen, örtlich droht Glätte.",
           "src": [
             {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-deutschland-frankreich-generalprobe-100.html"
+              "n": "Proplanta/DWD",
+              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/10-tage-wettervorhersage-fuer-deutschland-01-12-2026_article1796140922.html"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-11-30",
-          "today": true,
+          "title": "BGH: Bund haftet für Corona-Impfschäden aus Arztpraxen",
+          "text": "Der Bundesgerichtshof (III ZR 101/26) sieht den Bund als richtigen Anspruchsgegner für Amtshaftungsklagen nach Impfungen in privaten Praxen auf Grundlage der Coronavirus-Impfverordnung. Der Fall geht zurück ans OLG Stuttgart; der Kläger muss Fehler und Kausalität weiter selbst beweisen.",
+          "src": [
+            {
+              "n": "Bundesgerichtshof",
+              "u": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026234.html?nn=373332"
+            },
+            {
+              "n": "LTO",
+              "u": "https://www.lto.de/recht/nachrichten/n/bgh-iii-zr-101-26-corona-impfung-amtshaftung-bund-laender"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-11-30",
+          "title": "Trier: Weihnachtsmarkt wegen Gefährdungslage geschlossen, 22-Jähriger festgenommen",
+          "text": "Die Polizei sperrte den Markt nach Hinweisen auf eine Bedrohung und nahm einen 22-jährigen Verdächtigen fest; am Dienstag gab sie die Innenstadt wieder frei. Zu Motiv und Details gibt es bislang keine gesicherten amtlichen Angaben.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html"
+            },
+            {
+              "n": "Tagesspiegel/dpa",
+              "u": "https://www.tagesspiegel.de/gesellschaft/dpa-video-im-internet-loste-gefahrdungslage-aus-polizei-nimmt-22-jahrigen-verdachtigen-nach-flucht-in-trier-fest-16346501.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-11-30",
           "title": "Hannover: Feuer in Studentenwohnheim, rund 70 Menschen gerettet",
           "text": "Laut Feuerwehr blieb der Brand auf eine Wohnung begrenzt; zwölf Menschen kamen ins Krankenhaus. Als mögliche Ursache werden Adventskerzen genannt, die Ermittlungen laufen.",
           "src": [
@@ -999,24 +1029,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-11-30",
-          "today": true,
-          "title": "Wetter: Glatteis im Südosten bis Mittag, Höchstwerte 0 bis 8 Grad",
-          "text": "Laut DWD droht in Südostbayern bis mittags gefrierender Regen, im Westen teils dichter Nebel; am Nachmittag bleibt es überwiegend trocken. Für Donnerstag wird im Südosten erneut Glatteis erwartet.",
-          "src": [
-            {
-              "n": "Proplanta/DWD",
-              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/wettervorhersage-fuer-deutschland-30-11-2026_article1796018524.html"
-            },
-            {
-              "n": "ms-aktuell",
-              "u": "https://ms-aktuell.de/welt/wetterwechsel-deutschland-29-11-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-30",
-          "today": true,
           "title": "Cyber Monday: HDE erwartet mit Black Friday 6,2 Mrd. € Umsatz",
           "text": "Verbraucherzentralen warnen vor Fake-Shops und Scheinrabatten; laut VZBV fielen 12 % der Online-Käufer binnen zwei Jahren auf einen Fake-Shop herein.",
           "src": [
@@ -1027,30 +1039,6 @@ window.BRIEFING_DATA = {
             {
               "n": "digital-magazin",
               "u": "https://digital-magazin.de/rabatte-black-week-verbraucherschuetzer-betrugsmaschen/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-29",
-          "title": "Josef Schuster bleibt Präsident des Zentralrats der Juden",
-          "text": "Schuster führt den Verband bereits seit 2014.",
-          "src": [
-            {
-              "n": "ZDFheute Newsticker",
-              "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-24",
-          "title": "BKA: Gewalt gegen Frauen und Mädchen erreicht neuen Höchststand",
-          "text": "Die Lagebilder für 2025 zählen 280.129 Betroffene häuslicher Gewalt; 292 Menschen wurden getötet, darunter 209 Frauen und Mädchen.",
-          "src": [
-            {
-              "n": "BKA",
-              "u": "https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/261124_PM_BLB_HG_GgF.html"
             }
           ]
         }
