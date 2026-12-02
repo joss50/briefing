@@ -1,20 +1,27 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-01T19:05:00+01:00",
+  "updated": "2026-12-02T01:10:33+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-01",
-      "allDay": true,
-      "title": "Mulino: Staatsbesuch im Vereinigten Königreich",
-      "note": "Dreitägiger Besuch in London ab Dienstag; Werben um Investitionen in Infrastruktur und Seeverkehr"
-    },
     {
       "country": "de",
       "start": "2026-12-01T20:45:00+01:00",
       "title": "DFB-Pokal-Achtelfinale: Bayern – Hertha BSC",
       "note": "Allianz Arena, Schiedsrichter Stegemann"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-02",
+      "title": "Kabinett zum Spritpreisdeckel",
+      "note": "Entscheidung über Reiches Entwurf; Starttermin Januar noch unklar",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-02",
+      "allDay": true,
+      "title": "Mulino: Audienz bei König Charles III.",
+      "note": "Abschluss des Londonbesuchs; Themen Bildungskooperation und Meeresschutz"
     },
     {
       "country": "pa",
@@ -31,11 +38,11 @@ window.BRIEFING_DATA = {
       "note": "Täglich 23:00–3:30 Uhr bis Mittwoch, 2. Dezember"
     },
     {
-      "country": "de",
-      "start": "2026-12-02",
-      "title": "Kabinett zum Spritpreisdeckel",
-      "note": "Entscheidung über Reiches Entwurf; Starttermin Januar noch unklar",
-      "allDay": true
+      "country": "pa",
+      "start": "2026-12-04",
+      "allDay": true,
+      "title": "Lotería: Gordito del Zodíaco (vorgezogen)",
+      "note": "Erste der drei verlegten Dezember-Ziehungen"
     },
     {
       "country": "de",
@@ -54,6 +61,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-05T18:15:00-05:00",
       "title": "LPF-Finale Apertura 2026: Plaza Amador – Árabe Unido",
       "note": "Estadio Rommel Fernández; TVMAX"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-06",
+      "allDay": true,
+      "title": "Volleyball: Centroamericano U21 (Männer) beginnt",
+      "note": "In Panamá bis 11. Dezember"
     },
     {
       "country": "de",
@@ -88,18 +102,18 @@ window.BRIEFING_DATA = {
       "note": "ARD"
     },
     {
-      "country": "pa",
-      "start": "2026-12-09",
-      "allDay": true,
-      "title": "Länderspiel Peru – Panamá in Cusco",
-      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026"
-    },
-    {
       "country": "de",
       "start": "2026-12-09",
       "title": "Regierungsbefragung mit Bundeskanzler Merz",
       "note": "Bundestag, Beginn der Plenarsitzung",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-09",
+      "allDay": true,
+      "title": "Länderspiel Peru – Panamá in Cusco",
+      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026"
     },
     {
       "country": "de",
@@ -109,18 +123,18 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-11",
-      "allDay": true,
-      "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember"
-    },
-    {
       "country": "de",
       "start": "2026-12-11",
       "title": "Bundestag: Pflegeneuordnungsgesetz",
       "note": "Verabschiedung laut Plan am 11. Dezember",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-11",
+      "allDay": true,
+      "title": "Neue Kraftstoffpreise",
+      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember"
     },
     {
       "country": "de",
@@ -142,39 +156,205 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino in London, CSS sperrt Medikamentenlieferanten, Aus für Basketballer in der WM-Quali, LPF-Finale am Samstag",
+      "tagline": "Mulino in London: Schulbau-Abkommen mit Großbritannien, Welt-Aids-Tag, LPF-Finale am Samstag",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-11-30T19:10:53-05:00",
+      "updated": "2026-12-01T19:10:33-05:00",
       "lead": {
-        "title": "Mulino in London – Werben um Investitionen in die Schifffahrt",
-        "text": "Präsident Mulino ist zu seinem dreitägigen Staatsbesuch in London eingetroffen und trifft die maritime Industrie sowie die IMO. Im Inland sperrt die CSS zwei Lieferanten wegen ausbleibender Medikamente. Sportlich ist die Basketball-Auswahl nach dem 71:82 gegen Bahamas aus der WM-Quali ausgeschieden."
+        "title": "Mulino in London: Britische Hilfe für den Schulbau",
+        "text": "Präsident Mulino unterzeichnete in London ein Abkommen zum Bau und Wiederaufbau von Schulen, vorrangig der Erdbebenschäden vom 9. Oktober. Die britische Seite sagte Unterstützung zu, Mulino bekräftigte die Neutralität des Kanals. Im Inland standen der Welt-Aids-Tag mit 1.523 Fällen und die Vorbereitung auf das LPF-Finale im Mittelpunkt."
       },
       "stats": [
         {
-          "label": "Basketball-Quali: Panamá – Bahamas",
-          "value": "71:82",
-          "detail": "Aus für WM 2027; 2 Siege, 8 Niederlagen"
+          "label": "HIV-Fälle 2026 (vorläufig)",
+          "value": "1.523",
+          "detail": "Minsa zum Welt-Aids-Tag; Panamá Metro 410"
         },
         {
           "label": "Panamakanal: Transits pro Tag",
           "value": "34",
-          "detail": "Seit 12. November, Tiefgang 15,24 m (ACP)"
+          "detail": "Neopanamax-Tiefgang 50 Fuß; letzte ACP-Anpassung 10. Nov."
         },
         {
-          "label": "PUNCH-Karten (IFARHU)",
-          "value": "8.038",
-          "detail": "Ausgabe an ausländische Erziehungsberechtigte bis 3. Dezember"
+          "label": "Stadthaushalt 2027",
+          "value": "325,9 Mio. US-$",
+          "detail": "Vom Concejo Municipal genehmigt"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "today": true,
+          "title": "London: Großbritannien sichert Panamá Unterstützung zu",
+          "text": "Nach den Gesprächen mit Präsident Mulino erklärte die britische Seite, man sei „bereit zu helfen“. Mulino bekräftigte die Neutralität des Panamakanals.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/estamos-listos-ayudar-reino-unido-expresa-su-respaldo-panama-reunion-mulino-n6100138"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Fall Blue Apple: Martinelli-Brüder wollen Prozess aussetzen",
+          "text": "Die Brüder Martinelli Linares beantragten die Aussetzung des Verfahrens; ein Richter gewährte vier weitere Monate Ermittlungszeit zu den Zuwendungen.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-1-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Panamá und Großbritannien vereinbaren Schulbau-Partnerschaft",
+          "text": "Das in London unterzeichnete Abkommen betrifft Bau, Wiederaufbau und Modernisierung von Schulen, zuerst jene, die beim Erdbeben vom 9. Oktober beschädigt wurden. Ein Arbeitsplan soll Ende Januar/Anfang Februar 2027 stehen.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/panama-y-reino-unido-firman-acuerdo-reconstruir-escuelas-afectadas-el-terremoto-del-9-octubre-n6100137"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-firma-acuerdo-con-reino-unido-para-construir-y-modernizar-escuelas-en-panama-FG27747244"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/01/un-acuerdo-de-asociacion-involucra-a-reino-unido-en-la-construccion-de-escuelas-en-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Haushalt der Stadt Panamá 2027: 325,9 Mio. US-$ genehmigt",
+          "text": "Der Concejo Municipal hat den Etat für 2027 verabschiedet. Außerdem schließt die Caja de Ahorros ab heute sechs Filialen, darunter Avenida Balboa und Chanis.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-1-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Acodeco: 1.112 Garantie-Beschwerden über 10,3 Mio. US-$",
+          "text": "Von Januar bis Oktober 2026 gingen bei der Verbraucherschutzbehörde 1.112 Beschwerden wegen nicht eingehaltener Garantien ein. Im Dezember erhalten Staatsbedienstete zudem die dritte Rate des 13. Monatsgehalts.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-1-de-diciembre-de-2026/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/decimo-tercer-mes-aguinaldo-y-quincenas-los-pagos-que-recibiran-los-servidores-publicos-diciembre-n6100073"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Jockey Luis Sáez wird Meisterjockey in Churchill Downs",
+          "text": "Der Panameño gewann zum Ende der Herbstsaison 38 Rennen. Das Team Panamá wurde zudem Zweiter beim Open Copa Navidad in Medellín.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-1-de-diciembre-de-2026-LA27726094"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Nationalelf unter Christiansen beginnt Training für Peru-Spiel",
+          "text": "Die Auswahl bereitet sich auf das Freundschaftsspiel am 9. Dezember in Cusco vor. Am Samstag steht zuvor das LPF-Finale Plaza Amador – Árabe Unido an.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-1-de-diciembre-de-2026/"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/lpf/plaza-amador-vs-deportivo-arabe-unido-liga-panamena-de-futbol-final-estadio-rommel-fernandez-gutierrez-boletos_1_2273253.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Volleyball: Zentralamerika-Meisterschaft U21 vom 6. bis 11. Dezember in Panamá",
+          "text": "Mehrere Verbände haben ihre Teilnahme am Turnier der Männer bereits bestätigt.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-1-de-diciembre-de-2026-LA27726094"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Welt-Aids-Tag: 1.523 HIV-Fälle in Panamá 2026",
+          "text": "Laut vorläufigen Minsa-Zahlen liegen Panamá Metro (410) und die Comarca Ngäbe-Buglé (231) vorn. Über 10.000 Diagnostizierte sind laut Telemetro nicht in Behandlung.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/panama-registra-1523-casos-preliminares-de-vih-sida-en-2026-BG27742366"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/vih-panama-barreras-que-dificultan-el-diagnostico-y-el-acceso-al-tratamiento-n6100066"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Meduca prüft Mobbing-Fall in Panamá Norte; 18.500 Lehrkräfte im Auswahlverfahren",
+          "text": "Minister Ventura Vega reagierte auf eine Anzeige aus Caimitillo. Rund 18.500 Lehrkräfte haben sich für den Nominierungswettbewerb des Schuljahres 2027 eingeschrieben.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/meduca-investiga-caso-acoso-escolar-panama-norte-n6100123"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-01",
+          "today": true,
+          "title": "Regen im Karibikraum, Brand in Frangipani-Allee, Puente de las Américas",
+          "text": "Das IMHPA warnt vor Regen und Seegang an der Karibikküste; vier Altbauten brannten in der Avenida Frangipani. Das MOP stoppt wegen des Dezemberverkehrs die Fahnenarbeiten auf der Puente de las Américas.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/imhpa-emite-pronostico-estas-regiones-panama-tendran-lluvias-este-1-diciembre-n6100053"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-1-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-11-30",
           "title": "Mulino in London: Gespräche mit Schifffahrtsbranche und IMO",
           "text": "Präsident Mulino ist zu seinem dreitägigen Besuch in London eingetroffen. Auf dem Programm stehen Treffen mit der maritimen Industrie und der Internationalen Seeschifffahrtsorganisation.",
           "src": [
@@ -187,7 +367,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-11-30",
-          "today": true,
           "title": "CSS sperrt zwei Medikamentenlieferanten wegen Lieferausfällen",
           "text": "CSS-Direktor Dino Mon kündigte den Ausschluss von zwei Anbietern an, weitere Firmen werden geprüft. Irbesartan sei wieder am Markt verfügbar; zuvor hatte die CSS Sanktionen von rund 12,8 Mio. B/. verhängt.",
           "src": [
@@ -200,7 +379,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-11-30",
-          "today": true,
           "title": "IFARHU startet Ausgabe der PUNCH-Karten an 8.038 ausländische Erziehungsberechtigte",
           "text": "Die Karten gehen bis 3. Dezember an Angehörige von Stipendiaten und des Programms PASE-U.",
           "src": [
@@ -395,338 +573,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Estrella",
               "u": "https://www.laestrella.com.pa/panama/nacional/panama-y-el-mundo-las-noticias-mas-importantes-de-este-sabado-28-de-noviembre-OK27695975"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-27",
-          "title": "Mulino zur Mine: Bevölkerung kann verbindlich an der Befragung teilnehmen",
-          "text": "Laut TVN sagte der Präsident bei seinem Besuch in Chiriquí, der Bevölkerung sei die Möglichkeit zur verbindlichen Beteiligung an der Befragung zur Mine in Donoso eröffnet worden; er sprach zudem über seine bevorstehende Reise nach England.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/mulino-habla-consulta-ciudadana-mina-proximo-viaje-a-inglaterra_1_2272995.html"
-            },
-            {
-              "n": "Crítica",
-              "u": "https://www.critica.com.pa/nacional/mulino-confirma-que-el-tanquecito-de-gas-mantendra-el-subsidio-520650"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-27",
-          "title": "Mulino setzt Haushalt 2027 über 35,1 Mrd. US-$ in Kraft",
-          "text": "Laut Destino Panamá sanktionierte der Präsident das Haushaltsgesetz für 2027 mit 35.111,75 Mio. US-$.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/11/enterate-rapido-del-27-de-noviembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-27",
-          "title": "Mulino: Subvention für die 25-Pfund-Gasflasche bleibt, „hier wird es nicht teurer“",
-          "text": "Nach Zweifeln wegen einer MEF-Prüfung der Subsidienverteilung schloss der Präsident in Chiriquí eine Streichung oder Verteuerung aus; das Thema hatte er am Vortag mit Asamblea-Präsidentin Shirley Castañedas besprochen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-descarta-que-se-vaya-eliminar-el-subsidio-del-tanque-gas-n6099778"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://laestrella.com.pa/panama/nacional/mulino-asegura-que-el-subsidio-al-tanque-de-gas-de-25-libras-se-mantendra-no-va-a-aumentar-DF27660993"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-27",
-          "title": "Black Friday startet mit Rabatten bis 70 % und Acodeco-Kontrollen",
-          "text": "Laut Telemetro werben Geschäfte mit Nachlässen von bis zu 70 %; Acodeco-Inspektoren prüfen Preise in Einkaufszentren, Meldungen gehen über eine neue App. La Estrella warnt vor KI-gestützten Fake-Shops und fehlendem Widerrufsrecht bei Online-Käufen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/black-friday-comienza-este-viernes-comercios-ofreceran-descuentos-el-70-n6099648"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/economia/estafas-con-ia-y-vacio-legal-amenazan-black-friday-2026-en-panama-PA27502368"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-27",
-          "title": "Árabe Unido steht nach Elfmeterschießen im LPF-Finale – erstmals seit 2017",
-          "text": "Das Rückspiel gegen San Francisco endete 0:1, das Gesamtergebnis 1:1; Torwart Reynaldo Polo hielt im Elfmeterschießen gegen José Wood. Das Finale ist für den 5. Dezember geplant; der Gegner (Plaza Amador oder Tauro) stand in den Quellen noch nicht fest.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/tvmax/lpf/san-francisco-vs-deportivo-arabe-unido-liga-panamena-de-futbol-semifinales-estadio-rommel-fernandez-gutierrez_1_2273094.html"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/arabe-unido-vence-al-san-francisco-en-penales-y-clasifica-a-la-final-del-apertura-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-27",
-          "title": "Colón wird ungeschlagen Basketball-Landesmeister",
-          "text": "Laut Destino Panamá gewann Colón das zweite Finalspiel gegen Panamá Centro mit 79:69 (nur eine Quelle).",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/11/enterate-rapido-28-de-noviembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-27",
-          "title": "Sinaproc warnt zusätzlich vor Hitze: gefühlt 35–42 °C bis 30. November",
-          "text": "Die Warnung gilt bis Montag 15:59 Uhr für u. a. Chiriquí-Tiefland, Veraguas, Coclé und Panamá; empfohlen werden viel Trinken und Sonnenmeidung ab 10 Uhr.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-prevencion-altas-temperaturas-y-sensacion-termica-42-c-panama-n6099721"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/sociedad/altas-temperaturas-elevaran-la-sensacion-termica-hasta-los-42-grados-en-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-27",
-          "title": "Erdbeben der Stärke 4,2 morgens in Panamá registriert",
-          "text": "Das Geowissenschaftliche Institut der Universität Panamá meldete das vorläufige Beben um 5:39 Uhr.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/11/enterate-rapido-del-27-de-noviembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-27",
-          "title": "Kaltfront: Sinaproc-Warnung vor Regen und Gewittern bis 29. November, im Pazifik bis 35 °C",
-          "text": "Laut Sinaproc drohen Erdrutsche, Hochwasser und überflutete Straßen, betroffen sind u. a. Karibikseite, Chiriquí-Hochland, Coclé und Panamá; TVN meldet zugleich hohe UV-Werte und Temperaturen bis 35 °C.",
-          "src": [
-            {
-              "n": "Sinaproc",
-              "u": "https://www.sinaproc.gob.pa/sinaproc-emite-aviso-de-prevencion-por-lluvias-vientos-y-tormentas/"
-            },
-            {
-              "n": "Eco TV",
-              "u": "https://www.ecotvpanama.com/nacionales/frente-frio-provocara-lluvias-vientos-y-tormentas-el-29-noviembre-n6099801"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/clima-en-panama-preparese-altas-temperaturas-indices-de-radiacion-uv_1_2272943.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-26",
-          "title": "Falschalarm sperrt Puente de las Américas zur Hauptverkehrszeit",
-          "text": "Nach einem Anruf über ein verdächtiges Objekt wurde der Verkehr zeitweise eingeschränkt; die Sprengstoffeinheit der Polizei schloss einen Sprengsatz aus, laut La Estrella handelte es sich um zwei Sensoren von Brückeninspektionen. Es kam zu starkem Stau.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/policia-nacional-reabre-el-puente-las-americas-descartar-presencia-artefacto-explosivo-n6099724"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/falsa-alarma-de-explosivo-provoca-cierre-del-puente-de-las-americas-y-fuerte-congestionamiento-vehicular-hh27647734"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-26",
-          "title": "Umfrage: 84,5 % lehnen Regierung Mulino ab, Asamblea bei 83,8 %",
-          "text": "Laut der Umfrage „Vea Panamá“ (Prodigious Consulting für La Estrella) halten 88,5 % das Land für auf dem falschen Weg; 71,6 % haben wenig oder kein Vertrauen in die Regierung.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/11/26/gobierno-y-parlamento-panamenos-con-altos-niveles-de-desaprobacion/"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/asamblea-y-ejecutivo-acumulan-desaprobacion-BB27624599"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-26",
-          "title": "Procuradora Villalaz hält Kürzungen bei Justiz und Staatsanwaltschaft für verfassungswidrig",
-          "text": "Laut La Prensa sieht sie die Artikel 7 und 8 des Haushaltsgesetzes 563 als verfassungswidrig an; die Corte Suprema nahm zudem eine Klage von Abgeordnetem Ernesto Cedeño zu den Zuweisungen an.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/judiciales/grettel-villalaz-senala-inconstitucionalidad-en-recortes-al-organo-judicial-y-al-ministerio-publico/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-26",
-          "title": "Procuraduría verteidigt Ausnahmen bei öffentlichen Vergaben",
-          "text": "Villalaz hält Artikel 370, der Vergaben flexibilisiert, laut La Estrella für verfassungskonform.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/procuraduria-de-la-administracion-defiende-excepciones-a-las-compras-publicas-AH27646723"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-26",
-          "title": "Australische Firma leitet Bürgerbefragung zur Wiedereröffnung der Kupfermine",
-          "text": "Laut Infobae beginnt Spektrum Development im Januar 2027 mit Präsenzterminen; die Exekutive behält die Letztentscheidung über Cobre Panamá.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/11/26/panama-contrata-a-una-firma-australiana-para-dirigir-la-consulta-ciudadana-sobre-la-reapertura-de-la-mina-de-cobre/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-26",
-          "title": "Basketball-Quali: 76:99 gegen Puerto Rico – WM 2027 für Panamá außer Reichweite",
-          "text": "Laut Prensa und EFE schied Panamá in der Arena Roberto Durán aus dem Rennen um die WM aus; Ezequiel Bell erzielte 16 Punkte, Trainer Nelson Colón nannte Nervosität und Ballverluste als Gründe. Am Sonntag folgt Bahamas.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/puerto-rico-elimina-a-panama-de-la-carrera-por-el-mundial-de-baloncesto/"
-            },
-            {
-              "n": "Infobae/EFE",
-              "u": "https://www.infobae.com/espana/agencias/2026/11/27/99-76-puerto-rico-elimina-a-panama-de-la-carrera-por-el-mundial-de-baloncesto/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-26",
-          "title": "Baseball-U12 verliert 2:3 gegen USA und verpasst WM-Ticket",
-          "text": "Mit der Niederlage in der Super Ronda in der Dominikanischen Republik ist Panamá für die WM in Taiwán 2027 raus; Serracín und Salina erzielten je einen Run.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/tvmax/beisbol-nacional/panama-vs-estados-unidos-premundial-de-beisbol-u12-2026-resultado-partido-super-ronda-torneo-republica-dominicana_1_2272799.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-26",
-          "title": "21 Femizide und über 15.000 Anzeigen wegen Gewalt gegen Frauen",
-          "text": "Laut Telemetro (Cuarto Poder) stehen diese Zahlen im Zentrum der Debatte zum Gedenktag gegen Gewalt an Frauen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/cuarto-poder/cuarto-poder-26-noviembre-2026-n6099682"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-26",
-          "title": "Guardián Panamá schult 1.500 Schüler zu Missbrauch und Ausbeutung",
-          "text": "Laut Telemetro erhielten die Jugendlichen Orientierung zum Schutz vor sexuellem Missbrauch.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/cuarto-poder/cuarto-poder-26-noviembre-2026-n6099682"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-25",
-          "title": "Außenminister Martínez-Acha reist nach Kuba wegen sieben inhaftierter Panameños",
-          "text": "Laut Telemetro will der Außenminister in Havanna die Bemühungen um die seit neun Monaten festgehaltenen Landsleute fortsetzen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/canciller-panama-viaja-cuba-abordar-el-caso-siete-panamenos-detenidos-n6099625"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-25",
-          "title": "Kabinett lehnt IDAAN-Umbuchung über 8 Mio. US-$ ab, genehmigt Nachtragskredit von 5 Mio.",
-          "text": "Laut Telemetro (Cuarto Poder) wurde die Umbuchung für die Begleichung einer Schuld des Wasserversorgers gegenüber einem Unternehmen abgelehnt; für ein Sozialprogramm bewilligte das Kabinett über 5 Mio. US-$ zusätzlich.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/cuarto-poder/cuarto-poder-25-noviembre-2026-n6099578"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-25",
-          "title": "Kabinett erlaubt Finanzministerium Beratungsvertrag über bis zu 13,8 Mio. US-$ für den Bergbau",
-          "text": "Laut La Verdad darf das MEF die Kanzlei Hughes Hubbard & Reed beauftragen; die Kabinettsresolution erschien am Mittwoch in der Gaceta Oficial.",
-          "src": [
-            {
-              "n": "La Verdad Panamá",
-              "u": "https://www.laverdadpa.com/panama-contrata-asesoria-minera-por-b-13-8-millones/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-11-25",
-          "title": "Kraftstoffpreise sinken ab Freitag, 27. November",
-          "text": "Laut Telemetro werden Benzin (91 und 95 Oktan) und Diesel ab Freitag billiger; die bisherigen Höchstpreise galten bis 27. November, 5:59 Uhr.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/precios-la-gasolina-panama-los-combustibles-bajaran-este-viernes-27-noviembre-n6099564"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-25",
-          "title": "U17-WM: Panamá verliert 1:4 gegen Ägypten und scheidet punktlos aus",
-          "text": "Thiago Chalmers erzielte in der 50. Minute den Ehrentreffer; nach 0:2 gegen Katar und 1:2 gegen Griechenland beendet Panamá die Gruppe A als Letzter ohne Punkt.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/deportes/futbol/panama-cae-goleada-4-1-ante-egipto-y-queda-eliminada-del-mundial-sub-17-PD27609273"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/la-rojita-cae-ante-egipto-y-se-despide-de-la-copa-del-mundo-sub-17/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-25",
-          "title": "Merca Panamá ganztägig für Reinigung geschlossen, MiBus leitet vier Linien um",
-          "text": "Das Gesundheitsministerium ordnete wegen der Malaria-Gesundheitswarnung eine Reinigungsaktion an; Malaria wird laut Behörden nicht über Lebensmittel übertragen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/mibus-anuncia-desvios-rutas-cierre-merca-panama-debido-jornada-limpieza-n6099586"
             }
           ]
         }
