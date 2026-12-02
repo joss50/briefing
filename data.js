@@ -1,21 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-02T01:10:33+01:00",
+  "updated": "2026-12-02T19:20:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-01T20:45:00+01:00",
-      "title": "DFB-Pokal-Achtelfinale: Bayern – Hertha BSC",
-      "note": "Allianz Arena, Schiedsrichter Stegemann"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-02",
-      "title": "Kabinett zum Spritpreisdeckel",
-      "note": "Entscheidung über Reiches Entwurf; Starttermin Januar noch unklar",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-02",
@@ -36,6 +23,19 @@ window.BRIEFING_DATA = {
       "allDay": true,
       "title": "Cinta Costera 1: nächtliche Teilsperrungen enden",
       "note": "Täglich 23:00–3:30 Uhr bis Mittwoch, 2. Dezember"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-02T20:45:00+01:00",
+      "title": "DFB-Pokal-Achtelfinale: Eintracht Frankfurt – Borussia Dortmund",
+      "note": "ARD; zuvor 18 Uhr Leverkusen – Leipzig (ZDF)"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-03",
+      "allDay": true,
+      "title": "Glatteisgefahr in Franken, Hessen und Oberpfalz",
+      "note": "Tief „Zita“: in der Nacht zu Donnerstag gefrierender Regen, laut DWD örtlich Glatteis"
     },
     {
       "country": "pa",
@@ -582,39 +582,75 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Koalition einigt sich bei EEG und Netzpaket, DAX 25.559, Spritpreisdeckel vor dem Kabinett, BGH zu Impfschäden",
+      "tagline": "Kabinett beschließt Spritpreisdeckel, Koalition nähert sich Rentenkompromiss, DAX 25.801, Bayern 6:1 im Pokal",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-01T19:05:00+01:00",
+      "updated": "2026-12-02T19:20:00+01:00",
       "lead": {
-        "title": "Koalition einigt sich bei EEG-Novelle und Netzpaket – DAX legt zu",
-        "text": "Union und SPD verständigten sich am Dienstag auf die EEG-Novelle und das Netzpaket; die Einspeisevergütung für kleine Solaranlagen bleibt zunächst erhalten, offene Detailfragen blieben laut Berichten aber. Am Mittwoch soll das Kabinett über den Spritpreisdeckel entscheiden, im Rentenstreit gibt es weiter keine Einigung. Der DAX schloss 0,73 % im Plus bei 25.559 Punkten."
+        "title": "Kabinett beschließt den Spritpreisdeckel – DAX setzt Erholung fort",
+        "text": "Das Bundeskabinett hat am Mittwoch das Kraftstoffhöchstpreisgesetz beschlossen; die Obergrenzen sollen laut ZDF ab 4. Januar gelten und bis Ende März befristet sein. Finanzminister Klingbeil sagte, der Deckel komme, Ökonomen bezweifeln eine spürbare Entlastung. Im Rentenstreit zeichnet sich ein Kompromiss ab, und der DAX schloss 0,95 % höher bei 25.801 Punkten."
       },
       "stats": [
         {
           "label": "DAX-Schluss (Xetra)",
-          "value": "25.559",
-          "detail": "+0,73 % am Tag; Vortag 25.374"
+          "value": "25.801",
+          "detail": "+0,95 % am Tag; Vortag 25.559"
         },
         {
-          "label": "Arbeitslose November",
-          "value": "2,936 Mio.",
-          "detail": "−19.000 zum Oktober, +51.000 zum Vorjahr"
+          "label": "Inflationsrate November",
+          "value": "2,6 %",
+          "detail": "Vorläufig laut Destatis; Oktober 2,8 %"
         },
         {
-          "label": "Wachstumsprognose 2027",
-          "value": "1,0 %",
-          "detail": "nach 1,3 % in diesem Jahr (dpa-AFX-Ausblick)"
+          "label": "DFB-Pokal: Bayern – Hertha",
+          "value": "6:1",
+          "detail": "Achtelfinale am Dienstag; Pavlović mit Hattrick"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "today": true,
+          "title": "Kabinett beschließt Spritpreisdeckel",
+          "text": "Das Kabinett hat das Kraftstoffhöchstpreisgesetz beschlossen: Höchstpreise für Benzin und Diesel, an Autobahntankstellen mit Aufschlag, zunächst befristet bis Ende März. Laut ZDF gilt der Deckel ab 4. Januar (ein anderer Bericht nennt den 1.); das RWI hält die Entlastung für vernachlässigbar.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/spritpreisdeckel-kabinett-schickt-das-gesetz-in-den-bundestag-reiche-warnt-vor"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
+          "title": "Rente: Koalition nähert sich Kompromiss bei der Rente nach 45 Beitragsjahren",
+          "text": "Laut Medienberichten soll der abschlagsfreie vorzeitige Renteneintritt nach 45 Beitragsjahren von 24 auf höchstens zwölf Monate begrenzt werden, mit Übergang bis 2047. Beschlossen ist das noch nicht; der Entwurf von Arbeitsminister Schweitzer wird angepasst.",
+          "src": [
+            {
+              "n": "Euronews",
+              "u": "https://de.euronews.com/2026/12/01/koalition-einigt-sich-bei-rente-aber-wieder-alles-anders"
+            },
+            {
+              "n": "buerger-geld.org",
+              "u": "https://www.buerger-geld.org/news/rente/rente-nach-45-beitragsjahren-koalition-will-frist-zum-frueher-gehen-bis-2047-halbieren"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
           "title": "Koalition einigt sich auf EEG-Novelle und Netzpaket",
           "text": "Union und SPD haben sich laut Berichten darauf verständigt, die Einspeisevergütung für kleine Solaranlagen vorerst zu erhalten; das Gesetz soll im Januar greifen, wenn die EU zustimmt. Einzelfragen sind nach Medienberichten noch zu klären, die Grünen kritisieren die Einigung.",
           "src": [
@@ -635,33 +671,16 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-01",
-          "today": true,
-          "title": "Spritpreisdeckel: Kabinett soll morgen über Reiches Entwurf entscheiden",
-          "text": "Der Entwurf sieht werktägliche bundesweite Höchstpreise für Super E5, E10 und Diesel vor; zum Starttermin (1. oder 4. Januar) widersprechen sich die Berichte. Wirtschaftsministerin Reiche und die SPD streiten weiter über Details, Experten zweifeln an der Wirksamkeit.",
-          "src": [
-            {
-              "n": "Stuttgarter Zeitung",
-              "u": "https://www.stuttgarter-zeitung.de/wirtschaft/bundeswirtschaftsministerium-spritpreisdeckel-soll-mittwoch-vom-kabinett-beschlossen-werden-kritik-haelt-an-79800204.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101555340/drei-modellregionen-so-funktioniert-der-spritpreisdeckel-ab-januar.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-11-30",
-          "title": "Rentenstreit: Koalition verhandelt am Abend im Kanzleramt weiter",
-          "text": "Im Kern geht es um die abschlagsfreie Rente nach 45 Beitragsjahren; der Entwurf von Arbeitsminister Schweitzer (SPD) stößt in der Union auf Ablehnung. Ein Unions-Kompromissvorschlag, die Regelung nur für Geringverdiener zu erhalten, wies die SPD zurück.",
+          "title": "Pistorius besucht Panzerbrigade 45 in Litauen",
+          "text": "Der Verteidigungsminister besuchte die Baustelle in Rūdninkai und die Soldaten in Rokantiškės. Laut BMVg liegen Infrastruktur und Personalaufbau im Zeitplan, bis Ende 2027 sollen rund 4.800 Soldaten dort dienen.",
           "src": [
             {
               "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html"
+              "u": "https://www.zdfheute.de/politik/pistorius-reise-litauen-brigade-100.html"
             },
             {
-              "n": "dpa via ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/politik/rentenreform-koalition-verhandelt-am-abend-im-kanzleramt/70569920"
+              "n": "BMVg",
+              "u": "https://www.bmvg.de/de/aktuelles/brigade-litauen-aufbau-infrastruktur-personal-soll-6177634"
             }
           ]
         },
@@ -683,25 +702,24 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "today": true,
-          "title": "DAX legt zu Dezemberbeginn 0,73 % auf 25.559 Punkte zu",
-          "text": "Der DAX schloss im Xetra-Handel bei 25.558,80 Punkten (Tagesspanne 25.430–25.595). Siemens Energy führte nach einer optimistischen Studie der Bank of America mit +3,9 %.",
+          "title": "DAX setzt Erholung fort: Schluss bei 25.801 Punkten",
+          "text": "Der DAX schloss 0,95 % im Plus bei 25.801,24 Punkten und stieg über seinen 50-Tage-Durchschnitt; der MDax gewann 1,06 %. Steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf bremsten die Rally nicht.",
           "src": [
             {
-              "n": "finanzen.net",
-              "u": "https://finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-zum-handelsende-gewinne-im-dax-16096452"
+              "n": "finanzen.net/dpa-AFX",
+              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-16098733"
             },
             {
-              "n": "finanzen.at/dpa-AFX",
-              "u": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-1036813898"
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-95-prozent-hoeher-erholung-setzt-sich-fort/70586743"
             }
           ]
         },
         {
           "cat": "eco",
           "date": "2026-12-01",
-          "today": true,
           "title": "Ausblick 2027: Ökonomen erwarten 1,0 % Wachstum nach 1,3 % in diesem Jahr",
           "text": "Laut dpa-AFX-Ausblick rechnen Sachverständigenrat und EU-Kommission mit 1,0 % Wachstum 2027; IW-Ökonom Grömling warnt vor nachlassendem Schwung der Erholung.",
           "src": [
@@ -736,6 +754,22 @@ window.BRIEFING_DATA = {
             {
               "n": "BA via presseportal",
               "u": "https://www.presseportal.de/pm/6776/6399040"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-01",
+          "title": "DFB-Pokal: Bayern schlägt Hertha 6:1 und zieht ins Viertelfinale ein",
+          "text": "Michael Olise eröffnete früh, Pavlović erzielte einen Hattrick, Bischof traf zum 4:1 (Hertha: Sessa). Torwart Urbig musste verletzt vom Platz.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/fussball/dfb-pokal/id_101556408/dfb-pokal-fc-bayern-dominant-gegen-hertha-aber-bangen-um-jonas-urbig.html"
+            },
+            {
+              "n": "SRF",
+              "u": "https://www.srf.ch/sport/fussball/internationale-ligen/achtelfinals-im-dfb-pokal-6-1-bayern-schiesst-sich-gegen-hertha-den-frust-von-der-seele"
             }
           ]
         },
@@ -813,14 +847,18 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "today": true,
-          "title": "Wetter: ruhiges, nebliges Hochdruckwetter mit Nachtfrost",
-          "text": "Laut Vorhersage bleibt es überwiegend trocken und trüb mit Frost in der Nacht; am Sonntag (6.12.) kann es im Norden regnen, örtlich droht Glätte.",
+          "title": "Wetter: Dauerfrost im Südosten, in der Nacht zu Donnerstag Glatteisgefahr",
+          "text": "Laut DWD drohen in der Nacht von der Rhön und Unterfranken bis zur Lausitz und Oberpfalz gefrierender Regen und örtlich Glatteis; ab Freitag folgt polare Kaltluft mit Schneeregenschauern im Nordosten.",
           "src": [
             {
-              "n": "Proplanta/DWD",
-              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/10-tage-wettervorhersage-fuer-deutschland-01-12-2026_article1796140922.html"
+              "n": "DWD",
+              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/vhs_brd_node.html"
+            },
+            {
+              "n": "wetter.com",
+              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-donnerstag-3-dezember-2026-gefaehrlicher-glatteisregen-franken-und-oberpfalz-aufgepasst-auch-hessen-bedroht_aid_6b0fbf1fa288117d420fbb49.html"
             }
           ]
         },
