@@ -1,29 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-02T19:20:00+01:00",
+  "updated": "2026-12-03T01:10:56+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-02",
-      "allDay": true,
-      "title": "Mulino: Audienz bei König Charles III.",
-      "note": "Abschluss des Londonbesuchs; Themen Bildungskooperation und Meeresschutz"
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-02",
-      "allDay": true,
-      "title": "Frauen-Nationalelf: Play-In Concacaf W",
-      "note": "Gegner: Verlierer von Mexiko–Haiti, Kampf um interkontinentale Playoffs"
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-02",
-      "allDay": true,
-      "title": "Cinta Costera 1: nächtliche Teilsperrungen enden",
-      "note": "Täglich 23:00–3:30 Uhr bis Mittwoch, 2. Dezember"
-    },
     {
       "country": "de",
       "start": "2026-12-02T20:45:00+01:00",
@@ -39,10 +18,24 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2026-12-03",
+      "title": "Mulino: Audienz bei König Charles III.",
+      "note": "Abschluss des Londonbesuchs, dazu Chatham-House-Forum; Themen Bildungskooperation und Meeresschutz",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-03",
+      "title": "Sinaproc-Warnung vor Regen und Gewittern endet",
+      "note": "Aviso gilt bis 3. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "pa",
       "start": "2026-12-04",
-      "allDay": true,
       "title": "Lotería: Gordito del Zodíaco (vorgezogen)",
-      "note": "Erste der drei verlegten Dezember-Ziehungen"
+      "note": "Erste der drei verlegten Dezember-Ziehungen",
+      "allDay": true
     },
     {
       "country": "de",
@@ -65,9 +58,16 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2026-12-06",
-      "allDay": true,
+      "title": "Männer-Nationalelf: Kaderbekanntgabe für Peru-Spiel",
+      "note": "Christiansen nennt die finale Liste",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-06",
       "title": "Volleyball: Centroamericano U21 (Männer) beginnt",
-      "note": "In Panamá bis 11. Dezember"
+      "note": "In Panamá bis 11. Dezember",
+      "allDay": true
     },
     {
       "country": "de",
@@ -96,6 +96,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-08",
+      "title": "Robotik-Olympiade in Puerto Rico",
+      "note": "33 Schüler aus Panamá, bis 10. Dezember",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-08T18:00:00+01:00",
       "title": "Handball-EM der Frauen: Slowakei – Deutschland",
@@ -111,9 +118,9 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2026-12-09",
-      "allDay": true,
       "title": "Länderspiel Peru – Panamá in Cusco",
-      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026"
+      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026",
+      "allDay": true
     },
     {
       "country": "de",
@@ -132,9 +139,9 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2026-12-11",
-      "allDay": true,
       "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember"
+      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
+      "allDay": true
     },
     {
       "country": "de",
@@ -145,10 +152,17 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
+      "allDay": true
+    },
+    {
+      "country": "pa",
       "start": "2026-12-20",
-      "allDay": true,
       "title": "Sorteo Extraordinario der Lotería Nacional / Día de Duelo Nacional",
-      "note": "Gedenktag der Invasion von 1989, verpflichtender Ruhetag; Lotterie ändert Dezember-Termine"
+      "note": "Gedenktag der Invasion von 1989, verpflichtender Ruhetag",
+      "allDay": true
     }
   ],
   "countries": [
@@ -156,39 +170,151 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino in London: Schulbau-Abkommen mit Großbritannien, Welt-Aids-Tag, LPF-Finale am Samstag",
+      "tagline": "Trockenster Canal-November seit 77 Jahren, Mulino in London, Frauen-Elf 0:6 gegen Haiti, LPF-Finale am Samstag",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-01T19:10:33-05:00",
+      "updated": "2026-12-02T19:10:56-05:00",
       "lead": {
-        "title": "Mulino in London: Britische Hilfe für den Schulbau",
-        "text": "Präsident Mulino unterzeichnete in London ein Abkommen zum Bau und Wiederaufbau von Schulen, vorrangig der Erdbebenschäden vom 9. Oktober. Die britische Seite sagte Unterstützung zu, Mulino bekräftigte die Neutralität des Kanals. Im Inland standen der Welt-Aids-Tag mit 1.523 Fällen und die Vorbereitung auf das LPF-Finale im Mittelpunkt."
+        "title": "Panamakanal: trockenster November, weniger Transits ab 2027",
+        "text": "Die Kanalbehörde meldete den trockensten November seit 77 Jahren (rund 75 mm Regen). Die Transits sollen im Januar/Februar 2027 von 34 auf 32 pro Tag sinken. Parallel schloss Präsident Mulino seinen London-Besuch mit der IMO-Kandidatur ab, und die Frauen-Nationalelf schied mit 0:6 gegen Haiti aus."
       },
       "stats": [
         {
-          "label": "HIV-Fälle 2026 (vorläufig)",
-          "value": "1.523",
-          "detail": "Minsa zum Welt-Aids-Tag; Panamá Metro 410"
+          "label": "Kanalregen im November",
+          "value": "75 mm",
+          "detail": "Trockenster November seit 77 Jahren (ACP)"
         },
         {
           "label": "Panamakanal: Transits pro Tag",
-          "value": "34",
-          "detail": "Neopanamax-Tiefgang 50 Fuß; letzte ACP-Anpassung 10. Nov."
+          "value": "34 → 32",
+          "detail": "Senkung für Jan./Feb. 2027 angekündigt"
         },
         {
-          "label": "Stadthaushalt 2027",
-          "value": "325,9 Mio. US-$",
-          "detail": "Vom Concejo Municipal genehmigt"
+          "label": "Play-In Concacaf W",
+          "value": "0:6",
+          "detail": "Haiti – Panamá in Texas; Panamá ausgeschieden"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "today": true,
+          "title": "Mulino in London: Panamá bewirbt sich um regionalen IMO-Sitz",
+          "text": "Panamá hat bei einem Treffen mit dem IMO-Generalsekretär offiziell die Kandidatur für das künftige regionale Büro der Seeschifffahrtsorganisation für Lateinamerika eingereicht. Die Audienz bei König Charles III. ist laut Presidencia für Donnerstag, 3. Dezember, vorgesehen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/02/panama-formaliza-su-candidatura-para-convertirse-en-la-sede-regional-de-la-organizacion-maritima-internacional-en-america-latina/"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/rey-carlos-iii-y-el-presidente-de-panama-un-encuentro-historico-en-londres-pc27706898"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-02",
+          "today": true,
+          "title": "Panamakanal: trockenster November seit 77 Jahren, Transits sollen 2027 sinken",
+          "text": "Laut ACP-Chefin Ilya Espino de Marotta fielen im November nur rund 75 mm Regen im Einzugsgebiet. Die täglichen Transits sollen zwischen Januar und Februar 2027 von 34 auf 32 sinken; im Dezember bleibt es bei den aktuellen Bedingungen. Ein offizielles ACP-Advisory steht noch aus.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/02/el-canal-de-panama-reducira-los-transitos-diarios-de-buques-en-2027-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-02",
+          "today": true,
+          "title": "Frauen-Nationalelf verliert Play-In 0:6 gegen Haiti – WM-Traum 2027 vorbei",
+          "text": "Haiti gewann in Texas klar, Brittany Raphino erzielte einen Hattrick; Haiti zieht in die interkontinentalen Playoffs ein, Panamá scheidet aus. Die Männer-Auswahl gibt ihren Kader für das Peru-Spiel am 6. Dezember bekannt.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/deportes/futbol/sin-clasificacion-al-mundial-femenino-2027-haiti-golea-6-0-a-panama-KK27787827"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/deportes/minuto-a-minuto-panama-vs-haiti/"
+            },
+            {
+              "n": "Inside World Football",
+              "u": "https://www.insideworldfootball.com/2026/12/02/haiti-hit-panama-for-six-to-secure-2027-world-cup-play-off-slot"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-02",
+          "today": true,
+          "title": "Sinaproc: Regen- und Gewitterwarnung bis 3. Dezember verlängert",
+          "text": "Betroffen sind u. a. Bocas del Toro, Veraguas, Colón, Panamá, Panamá Oeste und Darién; Sinaproc warnt vor Hochwasser und Erdrutschen. Das IMHPA erwartet im Karibikraum 10–40 % weniger Regen als üblich im Dezember–März (El Niño).",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/sinaproc/sinaproc-mantiene-aviso-prevencion-lluvias-y-tormentas-electricas-panama-n6100185"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/lluvias-y-tormentas-en-panama-estas-son-las-areas-bajo-aviso-de-vigilancia-hasta-el-jueves-NE27761095"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://prensa.com/sociedad/fenomeno-de-el-nino-panama-se-encamina-a-una-estacion-seca-con-temperaturas-de-hasta-44-c"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-02",
+          "today": true,
+          "title": "33 Schüler vertreten Panamá bei der Roboter-Olympiade in Puerto Rico",
+          "text": "Die Delegation startet vom 8. bis 10. Dezember bei der World Robot Olympiad 2026.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
+          "title": "Cobre Panamá: First Quantum akzeptiert Bedingungen für Gespräche",
+          "text": "Laut Newsroom Panama hat First Quantum die Bedingungen der Regierung für Verhandlungen über eine Wiedereröffnung der Mine akzeptiert. Zuvor hatte Mulino verlangt, dass alle Schiedsverfahren gegen Panamá enden.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/01/newsroom-panama-quick-reads-for-december-1-2-of-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-01",
+          "title": "Stromabrechnung ändert sich ab Januar 2027",
+          "text": "Das Abrechnungsmodell für Strom in Panamá wird zu Jahresbeginn umgestellt; Caja de Ahorros schließt zudem sechs Filialen.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/01/newsroom-panama-quick-reads-for-december-1-2-of-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-01",
           "title": "London: Großbritannien sichert Panamá Unterstützung zu",
           "text": "Nach den Gesprächen mit Präsident Mulino erklärte die britische Seite, man sei „bereit zu helfen“. Mulino bekräftigte die Neutralität des Panamakanals.",
           "src": [
@@ -201,7 +327,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-01",
-          "today": true,
           "title": "Fall Blue Apple: Martinelli-Brüder wollen Prozess aussetzen",
           "text": "Die Brüder Martinelli Linares beantragten die Aussetzung des Verfahrens; ein Richter gewährte vier weitere Monate Ermittlungszeit zu den Zuwendungen.",
           "src": [
@@ -214,7 +339,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-01",
-          "today": true,
           "title": "Panamá und Großbritannien vereinbaren Schulbau-Partnerschaft",
           "text": "Das in London unterzeichnete Abkommen betrifft Bau, Wiederaufbau und Modernisierung von Schulen, zuerst jene, die beim Erdbeben vom 9. Oktober beschädigt wurden. Ein Arbeitsplan soll Ende Januar/Anfang Februar 2027 stehen.",
           "src": [
@@ -235,7 +359,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-01",
-          "today": true,
           "title": "Haushalt der Stadt Panamá 2027: 325,9 Mio. US-$ genehmigt",
           "text": "Der Concejo Municipal hat den Etat für 2027 verabschiedet. Außerdem schließt die Caja de Ahorros ab heute sechs Filialen, darunter Avenida Balboa und Chanis.",
           "src": [
@@ -248,7 +371,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-01",
-          "today": true,
           "title": "Acodeco: 1.112 Garantie-Beschwerden über 10,3 Mio. US-$",
           "text": "Von Januar bis Oktober 2026 gingen bei der Verbraucherschutzbehörde 1.112 Beschwerden wegen nicht eingehaltener Garantien ein. Im Dezember erhalten Staatsbedienstete zudem die dritte Rate des 13. Monatsgehalts.",
           "src": [
@@ -265,7 +387,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-01",
-          "today": true,
           "title": "Jockey Luis Sáez wird Meisterjockey in Churchill Downs",
           "text": "Der Panameño gewann zum Ende der Herbstsaison 38 Rennen. Das Team Panamá wurde zudem Zweiter beim Open Copa Navidad in Medellín.",
           "src": [
@@ -278,7 +399,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-01",
-          "today": true,
           "title": "Nationalelf unter Christiansen beginnt Training für Peru-Spiel",
           "text": "Die Auswahl bereitet sich auf das Freundschaftsspiel am 9. Dezember in Cusco vor. Am Samstag steht zuvor das LPF-Finale Plaza Amador – Árabe Unido an.",
           "src": [
@@ -295,7 +415,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-01",
-          "today": true,
           "title": "Volleyball: Zentralamerika-Meisterschaft U21 vom 6. bis 11. Dezember in Panamá",
           "text": "Mehrere Verbände haben ihre Teilnahme am Turnier der Männer bereits bestätigt.",
           "src": [
@@ -308,7 +427,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-01",
-          "today": true,
           "title": "Welt-Aids-Tag: 1.523 HIV-Fälle in Panamá 2026",
           "text": "Laut vorläufigen Minsa-Zahlen liegen Panamá Metro (410) und die Comarca Ngäbe-Buglé (231) vorn. Über 10.000 Diagnostizierte sind laut Telemetro nicht in Behandlung.",
           "src": [
@@ -325,7 +443,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-01",
-          "today": true,
           "title": "Meduca prüft Mobbing-Fall in Panamá Norte; 18.500 Lehrkräfte im Auswahlverfahren",
           "text": "Minister Ventura Vega reagierte auf eine Anzeige aus Caimitillo. Rund 18.500 Lehrkräfte haben sich für den Nominierungswettbewerb des Schuljahres 2027 eingeschrieben.",
           "src": [
@@ -338,7 +455,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-01",
-          "today": true,
           "title": "Regen im Karibikraum, Brand in Frangipani-Allee, Puente de las Américas",
           "text": "Das IMHPA warnt vor Regen und Seegang an der Karibikküste; vier Altbauten brannten in der Avenida Frangipani. Das MOP stoppt wegen des Dezemberverkehrs die Fahnenarbeiten auf der Puente de las Américas.",
           "src": [
