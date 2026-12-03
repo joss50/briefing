@@ -1,21 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-03T01:10:56+01:00",
+  "updated": "2026-12-03T19:01:32+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-02T20:45:00+01:00",
-      "title": "DFB-Pokal-Achtelfinale: Eintracht Frankfurt – Borussia Dortmund",
-      "note": "ARD; zuvor 18 Uhr Leverkusen – Leipzig (ZDF)"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-03",
-      "allDay": true,
-      "title": "Glatteisgefahr in Franken, Hessen und Oberpfalz",
-      "note": "Tief „Zita“: in der Nacht zu Donnerstag gefrierender Regen, laut DWD örtlich Glatteis"
-    },
     {
       "country": "pa",
       "start": "2026-12-03",
@@ -41,7 +28,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-04T18:00:00+01:00",
       "title": "Handball-EM der Frauen: Deutschland – Schweden",
-      "note": "Auftaktspiel in Bratislava, ZDF"
+      "note": "Auftakt in Bratislava, ZDF"
     },
     {
       "country": "de",
@@ -85,14 +72,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-07",
       "title": "Bundestag: Sitzungswoche beginnt",
-      "note": "Anhörungen u. a. zur Neubaustrecke Frankfurt–Mannheim; Plenum 9.–11. Dezember",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-08",
-      "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten",
-      "note": "AfD-Kandidat Ulrich Siegmund (39 von 83 Sitzen), BSW will sich laut Berichten enthalten",
+      "note": "Plenum 9.–11. Dezember",
       "allDay": true
     },
     {
@@ -104,16 +84,16 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-08T18:00:00+01:00",
-      "title": "Handball-EM der Frauen: Slowakei – Deutschland",
-      "note": "ARD"
+      "start": "2026-12-08",
+      "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten",
+      "note": "AfD-Kandidat Ulrich Siegmund (39 von 83 Sitzen), BSW will sich laut Berichten enthalten",
+      "allDay": true
     },
     {
       "country": "de",
-      "start": "2026-12-09",
-      "title": "Regierungsbefragung mit Bundeskanzler Merz",
-      "note": "Bundestag, Beginn der Plenarsitzung",
-      "allDay": true
+      "start": "2026-12-08T18:00:00+01:00",
+      "title": "Handball-EM der Frauen: Slowakei – Deutschland",
+      "note": "ARD"
     },
     {
       "country": "pa",
@@ -124,9 +104,23 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-09",
+      "title": "Regierungsbefragung mit Bundeskanzler Merz",
+      "note": "Bundestag, Beginn der Plenarsitzung; DWD: Regen mit Glatteisgefahr möglich",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-10",
       "title": "Destatis: endgültige Inflationszahlen November",
-      "note": "Vorläufig 2,6 %; Bundestag stimmt laut Plan über Baugesetzbuch-Novelle ab",
+      "note": "Vorläufig 2,6 %; Bundestag u. a. Luftverkehrsgesetz-Novelle",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-11",
+      "title": "Neue Kraftstoffpreise",
+      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
       "allDay": true
     },
     {
@@ -137,10 +131,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-11",
-      "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
+      "country": "de",
+      "start": "2026-12-13",
+      "title": "Bahn: Fahrplanwechsel",
+      "note": "Fahrplan 2027 tritt in Kraft",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-13",
+      "title": "DFB-Pokal: Auslosung des Viertelfinals",
+      "note": "Laut Berichten am 13. Dezember",
       "allDay": true
     },
     {
@@ -155,6 +156,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-17",
       "title": "Konzert Greeicy in den Islas de Atlapa",
       "note": "Laut Telemetro",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-17",
+      "title": "EZB-Zinsentscheid",
+      "note": "Laut aktiencheck.de am 17. Dezember",
       "allDay": true
     },
     {
@@ -698,39 +706,71 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Kabinett beschließt Spritpreisdeckel, Koalition nähert sich Rentenkompromiss, DAX 25.801, Bayern 6:1 im Pokal",
+      "tagline": "Spritpreisdeckel und Rentenstreit, DAX 25.813 nach NSA-Warnung, Frankfurt wirft BVB raus, Leipzig im Pokalkrimi",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-02T19:20:00+01:00",
+      "updated": "2026-12-03T19:01:32+01:00",
       "lead": {
-        "title": "Kabinett beschließt den Spritpreisdeckel – DAX setzt Erholung fort",
-        "text": "Das Bundeskabinett hat am Mittwoch das Kraftstoffhöchstpreisgesetz beschlossen; die Obergrenzen sollen laut ZDF ab 4. Januar gelten und bis Ende März befristet sein. Finanzminister Klingbeil sagte, der Deckel komme, Ökonomen bezweifeln eine spürbare Entlastung. Im Rentenstreit zeichnet sich ein Kompromiss ab, und der DAX schloss 0,95 % höher bei 25.801 Punkten."
+        "title": "Merz wirbt in München um Forscher – Berlin sichert Botschaft in Kiew",
+        "text": "Bundeskanzler Merz eröffnete in München die Konferenz „Choose Europe“ und nannte die Wissenschaftsfreiheit einen Standortvorteil; Europa solle ein sicherer Hafen für freie Forschung bleiben. Einen Tag nach der Beschädigung der deutschen Botschaft in Kiew durch eine russische Drohne bekräftigte er die Unterstützung für die Ukraine. An der Börse bremsten Cybersicherheits-Sorgen den DAX, der kaum verändert schloss."
       },
       "stats": [
         {
           "label": "DAX-Schluss (Xetra)",
-          "value": "25.801",
-          "detail": "+0,95 % am Tag; Vortag 25.559"
+          "value": "25.812,68",
+          "detail": "+0,04 %; Deutsche Börse −3,5 %, Daimler Truck +3,6 %"
         },
         {
-          "label": "Inflationsrate November",
-          "value": "2,6 %",
-          "detail": "Vorläufig laut Destatis; Oktober 2,8 %"
+          "label": "Einkaufsmanagerindex November",
+          "value": "55,9",
+          "detail": "Privatwirtschaft, höchster Stand seit fünf Jahren"
         },
         {
-          "label": "DFB-Pokal: Bayern – Hertha",
-          "value": "6:1",
-          "detail": "Achtelfinale am Dienstag; Pavlović mit Hattrick"
+          "label": "DFB-Pokal: Frankfurt – Dortmund",
+          "value": "5:2",
+          "detail": "Achtelfinale am Mittwoch; Leipzig siegte 5:4 n. V. in Leverkusen"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "today": true,
+          "title": "Merz eröffnet „Choose Europe“-Konferenz in München",
+          "text": "Der Kanzler nannte die Wissenschaftsfreiheit einen zentralen Wettbewerbsvorteil und Europa einen sicheren Hafen für freie Forschung. Laut Kommission sind seit dem Start 1,85 Mrd. € in über 100 Programme zugesagt (Angabe nicht unabhängig geprüft).",
+          "src": [
+            {
+              "n": "Bundesregierung",
+              "u": "https://www.bundesregierung.de/breg-de/aktuelles/choose-europe-konferenz-2463676"
+            },
+            {
+              "n": "Bundeskanzler.de",
+              "u": "https://www.bundeskanzler.de/bk-de/aktuelles/teilnahme-an-der-choose-europe-konferenz-in-muenchen-2462998"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-02",
+          "title": "Deutsche Botschaft in Kiew bei russischem Angriff beschädigt",
+          "text": "Nach Angaben von Kanzler Merz wurden Fassade und Fenster beschädigt, nachdem eine russische Drohne am Gebäude einschlug oder abstürzte; Verletzte werden nicht gemeldet. Merz kündigte an, die Unterstützung der Ukraine unbeirrt fortzusetzen.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html"
+            },
+            {
+              "n": "Stuttgarter Zeitung/dpa",
+              "u": "https://www.stuttgarter-zeitung.de/politik/ukraine-krieg-merz-deutsche-botschaft-in-kiew-bei-angriffen-beschaedigt-79811573.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-02",
           "title": "Kabinett beschließt Spritpreisdeckel",
           "text": "Das Kabinett hat das Kraftstoffhöchstpreisgesetz beschlossen: Höchstpreise für Benzin und Diesel, an Autobahntankstellen mit Aufschlag, zunächst befristet bis Ende März. Laut ZDF gilt der Deckel ab 4. Januar (ein anderer Bericht nennt den 1.); das RWI hält die Entlastung für vernachlässigbar.",
           "src": [
@@ -818,8 +858,37 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "today": true,
+          "title": "DAX schließt kaum verändert bei 25.812,68 Punkten",
+          "text": "Anfängliche Gewinne gab der Index nach einer NSA-Warnung zu Cybersicherheit wieder ab; Deutsche Börse (−3,5 %) und Münchener Rück (−2,5 %) belasteten, Daimler Truck (+3,6 %) führte. Der MDax legte 0,41 % auf 30.435,73 Punkte zu.",
+          "src": [
+            {
+              "n": "dpa-AFX/ARIVA",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-erholung-stockt-12229812"
+            },
+            {
+              "n": "finanzen.at",
+              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-1036821912"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Konjunktur: Einkaufsmanagerindex auf Fünfjahreshoch, offene Stellen sinken",
+          "text": "Der PMI der Privatwirtschaft lag im November bei 55,9, dem höchsten Stand seit fünf Jahren. Zugleich ging die Zahl offener Stellen im dritten Quartal auf 952.100 zurück (−7 % zum Vorquartal).",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/konjunktur-deutschland-einkaufsmanagerindex-auf-fuenfjahreshoch-offene-stellen"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-02",
           "title": "DAX setzt Erholung fort: Schluss bei 25.801 Punkten",
           "text": "Der DAX schloss 0,95 % im Plus bei 25.801,24 Punkten und stieg über seinen 50-Tage-Durchschnitt; der MDax gewann 1,06 %. Steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf bremsten die Rally nicht.",
           "src": [
@@ -862,14 +931,51 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-11-27",
-          "title": "Arbeitslosigkeit sinkt im November nur leicht auf 2,936 Millionen",
-          "text": "Laut Bundesagentur für Arbeit gab es 19.000 Arbeitslose weniger als im Oktober, aber 51.000 mehr als vor einem Jahr; die Herbstbelebung fiel schwach aus.",
+          "cat": "spo",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Handball-EM der Frauen: Deutschland startet am Freitag gegen Schweden",
+          "text": "Das DHB-Team trifft am 4. Dezember um 18 Uhr in Bratislava auf Schweden; seit zehn Jahren gab es kein Pflichtspiel-Sieg gegen die Skandinavierinnen. Bundestrainer Gaugisch warnte vor einem gefährlichen Gegner.",
           "src": [
             {
-              "n": "BA via presseportal",
-              "u": "https://www.presseportal.de/pm/6776/6399040"
+              "n": "Tagesspiegel",
+              "u": "https://www.tagesspiegel.de/sport/deutsche-handballerinnen-starten-in-die-em-gelingt-endlich-wieder-ein-sieg-gegen-schweden-16362081.html"
+            },
+            {
+              "n": "news.de/dpa",
+              "u": "https://www.news.de/sport/860242135/handballerinnen-starten-gegen-schweden-in-die-em-handball-em-2026-news-der-dpa-aktuell-zu-em-frauen-und-nationalteam/1/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-02",
+          "title": "DFB-Pokal: Frankfurt wirft Dortmund mit 5:2 raus",
+          "text": "Burkardt traf per Elfmeter, Ebnoutalib erzielte drei Tore; für den BVB trafen Silva und Nmecha. Für Dortmund war es die zweite Pflichtspielniederlage in Folge, vier Tage vor dem Derby gegen Schalke.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/regional/wdr/wdr-borussia-dortmund-geht-in-frankfurt-unter-100.html"
+            },
+            {
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/fussball/dfb-pokal/2026-2027/borussia-dortmund-scheitert-im-achtelfinale-an-eintracht-frankfurt-bvb-geht-am-ende-bei-sge-unter_sto23361013/story.shtml"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-02",
+          "title": "DFB-Pokal: Leipzig gewinnt Torspektakel in Leverkusen 5:4 n. V.",
+          "text": "Nkunku köpfte RB in der Schlussphase der Verlängerung zum Sieg; Leipzig liegt zweimal zurück. Die Viertelfinal-Auslosung ist laut Berichten am 13. Dezember.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html"
             }
           ]
         },
@@ -938,43 +1044,36 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-11-28",
-          "title": "Paderborn schlägt Schalke 8:1 – höchster Bundesliga-Sieg der Vereinsgeschichte",
-          "text": "Stefano Marino traf dreimal; Schalke steht mit 7 Punkten auf Rang 16.",
+          "cat": "soc",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Wetter: Frost zum Wochenende, ab Mitte nächster Woche Glatteis- und Schneegefahr",
+          "text": "Laut DWD liegen die Höchstwerte am Wochenende bei 0 bis 5 Grad mit verbreitetem Frost; im Nordwesten und Norden droht Glätte. Für Mittwoch, 9. Dezember, sind Regen mit Glatteisgefahr und teils Schnee möglich.",
           "src": [
             {
-              "n": "bundesliga.com",
-              "u": "https://www.bundesliga.com/de/bundesliga/news/sc-paderborn-07-fc-schalke-04-spieltag-11-spielbericht-highlights-40183"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-28",
-          "title": "HSV – Bayern 0:0: Kimmich sieht Rot, Bayern ohne Torschuss",
-          "text": "Kimmich flog nach Videobeweis wegen Haareziehens in der 44. Minute vom Platz; Hamburg hatte die besseren Chancen.",
-          "src": [
+              "n": "DWD",
+              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
+            },
             {
-              "n": "Tagesspiegel/dpa",
-              "u": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-kimmich-rot-bringt-bayern-in-bedrangnis-00-beim-hsv-16339777.html"
+              "n": "Heidelberg24",
+              "u": "https://www.heidelberg24.de/wetter/dwd-vorhersage-im-winter-milde-temperaturen-erwartet-94614582.html"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "today": true,
-          "title": "Wetter: Dauerfrost im Südosten, in der Nacht zu Donnerstag Glatteisgefahr",
-          "text": "Laut DWD drohen in der Nacht von der Rhön und Unterfranken bis zur Lausitz und Oberpfalz gefrierender Regen und örtlich Glatteis; ab Freitag folgt polare Kaltluft mit Schneeregenschauern im Nordosten.",
+          "title": "Bahn: Fahrplanwechsel am 13. Dezember, Deutschlandticket laut Berichten ab Januar teurer",
+          "text": "Die Fernverkehrspreise bleiben laut DB zum Fahrplanwechsel stabil; zusätzliche Sprinter verkehren zwischen Berlin und Stuttgart. Das Deutschlandticket soll laut Berichten ab 1. Januar 2027 66,80 € statt 63 € kosten.",
           "src": [
             {
-              "n": "DWD",
-              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/vhs_brd_node.html"
+              "n": "Bahnpedia",
+              "u": "https://bahnpedia.de/fahrplanwechsel-dezember-2026/"
             },
             {
-              "n": "wetter.com",
-              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-donnerstag-3-dezember-2026-gefaehrlicher-glatteisregen-franken-und-oberpfalz-aufgepasst-auch-hessen-bedroht_aid_6b0fbf1fa288117d420fbb49.html"
+              "n": "infranken.de",
+              "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
             }
           ]
         },
