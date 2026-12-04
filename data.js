@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-03T19:01:32+01:00",
+  "updated": "2026-12-04T01:10:10+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-03",
-      "title": "Mulino: Audienz bei König Charles III.",
-      "note": "Abschluss des Londonbesuchs, dazu Chatham-House-Forum; Themen Bildungskooperation und Meeresschutz",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-03",
-      "title": "Sinaproc-Warnung vor Regen und Gewittern endet",
-      "note": "Aviso gilt bis 3. Dezember",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-04",
@@ -38,9 +24,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
-      "start": "2026-12-05T18:15:00-05:00",
+      "start": "2026-12-05T18:00:00-05:00",
       "title": "LPF-Finale Apertura 2026: Plaza Amador – Árabe Unido",
-      "note": "Estadio Rommel Fernández; TVMAX"
+      "note": "Estadio Rommel Fernández; Übertragung RPC/Medcom GO"
     },
     {
       "country": "pa",
@@ -164,13 +150,6 @@ window.BRIEFING_DATA = {
       "title": "EZB-Zinsentscheid",
       "note": "Laut aktiencheck.de am 17. Dezember",
       "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-20",
-      "title": "Sorteo Extraordinario der Lotería Nacional / Día de Duelo Nacional",
-      "note": "Gedenktag der Invasion von 1989, verpflichtender Ruhetag",
-      "allDay": true
     }
   ],
   "countries": [
@@ -178,39 +157,190 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Trockenster Canal-November seit 77 Jahren, Mulino in London, Frauen-Elf 0:6 gegen Haiti, LPF-Finale am Samstag",
+      "tagline": "Mulino beim König, Beben 5,9 bei Tonosí, Kanal-Tiefgang sinkt, LPF-Finale am Samstag",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-02T19:10:56-05:00",
+      "updated": "2026-12-03T19:10:09-05:00",
       "lead": {
-        "title": "Panamakanal: trockenster November, weniger Transits ab 2027",
-        "text": "Die Kanalbehörde meldete den trockensten November seit 77 Jahren (rund 75 mm Regen). Die Transits sollen im Januar/Februar 2027 von 34 auf 32 pro Tag sinken. Parallel schloss Präsident Mulino seinen London-Besuch mit der IMO-Kandidatur ab, und die Frauen-Nationalelf schied mit 0:6 gegen Haiti aus."
+        "title": "Mulino beim König – und ein Beben in Azuero",
+        "text": "Präsident Mulino beschloss seinen London-Besuch mit der ersten Audienz eines panamaischen Präsidenten bei Charles III., der weitere Hilfe für den Wiederaufbau nach dem Oktober-Erdbeben zusagte. Zur Mittagszeit erschütterte ein neues Beben der Stärke 5,9 die Region Tonosí. Zugleich kündigte die Kanalbehörde an, den Tiefgang ab 27. Dezember auf 49 Fuß zu senken."
       },
       "stats": [
         {
-          "label": "Kanalregen im November",
-          "value": "75 mm",
-          "detail": "Trockenster November seit 77 Jahren (ACP)"
+          "label": "Kanal-Tiefgang ab 27.12.",
+          "value": "50 → 49 Fuß",
+          "detail": "Trockenster November der Geschichte (ACP)"
         },
         {
-          "label": "Panamakanal: Transits pro Tag",
-          "value": "34 → 32",
-          "detail": "Senkung für Jan./Feb. 2027 angekündigt"
+          "label": "Beben bei Tonosí",
+          "value": "M 5,9",
+          "detail": "12:42 Uhr, Nachbeben des Erdbebens vom 9. Oktober"
         },
         {
-          "label": "Play-In Concacaf W",
-          "value": "0:6",
-          "detail": "Haiti – Panamá in Texas; Panamá ausgeschieden"
+          "label": "Tötungsdelikte 2026",
+          "value": "536",
+          "detail": "64 % aufgeklärt, Rate 11 pro 100.000 (Stand 22.11.)"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "today": true,
+          "title": "Mulino beim König: Charles III. sagt Panamá weitere Hilfe zu",
+          "text": "Präsident Mulino wurde im Buckingham-Palast empfangen, erstmals für einen panamaischen Präsidenten. Charles III. sicherte weitere Unterstützung beim Wiederaufbau von Schulen und Krankenhäusern nach dem Oktober-Erdbeben zu und dankte für Panamás Einsatz für grüne Treibstoffe und Meeresschutz.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/mulino/mulino-se-reune-el-rey-carlos-iii-quien-reafirma-el-apoyo-del-reino-unido-panama-n6100388"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/03/el-rey-carlos-iii-recibe-a-mulino-en-londres-y-promete-ampliar-la-cooperacion-con-panama/"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/rey-carlos-tercero-recibe-jose-raul-mulino-palacio-viaje_1_2273834.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Generalstaatsanwalt fordert Sondersitzung des Gefängnisrates",
+          "text": "Procurador Luis Carlos Gómez bat Ministerin Dinoska Montalvo, den Consejo de Política Penitenciaria einzuberufen (Essensqualität, Fluchtprävention, Todesfälle). Der Rat tagte laut Anwaltskammer seit zwei Jahren nicht; nach dem Massenausbruch aus La Joyita am 1. Juni sind noch zwei Häftlinge flüchtig.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/procurador-pide-reunion-extraordinaria-del-consejo-de-politica-penitenciaria-GN27804057"
+            },
+            {
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/panama/nacionales/carceles-vuelven-al-banquillo-procurador-pide-reunion-urgente-para-revisar-comida-y-fugas-BN27805499"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Panamakanal senkt maximalen Tiefgang ab 27. Dezember auf 49 Fuß",
+          "text": "Wegen des trockensten Novembers der Geschichte sinkt der zulässige Tiefgang in den Neopanamax-Schleusen von 50 auf 49 Fuß (14,94 m). Die täglichen Transits sollen laut Administratorin Espino de Marotta im Januar/Februar 2027 von 34 auf 32 fallen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/03/el-canal-de-panama-reducira-el-calado-de-los-buques-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-de-panama-reducira-a-49-pies-el-calado-de-los-buques-neopanamax-ante-la-falta-de-lluvias/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Erdbeben der Stärke 5,9 bei Tonosí erschüttert Azuero",
+          "text": "Das Beben um 12:42 Uhr (Epizentrum rund 7 km westlich von Tonosí) wurde später teils mit Stärke 6 angegeben. Es liegt im Nachbebengebiet des Erdbebens vom 9. Oktober; offizielle Angaben zu Opfern oder Schäden gab es zunächst nicht.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/sismo-de-magnitud-59-sacude-tonosi-este-jueves-3-de-diciembre-LL27798003"
+            },
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/sociedad/tonosi-vuelve-sacudirse-reportan-sismo-preliminar-de-59-1282945"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "CSS: Medikamentenengpass durch Lieferanten und Erdbebenfolgen",
+          "text": "Die Sozialversicherung führt fehlenden Irbesartán auf Lieferausfälle und umverteilte Bestände nach dem Beben zurück; Mitte Dezember werden 5 Mio. Tabletten erwartet. Ein Lieferant wurde für ein Jahr gesperrt, die Versorgung liegt laut CSS bei rund 90 %.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/css-distribuye-24-millones-de-tabletas-de-irbesartan-y-preve-recibir-otros-5-millones-en-diciembre-FH27753655"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/css-inhabilita-a-proveedor-por-un-ano-para-contratos-de-irbesartan/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Panamá zählt 536 Tötungsdelikte in 2026, 64 % aufgeklärt",
+          "text": "Sicherheitsminister Frank Abrego nannte eine Rate von 11 pro 100.000 Einwohner; rund 193 Fälle sind offen. Die Daten reichen bis 22. November.",
+          "src": [
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/sociedad/abrego-asegura-que-el-64-de-los-homicidios-de-2026-han-sido-esclarecidos-1282878"
+            },
+            {
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/cronica-roja/abrego-reporta-536-homicidios-y-64-resueltos-en-2026-le-alcanza-al-barrio-para-dormir-tranquilo-AF27770624"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "today": true,
+          "title": "Meduca: 54.000 Lehrer-Laptops im Land, Verteilung wartet auf rechtliche Anpassungen",
+          "text": "Minister Ventura Vega zufolge sind die Geräte für Lehrkräfte bereits in Panamá; die Laptops für Schüler sollen ab 2027 verteilt werden.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/ministro/que-paso-las-laptops-del-meduca-ministro-explica-cuando-comenzara-la-entrega-n6100368"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "title": "Sinaproc/Imhpa: Regenwarnung galt bis 3. Dezember 23:59 Uhr",
+          "text": "Die Warnung vor Regen und Gewittern mit Hochwasser- und Erdrutschgefahr endete am Donnerstag; am Tag selbst fielen vor allem vereinzelte Schauer.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/aviso-vigilancia-lluvias-tormentas-imhpa_1_2273494.html"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/sinaproc/sinaproc-mantiene-aviso-prevencion-lluvias-y-tormentas-electricas-panama-n6100185"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-02",
+          "title": "LPF-Finale: Plaza Amador gegen Árabe Unido am Samstag",
+          "text": "Das Finale steigt am 5. Dezember um 18 Uhr im Estadio Rommel Fernández. Plaza Amador steht zum sechsten Mal in Folge im Endspiel, Árabe Unido nach rund neun Jahren wieder.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/deportes/plaza-amador-vs-arabe-unido-fecha-hora-y-donde-ver-la-final-la-lpf-n6100208"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/lpf/plaza-amador-vs-deportivo-arabe-unido-liga-panameña-de-futbol-boletos-entradas-final_1_2273358.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-02",
           "title": "Mulino in London: Panamá bewirbt sich um regionalen IMO-Sitz",
           "text": "Panamá hat bei einem Treffen mit dem IMO-Generalsekretär offiziell die Kandidatur für das künftige regionale Büro der Seeschifffahrtsorganisation für Lateinamerika eingereicht. Die Audienz bei König Charles III. ist laut Presidencia für Donnerstag, 3. Dezember, vorgesehen.",
           "src": [
@@ -225,26 +355,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-02",
-          "today": true,
-          "title": "Panamakanal: trockenster November seit 77 Jahren, Transits sollen 2027 sinken",
-          "text": "Laut ACP-Chefin Ilya Espino de Marotta fielen im November nur rund 75 mm Regen im Einzugsgebiet. Die täglichen Transits sollen zwischen Januar und Februar 2027 von 34 auf 32 sinken; im Dezember bleibt es bei den aktuellen Bedingungen. Ein offizielles ACP-Advisory steht noch aus.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/02/el-canal-de-panama-reducira-los-transitos-diarios-de-buques-en-2027-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-12-02",
-          "today": true,
           "title": "Frauen-Nationalelf verliert Play-In 0:6 gegen Haiti – WM-Traum 2027 vorbei",
           "text": "Haiti gewann in Texas klar, Brittany Raphino erzielte einen Hattrick; Haiti zieht in die interkontinentalen Playoffs ein, Panamá scheidet aus. Die Männer-Auswahl gibt ihren Kader für das Peru-Spiel am 6. Dezember bekannt.",
           "src": [
@@ -265,28 +377,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-02",
-          "today": true,
-          "title": "Sinaproc: Regen- und Gewitterwarnung bis 3. Dezember verlängert",
-          "text": "Betroffen sind u. a. Bocas del Toro, Veraguas, Colón, Panamá, Panamá Oeste und Darién; Sinaproc warnt vor Hochwasser und Erdrutschen. Das IMHPA erwartet im Karibikraum 10–40 % weniger Regen als üblich im Dezember–März (El Niño).",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/sinaproc/sinaproc-mantiene-aviso-prevencion-lluvias-y-tormentas-electricas-panama-n6100185"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lluvias-y-tormentas-en-panama-estas-son-las-areas-bajo-aviso-de-vigilancia-hasta-el-jueves-NE27761095"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://prensa.com/sociedad/fenomeno-de-el-nino-panama-se-encamina-a-una-estacion-seca-con-temperaturas-de-hasta-44-c"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-02",
-          "today": true,
           "title": "33 Schüler vertreten Panamá bei der Roboter-Olympiade in Puerto Rico",
           "text": "Die Delegation startet vom 8. bis 10. Dezember bei der World Robot Olympiad 2026.",
           "src": [
