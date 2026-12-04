@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-04T01:10:10+01:00",
+  "updated": "2026-12-04T19:01:02+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -9,12 +9,6 @@ window.BRIEFING_DATA = {
       "title": "Lotería: Gordito del Zodíaco (vorgezogen)",
       "note": "Erste der drei verlegten Dezember-Ziehungen",
       "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-04T18:00:00+01:00",
-      "title": "Handball-EM der Frauen: Deutschland – Schweden",
-      "note": "Auftakt in Bratislava, ZDF"
     },
     {
       "country": "de",
@@ -149,6 +143,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-17",
       "title": "EZB-Zinsentscheid",
       "note": "Laut aktiencheck.de am 17. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-18",
+      "title": "Bundestag: letzte reguläre Sitzung des Jahres",
+      "note": "Laut Bundestag-Bericht",
       "allDay": true
     }
   ],
@@ -796,39 +797,38 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Spritpreisdeckel und Rentenstreit, DAX 25.813 nach NSA-Warnung, Frankfurt wirft BVB raus, Leipzig im Pokalkrimi",
+      "tagline": "Rheinmetall führt DAX auf 25.917, Nawrath Zweiter im Hochfilzen-Sprint, Frost und Nebel zum Wochenende, Rentenkompromiss im Detail umstritten",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-03T19:01:32+01:00",
+      "updated": "2026-12-04T19:01:02+01:00",
       "lead": {
-        "title": "Merz wirbt in München um Forscher – Berlin sichert Botschaft in Kiew",
-        "text": "Bundeskanzler Merz eröffnete in München die Konferenz „Choose Europe“ und nannte die Wissenschaftsfreiheit einen Standortvorteil; Europa solle ein sicherer Hafen für freie Forschung bleiben. Einen Tag nach der Beschädigung der deutschen Botschaft in Kiew durch eine russische Drohne bekräftigte er die Unterstützung für die Ukraine. An der Börse bremsten Cybersicherheits-Sorgen den DAX, der kaum verändert schloss."
+        "title": "Rüstungswerte stützen den DAX – Rheinmetall nach Bundeswehr-Auftrag Spitzenreiter",
+        "text": "Der DAX schloss am Freitag 0,4 % im Plus bei 25.917 Punkten; Rheinmetall gewann nach einem Bundeswehr-Auftrag über 30-mm-Übungsmunition rund 4,6 %, bleibt aber seit Jahresbeginn etwa halbiert. Im Sport überraschte Philipp Nawrath als Zweiter im Biathlon-Sprint von Hochfilzen, die Handballerinnen starteten bei der EM gegen Schweden. Politisch bleibt die Rente nach 45 Beitragsjahren das Dauerthema der Koalition."
       },
       "stats": [
         {
           "label": "DAX-Schluss (Xetra)",
-          "value": "25.812,68",
-          "detail": "+0,04 %; Deutsche Börse −3,5 %, Daimler Truck +3,6 %"
+          "value": "25.917,05",
+          "detail": "+0,40 %; Rheinmetall +4,6 %, MDax 30.545,04 (+0,36 %)"
         },
         {
-          "label": "Einkaufsmanagerindex November",
-          "value": "55,9",
-          "detail": "Privatwirtschaft, höchster Stand seit fünf Jahren"
+          "label": "Biathlon-Sprint Hochfilzen (Männer)",
+          "value": "Nawrath 2.",
+          "detail": "+15,6 s hinter Sieger Einar Hedegart (NOR); erstes Podest der Saison"
         },
         {
-          "label": "DFB-Pokal: Frankfurt – Dortmund",
-          "value": "5:2",
-          "detail": "Achtelfinale am Mittwoch; Leipzig siegte 5:4 n. V. in Leverkusen"
+          "label": "Frost am zweiten Advent",
+          "value": "bis −7 °C",
+          "detail": "Laut DWD am Alpenrand und im Bayerischen Wald; dazu Nebel und Glätte"
         }
       ],
       "items": [
         {
           "cat": "pol",
           "date": "2026-12-03",
-          "today": true,
           "title": "Merz eröffnet „Choose Europe“-Konferenz in München",
           "text": "Der Kanzler nannte die Wissenschaftsfreiheit einen zentralen Wettbewerbsvorteil und Europa einen sicheren Hafen für freie Forschung. Laut Kommission sind seit dem Start 1,85 Mrd. € in über 100 Programme zugesagt (Angabe nicht unabhängig geprüft).",
           "src": [
@@ -882,7 +882,7 @@ window.BRIEFING_DATA = {
           "cat": "pol",
           "date": "2026-12-01",
           "title": "Rente: Koalition nähert sich Kompromiss bei der Rente nach 45 Beitragsjahren",
-          "text": "Laut Medienberichten soll der abschlagsfreie vorzeitige Renteneintritt nach 45 Beitragsjahren von 24 auf höchstens zwölf Monate begrenzt werden, mit Übergang bis 2047. Beschlossen ist das noch nicht; der Entwurf von Arbeitsminister Schweitzer wird angepasst.",
+          "text": "Laut Medienberichten soll der abschlagsfreie vorzeitige Renteneintritt nach 45 Beitragsjahren schrittweise eingeschränkt werden (bis 2047 auf zwölf Monate vor der Regelaltersgrenze); die Details werden in den Berichten unterschiedlich dargestellt. Der angepasste Gesetzentwurf muss noch ins Kabinett, die Junge Union kritisiert die lange Übergangsfrist.",
           "src": [
             {
               "n": "Euronews",
@@ -891,6 +891,10 @@ window.BRIEFING_DATA = {
             {
               "n": "buerger-geld.org",
               "u": "https://www.buerger-geld.org/news/rente/rente-nach-45-beitragsjahren-koalition-will-frist-zum-frueher-gehen-bis-2047-halbieren"
+            },
+            {
+              "n": "t-online",
+              "u": "https://t-online.de/nachrichten/deutschland/id_101559092/wie-sich-der-rentenkompromiss-auswirken-wuerde.html"
             }
           ]
         },
@@ -948,8 +952,41 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "today": true,
+          "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
+          "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-12231166"
+            },
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "today": true,
+          "title": "Rheinmetall führt den DAX nach Bundeswehr-Bestellung an",
+          "text": "Die Aktie legte laut onvista um 4,6 % zu, nachdem die Bundeswehr eine sechsstellige Zahl 30-mm-Übungspatronen bestellt hatte (Lieferung 2026–2028). Ein Analyst stuft den Auftrag angesichts von rund 78 Mrd. € Auftragsbestand als klein ein; seit Jahresbeginn liegt die Aktie etwa 50 % im Minus.",
+          "src": [
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
+            },
+            {
+              "n": "goldesel.de",
+              "u": "https://goldesel.de/aktien/news/rheinmetall-aktie-bundeswehr-bestellt-30-mm-ubungsmunition-im-millionenwert"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-03",
           "title": "DAX schließt kaum verändert bei 25.812,68 Punkten",
           "text": "Anfängliche Gewinne gab der Index nach einer NSA-Warnung zu Cybersicherheit wieder ab; Deutsche Börse (−3,5 %) und Münchener Rück (−2,5 %) belasteten, Daimler Truck (+3,6 %) führte. Der MDax legte 0,41 % auf 30.435,73 Punkte zu.",
           "src": [
@@ -966,7 +1003,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-03",
-          "today": true,
           "title": "Konjunktur: Einkaufsmanagerindex auf Fünfjahreshoch, offene Stellen sinken",
           "text": "Der PMI der Privatwirtschaft lag im November bei 55,9, dem höchsten Stand seit fünf Jahren. Zugleich ging die Zahl offener Stellen im dritten Quartal auf 952.100 zurück (−7 % zum Vorquartal).",
           "src": [
@@ -1022,8 +1058,41 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "spo",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "today": true,
+          "title": "Biathlon in Hochfilzen: Nawrath Zweiter im Sprint, Hettich-Walz Fünfte",
+          "text": "Philipp Nawrath holte fehlerfrei sein erstes Saisonpodest und lag 15,6 s hinter dem Norweger Einar Hedegart. Bei den Frauen gewann Lisa Vittozzi (ITA), Janina Hettich-Walz wurde nach einem Schießfehler Fünfte, 17,6 s hinter dem Podest.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/biathlon/nawrath-holt-erstes-saisonpodest,biathlon-sprint-maenner-112.html"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-04",
+          "today": true,
+          "title": "Handball-EM der Frauen: DHB-Team führt gegen Schweden, Endstand offen",
+          "text": "Beim EM-Auftakt in Bratislava führte Deutschland laut Live-Tickern zeitweise deutlich; die Angaben zum Pausenstand widersprechen sich, ein Endergebnis lag bei Redaktionsschluss nicht vor. Am Abend (20:30 Uhr) eröffnet Bayern gegen Paderborn den 12. Bundesliga-Spieltag.",
+          "src": [
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/handball/ehf-em-frauen/ma12000290/schweden_deutschland/liveticker/"
+            },
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-deutschland-schweden-heute-live-im-free-tv-und-livestream-dhb-frauen-legen-los"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-03",
           "title": "Handball-EM der Frauen: Deutschland startet am Freitag gegen Schweden",
           "text": "Das DHB-Team trifft am 4. Dezember um 18 Uhr in Bratislava auf Schweden; seit zehn Jahren gab es kein Pflichtspiel-Sieg gegen die Skandinavierinnen. Bundestrainer Gaugisch warnte vor einem gefährlichen Gegner.",
           "src": [
@@ -1135,25 +1204,24 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "today": true,
-          "title": "Wetter: Frost zum Wochenende, ab Mitte nächster Woche Glatteis- und Schneegefahr",
-          "text": "Laut DWD liegen die Höchstwerte am Wochenende bei 0 bis 5 Grad mit verbreitetem Frost; im Nordwesten und Norden droht Glätte. Für Mittwoch, 9. Dezember, sind Regen mit Glatteisgefahr und teils Schnee möglich.",
+          "title": "Wetter: Frost bis −7 Grad, Nebel und Glätte zum zweiten Advent",
+          "text": "Laut DWD sind bis auf Saarland, Rheinland-Pfalz und NRW fast alle Länder mit Warnstufe 1 (Frost/Glätte) belegt; teils dichter Nebel mit Sicht unter 150 m. Von Samstag bis Montag bleibt es wechselhaft mit Niederschlägen, in höheren Lagen als Schnee.",
           "src": [
             {
               "n": "DWD",
               "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
             },
             {
-              "n": "Heidelberg24",
-              "u": "https://www.heidelberg24.de/wetter/dwd-vorhersage-im-winter-milde-temperaturen-erwartet-94614582.html"
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101561044/wetterwarnungen-frost-glaette-und-nebel-treffen-regionen-in-deutschland.html"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-03",
-          "today": true,
           "title": "Bahn: Fahrplanwechsel am 13. Dezember, Deutschlandticket laut Berichten ab Januar teurer",
           "text": "Die Fernverkehrspreise bleiben laut DB zum Fahrplanwechsel stabil; zusätzliche Sprinter verkehren zwischen Berlin und Stuttgart. Das Deutschlandticket soll laut Berichten ab 1. Januar 2027 66,80 € statt 63 € kosten.",
           "src": [
