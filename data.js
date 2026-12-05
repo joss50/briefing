@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-05T01:10:11+01:00",
+  "updated": "2026-12-05T19:00:56+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-04T20:30:00+01:00",
-      "title": "Bundesliga 12. Spieltag: Bayern – Paderborn",
-      "note": "Freitagsspiel"
-    },
     {
       "country": "pa",
       "start": "2026-12-05T18:00:00-05:00",
@@ -875,35 +869,73 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Rheinmetall führt DAX auf 25.917, Nawrath Zweiter im Hochfilzen-Sprint, Frost und Nebel zum Wochenende, Rentenkompromiss im Detail umstritten",
+      "tagline": "Grüne beschließen Vermögensabgabe ab 100 Mio. €, BSW verliert vier Vizechefs, Schick-Hattrick in Leverkusen, Hettich-Walz aufs Podest",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-04T19:01:02+01:00",
+      "updated": "2026-12-05T19:00:56+01:00",
       "lead": {
-        "title": "Rüstungswerte stützen den DAX – Rheinmetall nach Bundeswehr-Auftrag Spitzenreiter",
-        "text": "Der DAX schloss am Freitag 0,4 % im Plus bei 25.917 Punkten; Rheinmetall gewann nach einem Bundeswehr-Auftrag über 30-mm-Übungsmunition rund 4,6 %, bleibt aber seit Jahresbeginn etwa halbiert. Im Sport überraschte Philipp Nawrath als Zweiter im Biathlon-Sprint von Hochfilzen, die Handballerinnen starteten bei der EM gegen Schweden. Politisch bleibt die Rente nach 45 Beitragsjahren das Dauerthema der Koalition."
+        "title": "Grünen-Parteitag setzt auf Wachstum und Vermögensabgabe – BSW im Richtungsstreit",
+        "text": "Die Grünen beschlossen auf ihrem Bundesparteitag in Berlin einen wachstumsorientierten Wirtschaftskurs und eine Abgabe auf Vermögen ab 100 Mio. Euro, gegen den Vorschlag des Vorstands (500 Mio.). Beim BSW traten vier stellvertretende Vorsitzende wegen des Verhältnisses zur AfD aus. Im Sport drehte Patrik Schick mit einem Hattrick Leverkusen gegen Gladbach, Janina Hettich-Walz wurde Dritte in Hochfilzen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Xetra)",
+          "label": "Grünen-Parteitag: Vermögensabgabe",
+          "value": "ab 100 Mio. €",
+          "detail": "55,8 % der Delegierten für den Antrag der Grünen Jugend (Vorstand: 500 Mio. €)"
+        },
+        {
+          "label": "DAX-Schluss Freitag (Xetra)",
           "value": "25.917,05",
-          "detail": "+0,40 %; Rheinmetall +4,6 %, MDax 30.545,04 (+0,36 %)"
+          "detail": "+0,40 %; Börse am Samstag geschlossen, Wochenplus rund 2 %"
         },
         {
-          "label": "Biathlon-Sprint Hochfilzen (Männer)",
-          "value": "Nawrath 2.",
-          "detail": "+15,6 s hinter Sieger Einar Hedegart (NOR); erstes Podest der Saison"
-        },
-        {
-          "label": "Frost am zweiten Advent",
-          "value": "bis −7 °C",
-          "detail": "Laut DWD am Alpenrand und im Bayerischen Wald; dazu Nebel und Glätte"
+          "label": "Leverkusen – Gladbach",
+          "value": "3:1",
+          "detail": "Schick-Hattrick (80., 89., 96.) nach 0:1-Rückstand; Leipzig – Mainz 1:3"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-05",
+          "today": true,
+          "title": "Grüne: Vermögensabgabe ab 100 Mio. Euro und Wachstumskurs beschlossen",
+          "text": "Der Bundesparteitag in Berlin stimmte mit 55,8 % für den Antrag der Grünen Jugend, sehr große Vermögen ab 100 Mio. € zu besteuern; der Vorstand wollte 500 Mio. €. Zugleich bekannten sich die Delegierten zu einer wachstumsorientierten Wirtschaftspolitik mit Deregulierung und Preisdeckeln in besonderen Fällen.",
+          "src": [
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-wollen-krisen-preisdeckel-und-vermoegenssteuer/100273880.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Gruener-Bundesparteitag/!6236407/"
+            },
+            {
+              "n": "Stuttgarter Nachrichten",
+              "u": "https://www.stuttgarter-nachrichten.de/politik/parteitag-in-berlin-gruene-wollen-vermoegen-ab-100-millionen-euro-besteuern-79821758.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-05",
+          "today": true,
+          "title": "BSW: Vier stellvertretende Vorsitzende treten aus",
+          "text": "Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti verlassen die Partei und begründen das mit einer „Lagerbildung mit der AfD“. Wagenknecht bedauert die Austritte und weist den Vorwurf zurück.",
+          "src": [
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275324.html"
+            },
+            {
+              "n": "Neue Westfälische",
+              "u": "https://www.nw.de/nachrichten/nachrichten/24478507_Wagenknecht-bedauert-Austritt-von-Gruendungsmitgliedern.html"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-03",
@@ -1013,25 +1045,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-11-29",
-          "title": "Sachsen-Anhalt: Wahl von AfD-Mann Siegmund zum Ministerpräsidenten am 8. Dezember, BSW entscheidend",
-          "text": "Der AfD fehlen mit 39 von 83 Sitzen drei Stimmen zur Mehrheit in den ersten beiden Wahlgängen (42 nötig); in einem dritten Wahlgang zählen nur abgegebene Stimmen. Das BSW (5 Sitze) will sich laut Berichten enthalten, die SPD plant Protest.",
-          "src": [
-            {
-              "n": "WirtschaftsWoche",
-              "u": "https://www.wiwo.de/politik/deutschland/ulrich-siegmund-wahl-zum-ministerpraesidenten-so-laeuft-es-am-8.-dezember-in-sachsen-anhalt/100273671.html"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-04",
-          "today": true,
           "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
           "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
           "src": [
@@ -1048,7 +1063,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-04",
-          "today": true,
           "title": "Rheinmetall führt den DAX nach Bundeswehr-Bestellung an",
           "text": "Die Aktie legte laut onvista um 4,6 % zu, nachdem die Bundeswehr eine sechsstellige Zahl 30-mm-Übungspatronen bestellt hatte (Lieferung 2026–2028). Ein Analyst stuft den Auftrag angesichts von rund 78 Mrd. € Auftragsbestand als klein ein; seit Jahresbeginn liegt die Aktie etwa 50 % im Minus.",
           "src": [
@@ -1136,8 +1150,90 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "spo",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "today": true,
+          "title": "Bundesliga: Schick-Hattrick dreht Leverkusen gegen Gladbach zum 3:1",
+          "text": "Nach 0:1-Rückstand traf Patrik Schick in der Schlussphase dreimal (80., 89., 96., zwei Elfmeter); Leverkusen ist Zweiter, Gladbach bleibt mit fünf Punkten Letzter.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
+            },
+            {
+              "n": "sport.ORF.at",
+              "u": "https://sport.orf.at/stories/3165871"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-05",
+          "today": true,
+          "title": "Bundesliga: Leipzig verliert erstes Heimspiel der Saison 1:3 gegen Mainz",
+          "text": "Nach acht Wechseln in der Startelf unterlag Leipzig Mainz trotz des Ausgleichs durch Rocco Reitz und fiel auf Rang fünf zurück.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
+            },
+            {
+              "n": "Sky Sport Austria",
+              "u": "https://www.skysportaustria.at/leipzig-patzer-gegen-mainz-schick-laesst-leverkusen-jubeln/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-05",
+          "today": true,
+          "title": "Biathlon: Hettich-Walz wird Dritte in der Verfolgung von Hochfilzen",
+          "text": "Janina Hettich-Walz holte mit nur einem Schießfehler ihr erstes Saisonpodest, Siegerin wurde Julia Simon (FRA) vor Karoline Offigstad Knotten (NOR).",
+          "src": [
+            {
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/biathlon/hochfilzen/2026/verfolgung-frauen-janina-hettich-walz-stuermt-aufs-podest-tannheimer-mit-aufholjagd-in-die-top-15-simon-sieg_sto23361776/story.shtml"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/biathlon/hettich-walz-stuermt-in-hochfilzen-auf-podest,biathlon-hochfilzen-frauen-verfolgung--100.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-04",
+          "title": "Bundesliga: Bayern gewinnt 1:0 gegen Paderborn und führt die Tabelle an",
+          "text": "Michael Olise traf in der 11. Minute, Ersatztorwart Sven Ulreich hielt den Sieg mit mehreren Paraden fest; Bayern fehlten unter anderem Neuer und Kane.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101562534/bundesliga-fc-bayern-zittert-sich-zum-sieg-gegen-aufsteiger-paderborn.html"
+            },
+            {
+              "n": "ESPN",
+              "u": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-04",
+          "title": "Handball-EM der Frauen: Deutschland schlägt Schweden 29:23",
+          "text": "Zum Auftakt in Bratislava führte das DHB-Team zur Pause 17:12; Antje Döll und Jenny Behrend warfen je sechs Tore.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
+            },
+            {
+              "n": "Sport1",
+              "u": "https://sport1.de/news/handball/frauen-em/2026/12/handball-em-deutschland-schweden-heute-live-im-free-tv-und-livestream-dhb-frauen-legen-los"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-04",
           "title": "Biathlon in Hochfilzen: Nawrath Zweiter im Sprint, Hettich-Walz Fünfte",
           "text": "Philipp Nawrath holte fehlerfrei sein erstes Saisonpodest und lag 15,6 s hinter dem Norweger Einar Hedegart. Bei den Frauen gewann Lisa Vittozzi (ITA), Janina Hettich-Walz wurde nach einem Schießfehler Fünfte, 17,6 s hinter dem Podest.",
           "src": [
@@ -1148,39 +1244,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Sportschau",
               "u": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "today": true,
-          "title": "Handball-EM der Frauen: DHB-Team führt gegen Schweden, Endstand offen",
-          "text": "Beim EM-Auftakt in Bratislava führte Deutschland laut Live-Tickern zeitweise deutlich; die Angaben zum Pausenstand widersprechen sich, ein Endergebnis lag bei Redaktionsschluss nicht vor. Am Abend (20:30 Uhr) eröffnet Bayern gegen Paderborn den 12. Bundesliga-Spieltag.",
-          "src": [
-            {
-              "n": "sport.de",
-              "u": "https://www.sport.de/handball/ehf-em-frauen/ma12000290/schweden_deutschland/liveticker/"
-            },
-            {
-              "n": "Sport1",
-              "u": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-deutschland-schweden-heute-live-im-free-tv-und-livestream-dhb-frauen-legen-los"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-03",
-          "title": "Handball-EM der Frauen: Deutschland startet am Freitag gegen Schweden",
-          "text": "Das DHB-Team trifft am 4. Dezember um 18 Uhr in Bratislava auf Schweden; seit zehn Jahren gab es kein Pflichtspiel-Sieg gegen die Skandinavierinnen. Bundestrainer Gaugisch warnte vor einem gefährlichen Gegner.",
-          "src": [
-            {
-              "n": "Tagesspiegel",
-              "u": "https://www.tagesspiegel.de/sport/deutsche-handballerinnen-starten-in-die-em-gelingt-endlich-wieder-ein-sieg-gegen-schweden-16362081.html"
-            },
-            {
-              "n": "news.de/dpa",
-              "u": "https://www.news.de/sport/860242135/handballerinnen-starten-gegen-schweden-in-die-em-handball-em-2026-news-der-dpa-aktuell-zu-em-frauen-und-nationalteam/1/"
             }
           ]
         },
@@ -1249,41 +1312,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-11-29",
-          "title": "Leverkusen dreht das Topspiel in Dortmund: 2:1, erste BVB-Niederlage der Saison",
-          "text": "Nmecha brachte den BVB früh in Führung (8.), Schick (69., Kopfball) und Fernández (80.) wendeten die Partie. Dortmund bleibt trotz der Niederlage Tabellenführer, die Plätze 1 bis 5 liegen nur zwei Punkte auseinander.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/regional/wdr/wdr-beherzte-leverkusener-ziehen-dem-bvb-den-stecker-102.html"
-            },
-            {
-              "n": "Sky Sport",
-              "u": "https://sport.sky.de/fussball/dortmund-vs-leverkusen/spielbericht/563401"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-11-29",
-          "title": "Bundesliga Sonntag: Augsburg schlägt Hoffenheim 4:0, Freiburg – Leipzig 2:2",
-          "text": "Hoffenheim verlor nach Platzverweis deutlich gegen Augsburg; Freiburg glich spät gegen Leipzig aus.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-bundesliga-heute-tabelle-und-liveticker-100.html"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-04",
-          "today": true,
           "title": "Wetter: Frost bis −7 Grad, Nebel und Glätte zum zweiten Advent",
           "text": "Laut DWD sind bis auf Saarland, Rheinland-Pfalz und NRW fast alle Länder mit Warnstufe 1 (Frost/Glätte) belegt; teils dichter Nebel mit Sicht unter 150 m. Von Samstag bis Montag bleibt es wechselhaft mit Niederschlägen, in höheren Lagen als Schnee.",
           "src": [
