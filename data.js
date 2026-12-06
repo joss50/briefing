@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-06T01:10:14+01:00",
+  "updated": "2026-12-06T19:00:54+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -16,18 +16,6 @@ window.BRIEFING_DATA = {
       "title": "Volleyball: Centroamericano U21 (Männer) beginnt",
       "note": "In Panamá bis 11. Dezember",
       "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-06T15:30:00+01:00",
-      "title": "Bundesliga: Schalke – Dortmund",
-      "note": "Revierderby, 12. Spieltag (Uhrzeit laut älterer Quelle)"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-06T18:00:00+01:00",
-      "title": "Handball-EM der Frauen: Deutschland – Serbien",
-      "note": "ARD"
     },
     {
       "country": "de",
@@ -939,39 +927,38 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Grüne beschließen Vermögensabgabe ab 100 Mio. €, BSW verliert vier Vizechefs, Schick-Hattrick in Leverkusen, Hettich-Walz aufs Podest",
+      "tagline": "Dortmund gewinnt Revierderby, Grünen-Vermögensabgabe und BSW-Streit nachwirkend, DAX vor Fed-Woche, Frost zum Nikolaus",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-05T19:00:56+01:00",
+      "updated": "2026-12-06T19:00:54+01:00",
       "lead": {
-        "title": "Grünen-Parteitag setzt auf Wachstum und Vermögensabgabe – BSW im Richtungsstreit",
-        "text": "Die Grünen beschlossen auf ihrem Bundesparteitag in Berlin einen wachstumsorientierten Wirtschaftskurs und eine Abgabe auf Vermögen ab 100 Mio. Euro, gegen den Vorschlag des Vorstands (500 Mio.). Beim BSW traten vier stellvertretende Vorsitzende wegen des Verhältnisses zur AfD aus. Im Sport drehte Patrik Schick mit einem Hattrick Leverkusen gegen Gladbach, Janina Hettich-Walz wurde Dritte in Hochfilzen."
+        "title": "Nikolaus-Sonntag: BVB gewinnt das Revierderby, Fed-Woche wirft Schatten voraus",
+        "text": "Borussia Dortmund gewann das Revierderby auf Schalke 1:0 durch ein Guirassy-Tor und rückte laut Berichten wieder an die Tabellenspitze. In der Politik wirken die Beschlüsse des Grünen-Parteitags und der BSW-Richtungsstreit vom Wochenende nach. Wirtschaftlich blickt der DAX nach zwei Gewinnwochen knapp unter 26.000 Punkten auf die Fed-Entscheidung am Mittwoch; das Wetter blieb frostig und neblig."
       },
       "stats": [
         {
-          "label": "Grünen-Parteitag: Vermögensabgabe",
-          "value": "ab 100 Mio. €",
-          "detail": "55,8 % der Delegierten für den Antrag der Grünen Jugend (Vorstand: 500 Mio. €)"
+          "label": "Revierderby: Schalke – Dortmund",
+          "value": "0:1",
+          "detail": "Guirassy (19.); Schalke weiter ohne Heimtor in der Saison"
         },
         {
           "label": "DAX-Schluss Freitag (Xetra)",
           "value": "25.917,05",
-          "detail": "+0,40 %; Börse am Samstag geschlossen, Wochenplus rund 2 %"
+          "detail": "Wochenausblick: 83 Punkte bis 26.000, Fed-Entscheid am Mittwoch"
         },
         {
-          "label": "Leverkusen – Gladbach",
-          "value": "3:1",
-          "detail": "Schick-Hattrick (80., 89., 96.) nach 0:1-Rückstand; Leipzig – Mainz 1:3"
+          "label": "Biathlon-Staffel Männer Hochfilzen",
+          "value": "Platz 4",
+          "detail": "Norwegen vor Italien; elf Strafrunden für Deutschland"
         }
       ],
       "items": [
         {
           "cat": "pol",
           "date": "2026-12-05",
-          "today": true,
           "title": "Grüne: Vermögensabgabe ab 100 Mio. Euro und Wachstumskurs beschlossen",
           "text": "Der Bundesparteitag in Berlin stimmte mit 55,8 % für den Antrag der Grünen Jugend, sehr große Vermögen ab 100 Mio. € zu besteuern; der Vorstand wollte 500 Mio. €. Zugleich bekannten sich die Delegierten zu einer wachstumsorientierten Wirtschaftspolitik mit Deregulierung und Preisdeckeln in besonderen Fällen.",
           "src": [
@@ -992,7 +979,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-05",
-          "today": true,
           "title": "BSW: Vier stellvertretende Vorsitzende treten aus",
           "text": "Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti verlassen die Partei und begründen das mit einer „Lagerbildung mit der AfD“. Wagenknecht bedauert die Austritte und weist den Vorwurf zurück.",
           "src": [
@@ -1116,6 +1102,23 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
+          "date": "2026-12-06",
+          "today": true,
+          "title": "Wochenausblick: DAX vor Fed-Woche knapp unter 26.000 Punkten",
+          "text": "Nach zwei Gewinnwochen fehlen dem DAX rund 83 Punkte zur 26.000er-Marke. Im Fokus stehen die Fed-Entscheidung am Mittwoch und die US-Verbraucherpreise am Donnerstag.",
+          "src": [
+            {
+              "n": "ARIVA.DE",
+              "u": "https://www.ariva.de/news/wochenausblick-dax-trotz-tech-schwaeche-auf-erholungskurs-12231049"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-analyse-wochenausblick-kw-50-fed-munich-re-airbus-broadcom-dax-aktien"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
           "date": "2026-12-04",
           "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
           "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
@@ -1203,25 +1206,38 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-11-30",
-          "title": "Inflationsrate sinkt im November auf 2,6 %",
-          "text": "Laut Destatis (vorläufig) fielen die Verbraucherpreise gegenüber Oktober um 0,5 %; die Kerninflation liegt bei 2,2 %, Energie war 9,6 % teurer als vor einem Jahr. Endgültige Zahlen folgen am 10. Dezember.",
+          "cat": "spo",
+          "date": "2026-12-06",
+          "today": true,
+          "title": "Revierderby: Dortmund gewinnt 1:0 auf Schalke",
+          "text": "Serhou Guirassy erzielte in der 19. Minute das Tor des Tages. Schalke bleibt in dieser Saison ohne Heimtor in der Bundesliga, der BVB kehrt laut Berichten an die Tabellenspitze zurück.",
           "src": [
             {
-              "n": "Destatis",
-              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html"
             },
             {
-              "n": "Börsen-Zeitung",
-              "u": "https://www.boersen-zeitung.de/konjunktur-politik/inflationsrate-sinkt-im-november-auf-26-prozent"
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-06",
+          "today": true,
+          "title": "Biathlon: Deutsche Männer-Staffel in Hochfilzen Vierte",
+          "text": "Norwegen gewann vor Italien. Das deutsche Quartett verpasste das Podest nach elf Strafrunden.",
+          "src": [
+            {
+              "n": "xc-ski.de",
+              "u": "https://www.xc-ski.de/events/biathlon-weltcup/biathlon-weltcup-news/biathlon-weltcup-hochfilzen-mit-gewaltigem-antritt-zum-sieg-norwegens-staffel-gewinnt-vor-italien/"
             }
           ]
         },
         {
           "cat": "spo",
           "date": "2026-12-05",
-          "today": true,
           "title": "Bundesliga: Schick-Hattrick dreht Leverkusen gegen Gladbach zum 3:1",
           "text": "Nach 0:1-Rückstand traf Patrik Schick in der Schlussphase dreimal (80., 89., 96., zwei Elfmeter); Leverkusen ist Zweiter, Gladbach bleibt mit fünf Punkten Letzter.",
           "src": [
@@ -1238,7 +1254,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-05",
-          "today": true,
           "title": "Bundesliga: Leipzig verliert erstes Heimspiel der Saison 1:3 gegen Mainz",
           "text": "Nach acht Wechseln in der Startelf unterlag Leipzig Mainz trotz des Ausgleichs durch Rocco Reitz und fiel auf Rang fünf zurück.",
           "src": [
@@ -1255,7 +1270,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-05",
-          "today": true,
           "title": "Biathlon: Hettich-Walz wird Dritte in der Verfolgung von Hochfilzen",
           "text": "Janina Hettich-Walz holte mit nur einem Schießfehler ihr erstes Saisonpodest, Siegerin wurde Julia Simon (FRA) vor Karoline Offigstad Knotten (NOR).",
           "src": [
@@ -1366,34 +1380,19 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-11-30",
-          "title": "DFB-Frauen verlieren 1:2 in Argentinien – erste Niederlage 2026",
-          "text": "Nüsken brachte Deutschland in La Plata in Führung (31.), Holzheier (43.) und Pereyra (57.) drehten die Partie; das DFB-Team traf zweimal Aluminium. Es war die erste Niederlage gegen Argentinien überhaupt und der erste Test unter WM-Bedingungen.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/fussball/frauen-nationalmannschaft/dfb-frauen-verlieren-ueberraschend-gegen-argentinien,dfb-frauen-verlieren-gegen-argentinien-100.html"
-            },
-            {
-              "n": "kicker",
-              "u": "https://www.kicker.de/argentinien-gegen-deutschland-2026-frauen-nationalteams-freundschaftsspiele-5275592/spielbericht"
-            }
-          ]
-        },
-        {
           "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Wetter: Frost bis −7 Grad, Nebel und Glätte zum zweiten Advent",
-          "text": "Laut DWD sind bis auf Saarland, Rheinland-Pfalz und NRW fast alle Länder mit Warnstufe 1 (Frost/Glätte) belegt; teils dichter Nebel mit Sicht unter 150 m. Von Samstag bis Montag bleibt es wechselhaft mit Niederschlägen, in höheren Lagen als Schnee.",
+          "date": "2026-12-06",
+          "today": true,
+          "title": "Nikolaus-Sonntag: Frost und Nebel, im Osten bis −10 Grad",
+          "text": "Zum zweiten Advent bleibt es kalt. Der DWD erwartet in Berlin/Brandenburg Nebel und Hochnebel mit −1 bis −4 Grad und örtlicher Glätte.",
           "src": [
             {
-              "n": "DWD",
-              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
+              "n": "daswetter.com",
+              "u": "https://www.daswetter.com/nachrichten/vorhersage/bibberwetter-am-nikolaus-sonntag-bis-minus-10-grad-jetzt-klopft-die-russenkalte-an-doch-dann-kommt-die-wende.html"
             },
             {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101561044/wetterwarnungen-frost-glaette-und-nebel-treffen-regionen-in-deutschland.html"
+              "n": "Volksstimme",
+              "u": "https://www.volksstimme.de/panorama/neblig-trubes-wetter-zum-nikolaus-wochenende-4367753"
             }
           ]
         },
@@ -1410,70 +1409,6 @@ window.BRIEFING_DATA = {
             {
               "n": "infranken.de",
               "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-30",
-          "title": "BGH: Bund haftet für Corona-Impfschäden aus Arztpraxen",
-          "text": "Der Bundesgerichtshof (III ZR 101/26) sieht den Bund als richtigen Anspruchsgegner für Amtshaftungsklagen nach Impfungen in privaten Praxen auf Grundlage der Coronavirus-Impfverordnung. Der Fall geht zurück ans OLG Stuttgart; der Kläger muss Fehler und Kausalität weiter selbst beweisen.",
-          "src": [
-            {
-              "n": "Bundesgerichtshof",
-              "u": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026234.html?nn=373332"
-            },
-            {
-              "n": "LTO",
-              "u": "https://www.lto.de/recht/nachrichten/n/bgh-iii-zr-101-26-corona-impfung-amtshaftung-bund-laender"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-30",
-          "title": "Trier: Weihnachtsmarkt wegen Gefährdungslage geschlossen, 22-Jähriger festgenommen",
-          "text": "Die Polizei sperrte den Markt nach Hinweisen auf eine Bedrohung und nahm einen 22-jährigen Verdächtigen fest; am Dienstag gab sie die Innenstadt wieder frei. Zu Motiv und Details gibt es bislang keine gesicherten amtlichen Angaben.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html"
-            },
-            {
-              "n": "Tagesspiegel/dpa",
-              "u": "https://www.tagesspiegel.de/gesellschaft/dpa-video-im-internet-loste-gefahrdungslage-aus-polizei-nimmt-22-jahrigen-verdachtigen-nach-flucht-in-trier-fest-16346501.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-30",
-          "title": "Hannover: Feuer in Studentenwohnheim, rund 70 Menschen gerettet",
-          "text": "Laut Feuerwehr blieb der Brand auf eine Wohnung begrenzt; zwölf Menschen kamen ins Krankenhaus. Als mögliche Ursache werden Adventskerzen genannt, die Ermittlungen laufen.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101552372/hannover-brand-in-studenten-wohnheim-feuerwehr-rettet-70-menschen.html"
-            },
-            {
-              "n": "Schwäbische/dpa",
-              "u": "https://www.schwaebische.de/panorama/feuer-in-studentenwohnheim-adventskerzen-als-ursache-5049156"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-11-30",
-          "title": "Cyber Monday: HDE erwartet mit Black Friday 6,2 Mrd. € Umsatz",
-          "text": "Verbraucherzentralen warnen vor Fake-Shops und Scheinrabatten; laut VZBV fielen 12 % der Online-Käufer binnen zwei Jahren auf einen Fake-Shop herein.",
-          "src": [
-            {
-              "n": "ms-aktuell",
-              "u": "https://ms-aktuell.de/welt/black-friday-umsatz-27-11-2026/"
-            },
-            {
-              "n": "digital-magazin",
-              "u": "https://digital-magazin.de/rabatte-black-week-verbraucherschuetzer-betrugsmaschen/"
             }
           ]
         }
