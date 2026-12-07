@@ -1,20 +1,13 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-07T01:10:08+01:00",
+  "updated": "2026-12-07T19:01:02+01:00",
   "agenda": [
     {
       "country": "pa",
       "start": "2026-12-06",
       "title": "Volleyball: Centroamericano U21 (Männer) beginnt",
       "note": "In Panamá bis 11. Dezember",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-07",
-      "title": "Bundestag: Sitzungswoche beginnt",
-      "note": "Plenum 9.–11. Dezember",
       "allDay": true
     },
     {
@@ -28,7 +21,14 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-08",
       "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten",
-      "note": "AfD-Kandidat Ulrich Siegmund (39 von 83 Sitzen), BSW will sich laut Berichten enthalten",
+      "note": "AfD-Kandidat Ulrich Siegmund; Proteste in Magdeburg angemeldet",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-08",
+      "title": "DWD: Glatteisgefahr",
+      "note": "Nordbayern Warnung vor markanter Glätte",
       "allDay": true
     },
     {
@@ -48,7 +48,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-09",
       "title": "Regierungsbefragung mit Bundeskanzler Merz",
-      "note": "Bundestag, Beginn der Plenarsitzung; DWD: Regen mit Glatteisgefahr möglich",
+      "note": "Bundestag, Sitzungswoche 9.–11. Dezember",
       "allDay": true
     },
     {
@@ -90,7 +90,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-13",
       "title": "Hoffenheim – Bayern München",
-      "note": "Bundesliga, 13. Spieltag",
+      "note": "Bundesliga",
       "allDay": true
     },
     {
@@ -926,35 +926,172 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Dortmund gewinnt Revierderby, Grünen-Vermögensabgabe und BSW-Streit nachwirkend, DAX vor Fed-Woche, Frost zum Nikolaus",
+      "tagline": "Vor der AfD-Wahl in Sachsen-Anhalt, DAX unter 26.000, Industrieaufträge brechen ein, Glatteis zum Dienstag",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-06T19:00:54+01:00",
+      "updated": "2026-12-07T19:01:02+01:00",
       "lead": {
-        "title": "Nikolaus-Sonntag: BVB gewinnt das Revierderby, Fed-Woche wirft Schatten voraus",
-        "text": "Borussia Dortmund gewann das Revierderby auf Schalke 1:0 durch ein Guirassy-Tor und rückte laut Berichten wieder an die Tabellenspitze. In der Politik wirken die Beschlüsse des Grünen-Parteitags und der BSW-Richtungsstreit vom Wochenende nach. Wirtschaftlich blickt der DAX nach zwei Gewinnwochen knapp unter 26.000 Punkten auf die Fed-Entscheidung am Mittwoch; das Wetter blieb frostig und neblig."
+        "title": "Sachsen-Anhalt vor der Ministerpräsidentenwahl, Konjunktur mit Dämpfern",
+        "text": "Einen Tag vor der Wahl im Magdeburger Landtag richtete sich der Blick auf Ulrich Siegmund (AfD), der Anspruch auf das Amt erhebt; Proteste und der Druck auf die CDU und Kanzler Merz prägten den Tag. Wirtschaftlich gab es Dämpfer: Die Industrieaufträge sanken im Oktober um 3,1 %, die Sentix-Stimmung trübte sich ein und der DAX schloss unter 25.800 Punkten."
       },
       "stats": [
         {
-          "label": "Revierderby: Schalke – Dortmund",
-          "value": "0:1",
-          "detail": "Guirassy (19.); Schalke weiter ohne Heimtor in der Saison"
+          "label": "DAX-Schluss (Xetra)",
+          "value": "25.799,36",
+          "detail": "−0,45 %; Infineon −3,5 % im Sog von Nvidia"
         },
         {
-          "label": "DAX-Schluss Freitag (Xetra)",
-          "value": "25.917,05",
-          "detail": "Wochenausblick: 83 Punkte bis 26.000, Fed-Entscheid am Mittwoch"
+          "label": "Auftragseingang Industrie Oktober",
+          "value": "−3,1 %",
+          "detail": "Auto −7,9 %, Maschinenbau −8,6 % zum Vormonat"
         },
         {
-          "label": "Biathlon-Staffel Männer Hochfilzen",
-          "value": "Platz 4",
-          "detail": "Norwegen vor Italien; elf Strafrunden für Deutschland"
+          "label": "Sentix-Konjunkturindex Dezember",
+          "value": "−7,3",
+          "detail": "Vormonat −3,3"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-07",
+          "today": true,
+          "title": "Sachsen-Anhalt: Spannung vor Ministerpräsidentenwahl, Proteste in Magdeburg erwartet",
+          "text": "Am Dienstag stellt sich AfD-Kandidat Ulrich Siegmund im Landtag zur Wahl; für die Mehrheit fehlen ihm laut Berichten mindestens drei Stimmen über die 39 AfD-Mandate hinaus. Die Polizei rechnet mit mehreren Demonstrationen, die CDU in Sachsen-Anhalt gilt als gespalten, der Fall setzt die Bundes-CDU und Kanzler Merz unter Druck.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101562916/ministerpraesidentenwahl-sachsen-anhalt-proteste-in-magdeburg-erwartet.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "today": true,
+          "title": "DAX schließt 0,45 % im Minus bei 25.799 Punkten",
+          "text": "Der Leitindex scheiterte nach der starken Vorwoche weiter an der 26.000er-Marke; Tageshoch 25.936, Tagestief 25.782 Punkte. Belastet wurden Chipwerte durch die Nvidia-Turbulenzen, Infineon verlor 3,5 %.",
+          "src": [
+            {
+              "n": "finanzen.net",
+              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-16106288"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/infineon-aktie-tecdax-verlierer-des-tages-2026-12-07"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "today": true,
+          "title": "Industrieaufträge brechen im Oktober um 3,1 % ein",
+          "text": "Laut Destatis sank der reale Auftragseingang im Verarbeitenden Gewerbe zum Vormonat, besonders in Autoindustrie (−7,9 %) und Maschinenbau (−8,6 %). Die Inlandsaufträge fielen um 10,5 %, die Auslandsaufträge legten um 2,1 % zu.",
+          "src": [
+            {
+              "n": "Destatis",
+              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "today": true,
+          "title": "Sentix-Konjunkturindex Deutschland fällt im Dezember auf −7,3",
+          "text": "Nach −3,3 im November trübt sich die Stimmung laut Sentix ein; genannt werden hohe Standort- und Energiekosten sowie die Sorge vor einer Gasmangellage im Winter.",
+          "src": [
+            {
+              "n": "finanzen.at",
+              "u": "https://www.finanzen.at/nachrichten/aktien/sentix-konjunkturindex-deutschland-im-dezember-wieder-schwacher-1036828185"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-07",
+          "today": true,
+          "title": "DWD warnt vor Glatteis in der Nacht zu Dienstag",
+          "text": "Regen und Schnee treffen auf gefrorene Böden: Erhöhte Glatteisgefahr vom Mittelgebirgsraum, am Dienstag auch im Süden; in Nordbayern gilt eine Warnung vor markanter Glätte.",
+          "src": [
+            {
+              "n": "DWD Warnlagebericht",
+              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+            },
+            {
+              "n": "Stuttgarter Zeitung",
+              "u": "https://www.stuttgarter-zeitung.de/lokales/baden-wuerttemberg/glatteiswarnung-fuer-baden-wuerttemberg-diese-landkreise-sind-betroffen-79828204.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-06",
+          "title": "Handball-EM der Frauen: Deutschland schlägt Serbien 33:13",
+          "text": "Das DHB-Team gewann in Bratislava klar und hat die Hauptrunde sicher; der Gruppensieg ist so gut wie perfekt. Am Dienstag folgt die Slowakei.",
+          "src": [
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-der-frauen-deutschland-serbien-live-im-free-tv-livestream-ticker"
+            },
+            {
+              "n": "Handball-Team",
+              "u": "https://handball.nationalmannschaft.net/frauen-em-2026-deutschland-serbien-liveticker/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-06",
+          "title": "Revierderby: Dortmund gewinnt 1:0 auf Schalke",
+          "text": "Serhou Guirassy erzielte in der 19. Minute das Tor des Tages. Schalke bleibt in dieser Saison ohne Heimtor in der Bundesliga, der BVB kehrt laut Berichten an die Tabellenspitze zurück.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html"
+            },
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-06",
+          "title": "Biathlon: Deutsche Männer-Staffel in Hochfilzen Vierte",
+          "text": "Norwegen gewann vor Italien. Das deutsche Quartett verpasste das Podest nach elf Strafrunden.",
+          "src": [
+            {
+              "n": "xc-ski.de",
+              "u": "https://www.xc-ski.de/events/biathlon-weltcup/biathlon-weltcup-news/biathlon-weltcup-hochfilzen-mit-gewaltigem-antritt-zum-sieg-norwegens-staffel-gewinnt-vor-italien/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-06",
+          "title": "Nikolaus-Sonntag: Frost und Nebel, im Osten bis −10 Grad",
+          "text": "Zum zweiten Advent bleibt es kalt. Der DWD erwartet in Berlin/Brandenburg Nebel und Hochnebel mit −1 bis −4 Grad und örtlicher Glätte.",
+          "src": [
+            {
+              "n": "daswetter.com",
+              "u": "https://www.daswetter.com/nachrichten/vorhersage/bibberwetter-am-nikolaus-sonntag-bis-minus-10-grad-jetzt-klopft-die-russenkalte-an-doch-dann-kommt-die-wende.html"
+            },
+            {
+              "n": "Volksstimme",
+              "u": "https://www.volksstimme.de/panorama/neblig-trubes-wetter-zum-nikolaus-wochenende-4367753"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-05",
@@ -988,249 +1125,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Neue Westfälische",
               "u": "https://www.nw.de/nachrichten/nachrichten/24478507_Wagenknecht-bedauert-Austritt-von-Gruendungsmitgliedern.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-03",
-          "title": "Merz eröffnet „Choose Europe“-Konferenz in München",
-          "text": "Der Kanzler nannte die Wissenschaftsfreiheit einen zentralen Wettbewerbsvorteil und Europa einen sicheren Hafen für freie Forschung. Laut Kommission sind seit dem Start 1,85 Mrd. € in über 100 Programme zugesagt (Angabe nicht unabhängig geprüft).",
-          "src": [
-            {
-              "n": "Bundesregierung",
-              "u": "https://www.bundesregierung.de/breg-de/aktuelles/choose-europe-konferenz-2463676"
-            },
-            {
-              "n": "Bundeskanzler.de",
-              "u": "https://www.bundeskanzler.de/bk-de/aktuelles/teilnahme-an-der-choose-europe-konferenz-in-muenchen-2462998"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-02",
-          "title": "Deutsche Botschaft in Kiew bei russischem Angriff beschädigt",
-          "text": "Nach Angaben von Kanzler Merz wurden Fassade und Fenster beschädigt, nachdem eine russische Drohne am Gebäude einschlug oder abstürzte; Verletzte werden nicht gemeldet. Merz kündigte an, die Unterstützung der Ukraine unbeirrt fortzusetzen.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html"
-            },
-            {
-              "n": "Stuttgarter Zeitung/dpa",
-              "u": "https://www.stuttgarter-zeitung.de/politik/ukraine-krieg-merz-deutsche-botschaft-in-kiew-bei-angriffen-beschaedigt-79811573.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-02",
-          "title": "Kabinett beschließt Spritpreisdeckel",
-          "text": "Das Kabinett hat das Kraftstoffhöchstpreisgesetz beschlossen: Höchstpreise für Benzin und Diesel, an Autobahntankstellen mit Aufschlag, zunächst befristet bis Ende März. Laut ZDF gilt der Deckel ab 4. Januar (ein anderer Bericht nennt den 1.); das RWI hält die Entlastung für vernachlässigbar.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/spritpreisdeckel-kabinett-schickt-das-gesetz-in-den-bundestag-reiche-warnt-vor"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-01",
-          "title": "Rente: Koalition nähert sich Kompromiss bei der Rente nach 45 Beitragsjahren",
-          "text": "Laut Medienberichten soll der abschlagsfreie vorzeitige Renteneintritt nach 45 Beitragsjahren schrittweise eingeschränkt werden (bis 2047 auf zwölf Monate vor der Regelaltersgrenze); die Details werden in den Berichten unterschiedlich dargestellt. Der angepasste Gesetzentwurf muss noch ins Kabinett, die Junge Union kritisiert die lange Übergangsfrist.",
-          "src": [
-            {
-              "n": "Euronews",
-              "u": "https://de.euronews.com/2026/12/01/koalition-einigt-sich-bei-rente-aber-wieder-alles-anders"
-            },
-            {
-              "n": "buerger-geld.org",
-              "u": "https://www.buerger-geld.org/news/rente/rente-nach-45-beitragsjahren-koalition-will-frist-zum-frueher-gehen-bis-2047-halbieren"
-            },
-            {
-              "n": "t-online",
-              "u": "https://t-online.de/nachrichten/deutschland/id_101559092/wie-sich-der-rentenkompromiss-auswirken-wuerde.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-01",
-          "title": "Koalition einigt sich auf EEG-Novelle und Netzpaket",
-          "text": "Union und SPD haben sich laut Berichten darauf verständigt, die Einspeisevergütung für kleine Solaranlagen vorerst zu erhalten; das Gesetz soll im Januar greifen, wenn die EU zustimmt. Einzelfragen sind nach Medienberichten noch zu klären, die Grünen kritisieren die Einigung.",
-          "src": [
-            {
-              "n": "Tagesspiegel",
-              "u": "https://www.tagesspiegel.de/politik/gerade-noch-rechtzeitig-einigung-der-koalition-bei-eeg-novelle-und-netzpaket-16349387.html"
-            },
-            {
-              "n": "WirtschaftsWoche",
-              "u": "https://www.wiwo.de/politik/deutschland/energiepolitik-koalition-erzielt-einigung-bei-eeg-reform-und-netzpaket/100273855.html"
-            },
-            {
-              "n": "Handelsblatt",
-              "u": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-01",
-          "title": "Pistorius besucht Panzerbrigade 45 in Litauen",
-          "text": "Der Verteidigungsminister besuchte die Baustelle in Rūdninkai und die Soldaten in Rokantiškės. Laut BMVg liegen Infrastruktur und Personalaufbau im Zeitplan, bis Ende 2027 sollen rund 4.800 Soldaten dort dienen.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/pistorius-reise-litauen-brigade-100.html"
-            },
-            {
-              "n": "BMVg",
-              "u": "https://www.bmvg.de/de/aktuelles/brigade-litauen-aufbau-infrastruktur-personal-soll-6177634"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-06",
-          "today": true,
-          "title": "Wochenausblick: DAX vor Fed-Woche knapp unter 26.000 Punkten",
-          "text": "Nach zwei Gewinnwochen fehlen dem DAX rund 83 Punkte zur 26.000er-Marke. Im Fokus stehen die Fed-Entscheidung am Mittwoch und die US-Verbraucherpreise am Donnerstag.",
-          "src": [
-            {
-              "n": "ARIVA.DE",
-              "u": "https://www.ariva.de/news/wochenausblick-dax-trotz-tech-schwaeche-auf-erholungskurs-12231049"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-analyse-wochenausblick-kw-50-fed-munich-re-airbus-broadcom-dax-aktien"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
-          "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-12231166"
-            },
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Rheinmetall führt den DAX nach Bundeswehr-Bestellung an",
-          "text": "Die Aktie legte laut onvista um 4,6 % zu, nachdem die Bundeswehr eine sechsstellige Zahl 30-mm-Übungspatronen bestellt hatte (Lieferung 2026–2028). Ein Analyst stuft den Auftrag angesichts von rund 78 Mrd. € Auftragsbestand als klein ein; seit Jahresbeginn liegt die Aktie etwa 50 % im Minus.",
-          "src": [
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
-            },
-            {
-              "n": "goldesel.de",
-              "u": "https://goldesel.de/aktien/news/rheinmetall-aktie-bundeswehr-bestellt-30-mm-ubungsmunition-im-millionenwert"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-03",
-          "title": "DAX schließt kaum verändert bei 25.812,68 Punkten",
-          "text": "Anfängliche Gewinne gab der Index nach einer NSA-Warnung zu Cybersicherheit wieder ab; Deutsche Börse (−3,5 %) und Münchener Rück (−2,5 %) belasteten, Daimler Truck (+3,6 %) führte. Der MDax legte 0,41 % auf 30.435,73 Punkte zu.",
-          "src": [
-            {
-              "n": "dpa-AFX/ARIVA",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-erholung-stockt-12229812"
-            },
-            {
-              "n": "finanzen.at",
-              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-1036821912"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-03",
-          "title": "Konjunktur: Einkaufsmanagerindex auf Fünfjahreshoch, offene Stellen sinken",
-          "text": "Der PMI der Privatwirtschaft lag im November bei 55,9, dem höchsten Stand seit fünf Jahren. Zugleich ging die Zahl offener Stellen im dritten Quartal auf 952.100 zurück (−7 % zum Vorquartal).",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/konjunktur-deutschland-einkaufsmanagerindex-auf-fuenfjahreshoch-offene-stellen"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-02",
-          "title": "DAX setzt Erholung fort: Schluss bei 25.801 Punkten",
-          "text": "Der DAX schloss 0,95 % im Plus bei 25.801,24 Punkten und stieg über seinen 50-Tage-Durchschnitt; der MDax gewann 1,06 %. Steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf bremsten die Rally nicht.",
-          "src": [
-            {
-              "n": "finanzen.net/dpa-AFX",
-              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-16098733"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-95-prozent-hoeher-erholung-setzt-sich-fort/70586743"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-01",
-          "title": "Ausblick 2027: Ökonomen erwarten 1,0 % Wachstum nach 1,3 % in diesem Jahr",
-          "text": "Laut dpa-AFX-Ausblick rechnen Sachverständigenrat und EU-Kommission mit 1,0 % Wachstum 2027; IW-Ökonom Grömling warnt vor nachlassendem Schwung der Erholung.",
-          "src": [
-            {
-              "n": "onvista/dpa-AFX",
-              "u": "https://www.onvista.de/news/2026/12-01-ausblick-2027-deutsche-wirtschaft-strohfeuer-oder-staerkephase-0-10-26584057"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "today": true,
-          "title": "Revierderby: Dortmund gewinnt 1:0 auf Schalke",
-          "text": "Serhou Guirassy erzielte in der 19. Minute das Tor des Tages. Schalke bleibt in dieser Saison ohne Heimtor in der Bundesliga, der BVB kehrt laut Berichten an die Tabellenspitze zurück.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "today": true,
-          "title": "Biathlon: Deutsche Männer-Staffel in Hochfilzen Vierte",
-          "text": "Norwegen gewann vor Italien. Das deutsche Quartett verpasste das Podest nach elf Strafrunden.",
-          "src": [
-            {
-              "n": "xc-ski.de",
-              "u": "https://www.xc-ski.de/events/biathlon-weltcup/biathlon-weltcup-news/biathlon-weltcup-hochfilzen-mit-gewaltigem-antritt-zum-sieg-norwegens-staffel-gewinnt-vor-italien/"
             }
           ]
         },
@@ -1283,6 +1177,38 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
+          "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-12231166"
+            },
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "Rheinmetall führt den DAX nach Bundeswehr-Bestellung an",
+          "text": "Die Aktie legte laut onvista um 4,6 % zu, nachdem die Bundeswehr eine sechsstellige Zahl 30-mm-Übungspatronen bestellt hatte (Lieferung 2026–2028). Ein Analyst stuft den Auftrag angesichts von rund 78 Mrd. € Auftragsbestand als klein ein; seit Jahresbeginn liegt die Aktie etwa 50 % im Minus.",
+          "src": [
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
+            },
+            {
+              "n": "goldesel.de",
+              "u": "https://goldesel.de/aktien/news/rheinmetall-aktie-bundeswehr-bestellt-30-mm-ubungsmunition-im-millionenwert"
+            }
+          ]
+        },
+        {
           "cat": "spo",
           "date": "2026-12-04",
           "title": "Bundesliga: Bayern gewinnt 1:0 gegen Paderborn und führt die Tabelle an",
@@ -1331,6 +1257,118 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "pol",
+          "date": "2026-12-03",
+          "title": "Merz eröffnet „Choose Europe“-Konferenz in München",
+          "text": "Der Kanzler nannte die Wissenschaftsfreiheit einen zentralen Wettbewerbsvorteil und Europa einen sicheren Hafen für freie Forschung. Laut Kommission sind seit dem Start 1,85 Mrd. € in über 100 Programme zugesagt (Angabe nicht unabhängig geprüft).",
+          "src": [
+            {
+              "n": "Bundesregierung",
+              "u": "https://www.bundesregierung.de/breg-de/aktuelles/choose-europe-konferenz-2463676"
+            },
+            {
+              "n": "Bundeskanzler.de",
+              "u": "https://www.bundeskanzler.de/bk-de/aktuelles/teilnahme-an-der-choose-europe-konferenz-in-muenchen-2462998"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-03",
+          "title": "DAX schließt kaum verändert bei 25.812,68 Punkten",
+          "text": "Anfängliche Gewinne gab der Index nach einer NSA-Warnung zu Cybersicherheit wieder ab; Deutsche Börse (−3,5 %) und Münchener Rück (−2,5 %) belasteten, Daimler Truck (+3,6 %) führte. Der MDax legte 0,41 % auf 30.435,73 Punkte zu.",
+          "src": [
+            {
+              "n": "dpa-AFX/ARIVA",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-erholung-stockt-12229812"
+            },
+            {
+              "n": "finanzen.at",
+              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-1036821912"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-03",
+          "title": "Konjunktur: Einkaufsmanagerindex auf Fünfjahreshoch, offene Stellen sinken",
+          "text": "Der PMI der Privatwirtschaft lag im November bei 55,9, dem höchsten Stand seit fünf Jahren. Zugleich ging die Zahl offener Stellen im dritten Quartal auf 952.100 zurück (−7 % zum Vorquartal).",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/konjunktur-deutschland-einkaufsmanagerindex-auf-fuenfjahreshoch-offene-stellen"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-03",
+          "title": "Bahn: Fahrplanwechsel am 13. Dezember, Deutschlandticket laut Berichten ab Januar teurer",
+          "text": "Die Fernverkehrspreise bleiben laut DB zum Fahrplanwechsel stabil; zusätzliche Sprinter verkehren zwischen Berlin und Stuttgart. Das Deutschlandticket soll laut Berichten ab 1. Januar 2027 66,80 € statt 63 € kosten.",
+          "src": [
+            {
+              "n": "Bahnpedia",
+              "u": "https://bahnpedia.de/fahrplanwechsel-dezember-2026/"
+            },
+            {
+              "n": "infranken.de",
+              "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-02",
+          "title": "Deutsche Botschaft in Kiew bei russischem Angriff beschädigt",
+          "text": "Nach Angaben von Kanzler Merz wurden Fassade und Fenster beschädigt, nachdem eine russische Drohne am Gebäude einschlug oder abstürzte; Verletzte werden nicht gemeldet. Merz kündigte an, die Unterstützung der Ukraine unbeirrt fortzusetzen.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html"
+            },
+            {
+              "n": "Stuttgarter Zeitung/dpa",
+              "u": "https://www.stuttgarter-zeitung.de/politik/ukraine-krieg-merz-deutsche-botschaft-in-kiew-bei-angriffen-beschaedigt-79811573.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-02",
+          "title": "Kabinett beschließt Spritpreisdeckel",
+          "text": "Das Kabinett hat das Kraftstoffhöchstpreisgesetz beschlossen: Höchstpreise für Benzin und Diesel, an Autobahntankstellen mit Aufschlag, zunächst befristet bis Ende März. Laut ZDF gilt der Deckel ab 4. Januar (ein anderer Bericht nennt den 1.); das RWI hält die Entlastung für vernachlässigbar.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/spritpreisdeckel-kabinett-schickt-das-gesetz-in-den-bundestag-reiche-warnt-vor"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-02",
+          "title": "DAX setzt Erholung fort: Schluss bei 25.801 Punkten",
+          "text": "Der DAX schloss 0,95 % im Plus bei 25.801,24 Punkten und stieg über seinen 50-Tage-Durchschnitt; der MDax gewann 1,06 %. Steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf bremsten die Rally nicht.",
+          "src": [
+            {
+              "n": "finanzen.net/dpa-AFX",
+              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-16098733"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-95-prozent-hoeher-erholung-setzt-sich-fort/70586743"
+            }
+          ]
+        },
+        {
           "cat": "spo",
           "date": "2026-12-02",
           "title": "DFB-Pokal: Frankfurt wirft Dortmund mit 5:2 raus",
@@ -1359,55 +1397,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Sportschau",
               "u": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-01",
-          "title": "DFB-Pokal: Bayern schlägt Hertha 6:1 und zieht ins Viertelfinale ein",
-          "text": "Michael Olise eröffnete früh, Pavlović erzielte einen Hattrick, Bischof traf zum 4:1 (Hertha: Sessa). Torwart Urbig musste verletzt vom Platz.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/fussball/dfb-pokal/id_101556408/dfb-pokal-fc-bayern-dominant-gegen-hertha-aber-bangen-um-jonas-urbig.html"
-            },
-            {
-              "n": "SRF",
-              "u": "https://www.srf.ch/sport/fussball/internationale-ligen/achtelfinals-im-dfb-pokal-6-1-bayern-schiesst-sich-gegen-hertha-den-frust-von-der-seele"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "today": true,
-          "title": "Nikolaus-Sonntag: Frost und Nebel, im Osten bis −10 Grad",
-          "text": "Zum zweiten Advent bleibt es kalt. Der DWD erwartet in Berlin/Brandenburg Nebel und Hochnebel mit −1 bis −4 Grad und örtlicher Glätte.",
-          "src": [
-            {
-              "n": "daswetter.com",
-              "u": "https://www.daswetter.com/nachrichten/vorhersage/bibberwetter-am-nikolaus-sonntag-bis-minus-10-grad-jetzt-klopft-die-russenkalte-an-doch-dann-kommt-die-wende.html"
-            },
-            {
-              "n": "Volksstimme",
-              "u": "https://www.volksstimme.de/panorama/neblig-trubes-wetter-zum-nikolaus-wochenende-4367753"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-03",
-          "title": "Bahn: Fahrplanwechsel am 13. Dezember, Deutschlandticket laut Berichten ab Januar teurer",
-          "text": "Die Fernverkehrspreise bleiben laut DB zum Fahrplanwechsel stabil; zusätzliche Sprinter verkehren zwischen Berlin und Stuttgart. Das Deutschlandticket soll laut Berichten ab 1. Januar 2027 66,80 € statt 63 € kosten.",
-          "src": [
-            {
-              "n": "Bahnpedia",
-              "u": "https://bahnpedia.de/fahrplanwechsel-dezember-2026/"
-            },
-            {
-              "n": "infranken.de",
-              "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
             }
           ]
         }
