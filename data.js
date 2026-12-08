@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-08T01:10:31+01:00",
+  "updated": "2026-12-08T19:00:55+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -12,23 +12,15 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-08",
-      "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten",
-      "note": "AfD-Kandidat Ulrich Siegmund; Proteste in Magdeburg angemeldet",
-      "allDay": true
+      "start": "2026-12-08T21:00:00+01:00",
+      "title": "Champions League: Bayern München – Slavia Prag",
+      "note": "6. Spieltag"
     },
     {
       "country": "de",
-      "start": "2026-12-08",
-      "title": "DWD: Glatteisgefahr",
-      "note": "Nordbayern Warnung vor markanter Glätte",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-08T18:00:00+01:00",
-      "title": "Handball-EM der Frauen: Slowakei – Deutschland",
-      "note": "ARD"
+      "start": "2026-12-08T21:00:00+01:00",
+      "title": "Champions League: Manchester United – RB Leipzig",
+      "note": "6. Spieltag; Anstoßzeit laut Sportschau"
     },
     {
       "country": "pa",
@@ -47,8 +39,22 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-10",
+      "title": "Bundestag: Abstimmung über Reservestärkungsgesetz",
+      "note": "Reservisten auch außerhalb des Spannungs-/Verteidigungsfalls",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-10",
+      "title": "Ministerpräsidentenkonferenz mit Kanzler Merz",
+      "note": "Schwerpunkt Staatsmodernisierung",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-10",
       "title": "Destatis: endgültige Inflationszahlen November",
-      "note": "Vorläufig 2,6 %; Bundestag u. a. Luftverkehrsgesetz-Novelle",
+      "note": "Vorläufig 2,6 %",
       "allDay": true
     },
     {
@@ -686,56 +692,165 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Vor der AfD-Wahl in Sachsen-Anhalt, DAX unter 26.000, Industrieaufträge brechen ein, Glatteis zum Dienstag",
+      "tagline": "Erster AfD-Ministerpräsident in Sachsen-Anhalt, Kommunen ohne Finanzzusage, DAX 25.759, Eisregen",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-07T19:01:02+01:00",
+      "updated": "2026-12-08T19:00:55+01:00",
       "lead": {
-        "title": "Sachsen-Anhalt vor der Ministerpräsidentenwahl, Konjunktur mit Dämpfern",
-        "text": "Einen Tag vor der Wahl im Magdeburger Landtag richtete sich der Blick auf Ulrich Siegmund (AfD), der Anspruch auf das Amt erhebt; Proteste und der Druck auf die CDU und Kanzler Merz prägten den Tag. Wirtschaftlich gab es Dämpfer: Die Industrieaufträge sanken im Oktober um 3,1 %, die Sentix-Stimmung trübte sich ein und der DAX schloss unter 25.800 Punkten."
+        "title": "Sachsen-Anhalt: AfD-Politiker Siegmund zum Ministerpräsidenten gewählt",
+        "text": "Ulrich Siegmund wurde im zweiten Wahlgang mit 44 von 83 Stimmen zum ersten AfD-Ministerpräsidenten gewählt; er bekam damit mehr Stimmen, als die AfD-Fraktion Mandate hat. Die Linke fordert von der Bundesregierung Sofortmaßnahmen zum Schutz der Grundrechte. Daneben ging ein Treffen von Kanzler Merz mit den Kommunen ohne Finanzzusage zu Ende, und in Mitteldeutschland sorgte Eisregen für Unwetterwarnungen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Xetra)",
-          "value": "25.799,36",
-          "detail": "−0,45 %; Infineon −3,5 % im Sog von Nvidia"
+          "label": "Wahl Sachsen-Anhalt (2. Wahlgang)",
+          "value": "44 von 83",
+          "detail": "Siegmund (AfD); erster Wahlgang 41 Stimmen"
         },
         {
-          "label": "Auftragseingang Industrie Oktober",
-          "value": "−3,1 %",
-          "detail": "Auto −7,9 %, Maschinenbau −8,6 % zum Vormonat"
+          "label": "DAX-Schluss",
+          "value": "25.758,99",
+          "detail": "−0,16 %; Fed-Entscheid am Mittwoch im Blick"
         },
         {
-          "label": "Sentix-Konjunkturindex Dezember",
-          "value": "−7,3",
-          "detail": "Vormonat −3,3"
+          "label": "Industrieproduktion Oktober",
+          "value": "−2,8 %",
+          "detail": "Autoindustrie belastet; Aufträge im Oktober −3,1 %"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "today": true,
-          "title": "Sachsen-Anhalt: Spannung vor Ministerpräsidentenwahl, Proteste in Magdeburg erwartet",
-          "text": "Am Dienstag stellt sich AfD-Kandidat Ulrich Siegmund im Landtag zur Wahl; für die Mehrheit fehlen ihm laut Berichten mindestens drei Stimmen über die 39 AfD-Mandate hinaus. Die Polizei rechnet mit mehreren Demonstrationen, die CDU in Sachsen-Anhalt gilt als gespalten, der Fall setzt die Bundes-CDU und Kanzler Merz unter Druck.",
+          "title": "AfD-Politiker Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+          "text": "Im ersten Wahlgang erhielt Siegmund 41 Stimmen (Zieschang/CDU 26, von Angern/Linke 10), im zweiten 44 von 83 – mehr, als die AfD-Fraktion Abgeordnete hat. Er ist der erste AfD-Regierungschef eines Bundeslands.",
           "src": [
             {
               "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+              "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
             },
             {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101562916/ministerpraesidentenwahl-sachsen-anhalt-proteste-in-magdeburg-erwartet.html"
+              "n": "Landtag Sachsen-Anhalt",
+              "u": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "Linke fordert Sofortmaßnahmen zum Schutz der Grundrechte nach AfD-Regierungsübernahme",
+          "text": "Die Linksfraktion verlangt von der Bundesregierung Schutzmaßnahmen, nachdem die AfD in Sachsen-Anhalt den Regierungschef stellt.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten/AFP",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-8-dezem-2026-170012689.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "Kommunen nach Treffen mit Merz ohne Finanzzusage",
+          "text": "Nach mehr als zwei Stunden im Kanzleramt sprach Städtetagspräsident Burkhard Jung von einem desaströsen Ergebnis. Laut Landkreistag setzt Merz auf Ausgabenseite statt höherer Einnahmen; die Kommunen fordern 30 Mrd. € Soforthilfe.",
+          "src": [
+            {
+              "n": "Staatsanzeiger",
+              "u": "https://www.staatsanzeiger.de/nachrichten/kreis-und-kommune/kommunen-nach-merz-treffen-enttaeuscht-ueber-ausbleibende-finanzhilfen/"
+            },
+            {
+              "n": "ARIVA/dpa",
+              "u": "https://www.ariva.de/news/kommunen-nach-merz-treffen-ohne-konkrete-finanzzusage-12234284"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "Spritpreisdeckel: Freie Tankstellen kündigen Protest und Klagen an",
+          "text": "Das Kabinett hatte am 2. Dezember Kraftstoffhöchstpreisgesetz und Verordnung für einen befristeten Preisdeckel beschlossen; die freien Tankstellen wehren sich.",
+          "src": [
+            {
+              "n": "infranken.de",
+              "u": "https://www.infranken.de/ratgeber/karriere-geld/kritik-am-spritpreisdeckel-freie-tankstellen-planen-protest-und-klagen-art-6416949"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "DAX schließt 0,16 % im Minus bei 25.758,99 Punkten",
+          "text": "Dünne Umsätze, KI-Zweifel und die Zurückhaltung vor der US-Zinsentscheidung am Mittwoch bremsten den Index, der zunächst bei 25.913 Punkten höher eröffnet hatte.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-schwaechelt-vor-12234761"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-16-prozent-tiefer-vor-us-zinsentscheidung/70658223"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "Industrieproduktion sinkt im Oktober um 2,8 %",
+          "text": "Vor allem die Autoindustrie belastete; Ökonomen halten ein Schrumpfen der Wirtschaft im vierten Quartal für möglich.",
+          "src": [
+            {
+              "n": "ad-hoc-news/dpa-AFX",
+              "u": "https://www.ad-hoc-news.de/wirtschaft/dpa-afx-ueberblick-konjunktur-vom-08-12-2026-12-30-uhr/70657926"
+            },
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-08-12-2026-12-30-uhr-12234700"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-08",
+          "today": true,
+          "title": "Glatteis und Eisregen: DWD-Unwetterwarnung für Teile Hessens, Thüringens und Sachsens",
+          "text": "Verbreitet gefrierender Regen, im Süden Schnee und Frost; auf der A7 zwischen Würzburg, Fulda und Suhl wurde vor Eisregen gewarnt. In der Nacht zum Mittwoch nimmt der Niederschlag von Westen wieder zu, erneut mit Glatteis.",
+          "src": [
+            {
+              "n": "proplanta/DWD",
+              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/dwd-wetterwarnungen-fuer-deutschland-08-12-2026_article1796713341.html"
+            },
+            {
+              "n": "Euronews",
+              "u": "https://de.euronews.com/2026/12/08/unwetterwarnung-eisregen-zieht-durch-deutschland"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-07",
+          "title": "HDE-Konsumbarometer: Verbraucherstimmung zum Jahresende unter Vorjahr",
+          "text": "Der Handelsverband erwartet ein mäßiges Weihnachtsgeschäft; Preissorgen werden mit dem Iran-Krieg und gestiegenen Spritpreisen verbunden.",
+          "src": [
+            {
+              "n": "Lebensmittelpraxis",
+              "u": "https://lebensmittelpraxis.de/handel-aktuell/50657-hde-konsumbarometer-verbraucherstimmung-sinkt-zum-jahresende-2026-unter-vorjahresniveau.html"
             }
           ]
         },
         {
           "cat": "eco",
           "date": "2026-12-07",
-          "today": true,
           "title": "DAX schließt 0,45 % im Minus bei 25.799 Punkten",
           "text": "Der Leitindex scheiterte nach der starken Vorwoche weiter an der 26.000er-Marke; Tageshoch 25.936, Tagestief 25.782 Punkte. Belastet wurden Chipwerte durch die Nvidia-Turbulenzen, Infineon verlor 3,5 %.",
           "src": [
@@ -752,7 +867,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-07",
-          "today": true,
           "title": "Industrieaufträge brechen im Oktober um 3,1 % ein",
           "text": "Laut Destatis sank der reale Auftragseingang im Verarbeitenden Gewerbe zum Vormonat, besonders in Autoindustrie (−7,9 %) und Maschinenbau (−8,6 %). Die Inlandsaufträge fielen um 10,5 %, die Auslandsaufträge legten um 2,1 % zu.",
           "src": [
@@ -765,7 +879,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-07",
-          "today": true,
           "title": "Sentix-Konjunkturindex Deutschland fällt im Dezember auf −7,3",
           "text": "Nach −3,3 im November trübt sich die Stimmung laut Sentix ein; genannt werden hohe Standort- und Energiekosten sowie die Sorge vor einer Gasmangellage im Winter.",
           "src": [
@@ -778,7 +891,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-07",
-          "today": true,
           "title": "DWD warnt vor Glatteis in der Nacht zu Dienstag",
           "text": "Regen und Schnee treffen auf gefrorene Böden: Erhöhte Glatteisgefahr vom Mittelgebirgsraum, am Dienstag auch im Süden; in Nordbayern gilt eine Warnung vor markanter Glätte.",
           "src": [
@@ -1073,90 +1185,6 @@ window.BRIEFING_DATA = {
             {
               "n": "infranken.de",
               "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-02",
-          "title": "Deutsche Botschaft in Kiew bei russischem Angriff beschädigt",
-          "text": "Nach Angaben von Kanzler Merz wurden Fassade und Fenster beschädigt, nachdem eine russische Drohne am Gebäude einschlug oder abstürzte; Verletzte werden nicht gemeldet. Merz kündigte an, die Unterstützung der Ukraine unbeirrt fortzusetzen.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html"
-            },
-            {
-              "n": "Stuttgarter Zeitung/dpa",
-              "u": "https://www.stuttgarter-zeitung.de/politik/ukraine-krieg-merz-deutsche-botschaft-in-kiew-bei-angriffen-beschaedigt-79811573.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-02",
-          "title": "Kabinett beschließt Spritpreisdeckel",
-          "text": "Das Kabinett hat das Kraftstoffhöchstpreisgesetz beschlossen: Höchstpreise für Benzin und Diesel, an Autobahntankstellen mit Aufschlag, zunächst befristet bis Ende März. Laut ZDF gilt der Deckel ab 4. Januar (ein anderer Bericht nennt den 1.); das RWI hält die Entlastung für vernachlässigbar.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/spritpreisdeckel-kabinett-schickt-das-gesetz-in-den-bundestag-reiche-warnt-vor"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-02",
-          "title": "DAX setzt Erholung fort: Schluss bei 25.801 Punkten",
-          "text": "Der DAX schloss 0,95 % im Plus bei 25.801,24 Punkten und stieg über seinen 50-Tage-Durchschnitt; der MDax gewann 1,06 %. Steigende Ölpreise nach Angriffen auf Tanker im Persischen Golf bremsten die Rally nicht.",
-          "src": [
-            {
-              "n": "finanzen.net/dpa-AFX",
-              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-schwungvoll-fort-16098733"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-95-prozent-hoeher-erholung-setzt-sich-fort/70586743"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-02",
-          "title": "DFB-Pokal: Frankfurt wirft Dortmund mit 5:2 raus",
-          "text": "Burkardt traf per Elfmeter, Ebnoutalib erzielte drei Tore; für den BVB trafen Silva und Nmecha. Für Dortmund war es die zweite Pflichtspielniederlage in Folge, vier Tage vor dem Derby gegen Schalke.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/regional/wdr/wdr-borussia-dortmund-geht-in-frankfurt-unter-100.html"
-            },
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/fussball/dfb-pokal/2026-2027/borussia-dortmund-scheitert-im-achtelfinale-an-eintracht-frankfurt-bvb-geht-am-ende-bei-sge-unter_sto23361013/story.shtml"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-02",
-          "title": "DFB-Pokal: Leipzig gewinnt Torspektakel in Leverkusen 5:4 n. V.",
-          "text": "Nkunku köpfte RB in der Schlussphase der Verlängerung zum Sieg; Leipzig liegt zweimal zurück. Die Viertelfinal-Auslosung ist laut Berichten am 13. Dezember.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html"
             }
           ]
         }
