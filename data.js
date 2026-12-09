@@ -1,27 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-09T01:10:08+01:00",
+  "updated": "2026-12-09T19:00:55+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-08T21:00:00+01:00",
-      "title": "Champions League: Bayern München – Slavia Prag",
-      "note": "6. Spieltag"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-08T21:00:00+01:00",
-      "title": "Champions League: Manchester United – RB Leipzig",
-      "note": "6. Spieltag; Anstoßzeit laut Sportschau"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-09",
-      "title": "Regierungsbefragung mit Bundeskanzler Merz",
-      "note": "Bundestag, Sitzungswoche 9.–11. Dezember",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-09T18:00:00-05:00",
@@ -30,9 +11,35 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-09T21:00:00+01:00",
+      "title": "Champions League: Borussia Dortmund – Inter Mailand",
+      "note": "6. Spieltag"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-09T21:00:00+01:00",
+      "title": "Champions League: VfB Stuttgart – OSC Lille",
+      "note": "6. Spieltag"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-10",
+      "title": "Robotik-Olympiade in Puerto Rico (Ende)",
+      "note": "33 Schüler aus Panamá",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-10",
       "title": "Bundestag: Abstimmung über Reservestärkungsgesetz",
       "note": "Reservisten auch außerhalb des Spannungs-/Verteidigungsfalls",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-10",
+      "title": "Bundestag: Baugesetzbuch-Upgrade",
+      "note": "Abstimmung laut Sitzungswochenvorschau",
       "allDay": true
     },
     {
@@ -51,9 +58,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
-      "start": "2026-12-10",
-      "title": "Robotik-Olympiade in Puerto Rico (Ende)",
-      "note": "33 Schüler aus Panamá",
+      "start": "2026-12-11",
+      "title": "Neue Kraftstoffpreise",
+      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
       "allDay": true
     },
     {
@@ -64,10 +71,10 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
+      "country": "de",
       "start": "2026-12-11",
-      "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
+      "title": "Handball-EM Frauen: Hauptrunde in Kattowitz",
+      "note": "Deutschland gegen Polen oder Färöer",
       "allDay": true
     },
     {
@@ -88,7 +95,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-13",
       "title": "DFB-Pokal: Auslosung des Viertelfinals",
-      "note": "Laut Berichten am 13. Dezember",
+      "note": "Deutsches Fußballmuseum Dortmund",
       "allDay": true
     },
     {
@@ -99,6 +106,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-17",
       "title": "EZB-Zinsentscheid",
@@ -106,10 +120,10 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
+      "country": "de",
+      "start": "2026-12-18",
+      "title": "Bundesrat: Haushalt 2027 und Nachrichtendienst-Reform",
+      "note": "Plenarsitzung",
       "allDay": true
     },
     {
@@ -799,39 +813,162 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Erster AfD-Ministerpräsident in Sachsen-Anhalt, Kommunen ohne Finanzzusage, DAX 25.759, Eisregen",
+      "tagline": "Merz nach Siegmund-Wahl im Kreuzfeuer, Rente verschoben, DAX 25.975, Glatteis",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-08T19:00:55+01:00",
+      "updated": "2026-12-09T19:00:55+01:00",
       "lead": {
-        "title": "Sachsen-Anhalt: AfD-Politiker Siegmund zum Ministerpräsidenten gewählt",
-        "text": "Ulrich Siegmund wurde im zweiten Wahlgang mit 44 von 83 Stimmen zum ersten AfD-Ministerpräsidenten gewählt; er bekam damit mehr Stimmen, als die AfD-Fraktion Mandate hat. Die Linke fordert von der Bundesregierung Sofortmaßnahmen zum Schutz der Grundrechte. Daneben ging ein Treffen von Kanzler Merz mit den Kommunen ohne Finanzzusage zu Ende, und in Mitteldeutschland sorgte Eisregen für Unwetterwarnungen."
+        "title": "Merz im Kreuzfeuer: Regierungsbefragung nach der Siegmund-Wahl",
+        "text": "Bei der Regierungsbefragung im Bundestag wies Kanzler Merz den Vorwurf zurück, CDU-Abgeordnete hätten in Sachsen-Anhalt für AfD-Mann Siegmund gestimmt. Zugleich wurde klar, dass die Rentenreform nicht mehr vor Weihnachten ins Kabinett kommt; der Ton in der Koalition ist rau. Wirtschaftlich blieb es durchwachsen: Die Exporte sanken im Oktober, der DAX schloss dennoch fester."
       },
       "stats": [
         {
-          "label": "Wahl Sachsen-Anhalt (2. Wahlgang)",
-          "value": "44 von 83",
-          "detail": "Siegmund (AfD); erster Wahlgang 41 Stimmen"
-        },
-        {
           "label": "DAX-Schluss",
-          "value": "25.758,99",
-          "detail": "−0,16 %; Fed-Entscheid am Mittwoch im Blick"
+          "value": "25.975,26",
+          "detail": "+0,84 %; Tageshoch 26.072 Punkte"
         },
         {
-          "label": "Industrieproduktion Oktober",
-          "value": "−2,8 %",
-          "detail": "Autoindustrie belastet; Aufträge im Oktober −3,1 %"
+          "label": "Exporte Oktober",
+          "value": "−2,1 %",
+          "detail": "auf gut 138 Mrd. €; Europa und China schwächer"
+        },
+        {
+          "label": "Neue Ausbildungsverträge",
+          "value": "459.459",
+          "detail": "−3,5 %; Industrie und Handel −6,6 %"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "today": true,
+          "title": "Regierungsbefragung: Merz weist Vorwurf zu Siegmund-Wahl zurück",
+          "text": "Im Bundestag nannte Merz die Behauptung, CDU-Abgeordnete hätten für den AfD-Politiker gestimmt, „infam“; Demokratie und Rechtsstaat könnten nicht abgewählt werden. Die Sitzung wurde mehrfach unterbrochen, die Linke rief „Schämt euch, CDU!“.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/liveblog-regierungsbefragung-kanzler-merz-bundestag-100.html"
+            },
+            {
+              "n": "Tagesspiegel",
+              "u": "https://tagesspiegel.de/politik/liveblog/schamt-euch-cdu-linke-unterbricht-kanzler-merz-bei-der-regierungsbefragung-16376138.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Koalition im Streit: Merz räumt „erheblichen Zeitverzug“ bei der Rente ein",
+          "text": "Ein Kabinettsbeschluss zur Rentenreform vor Weihnachten ist vom Tisch; das Gesamtpaket samt Kapitalrente soll 2027 kommen. Laut t-online sind SPD und Union nach Siegmund-Wahl und Rentenstreit gegenseitig verärgert.",
+          "src": [
+            {
+              "n": "Tagesspiegel/dpa",
+              "u": "https://www.tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://t-online.de/nachrichten/deutschland/innenpolitik/id_101568660/koalition-nach-siegmund-wahl-und-rente-merz-zuendet-den-laden-an-.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Haushalt 2027 beschlossen – Bundesrat entscheidet am 18. Dezember",
+          "text": "Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Am 10. Dezember stehen Reservestärkungsgesetz und Baugesetzbuch-Upgrade zur Abstimmung.",
+          "src": [
+            {
+              "n": "Bundesrat",
+              "u": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+            },
+            {
+              "n": "das-parlament.de",
+              "u": "https://www.das-parlament.de/inland/bundestag/sitzungswochenvorschau-kw50"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "DAX schließt 0,84 % im Plus bei 25.975,26 Punkten",
+          "text": "Der Index sprang zeitweise über 26.000 Punkte (Tageshoch 26.072), hielt die Marke aber nicht. Im Fokus standen die Fed-Entscheidung am Abend und Broadcom-Zahlen.",
+          "src": [
+            {
+              "n": "dpa-AFX/investing.com",
+              "u": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-3803312"
+            },
+            {
+              "n": "finanzen.net",
+              "u": "https://www.finanzen.net/nachricht/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-bei-26-000-punkten-16110612"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Exporte sinken im Oktober um 2,1 %",
+          "text": "Die Ausfuhren fielen auf gut 138 Mrd. €, vor allem nach Europa und China. Nach schwachen Aufträgen und Produktion trübt das die Aussichten fürs Schlussquartal.",
+          "src": [
+            {
+              "n": "dpa-AFX/boerse.de",
+              "u": "https://www.boerse.de/nachrichten/dpa-AFX-Ueberblick-KONJUNKTUR-vom-09122026-1700-Uhr/38762111"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Weniger neue Ausbildungsverträge: −3,5 % auf 459.459",
+          "text": "In Industrie und Handel sank die Zahl sogar um 6,6 %.",
+          "src": [
+            {
+              "n": "dpa-AFX/finanzen.net",
+              "u": "https://www.finanzen.net/nachricht/aktien/dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-16110373"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Einkommensteuerreform: Merz offen für Teilbeschluss mit Entlastung für Familien",
+          "text": "Laut dpa-AFX könnte die Entlastung zum 1. Januar 2027 vorgezogen werden.",
+          "src": [
+            {
+              "n": "dpa-AFX/ariva.de",
+              "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-12236152"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Glatteis: Warnstufe 3 in Rheinland-Pfalz und Saarland, Unfälle und Schulausfälle",
+          "text": "Auf der A9 in Oberfranken krachte es in einer Stunde sechs- bis siebenmal wegen Blitzeises, in Osthessen fiel an mehreren Schulen der Präsenzunterricht aus. Ab dem Nachmittag soll sich die Lage entspannen.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101566250/glatteis-aktuell-dwd-ruft-warnstufe-rot-aus-wetter-experten-warnen.html"
+            },
+            {
+              "n": "osthessen-news",
+              "u": "https://osthessen-news.de/n11804635/schulamt-meldet-hier-fallt-die-schule-aus-schneefall-in-osthessen.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
           "title": "AfD-Politiker Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
           "text": "Im ersten Wahlgang erhielt Siegmund 41 Stimmen (Zieschang/CDU 26, von Angern/Linke 10), im zweiten 44 von 83 – mehr, als die AfD-Fraktion Abgeordnete hat. Er ist der erste AfD-Regierungschef eines Bundeslands.",
           "src": [
@@ -852,7 +989,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-08",
-          "today": true,
           "title": "Linke fordert Sofortmaßnahmen zum Schutz der Grundrechte nach AfD-Regierungsübernahme",
           "text": "Die Linksfraktion verlangt von der Bundesregierung Schutzmaßnahmen, nachdem die AfD in Sachsen-Anhalt den Regierungschef stellt.",
           "src": [
@@ -865,7 +1001,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-08",
-          "today": true,
           "title": "Kommunen nach Treffen mit Merz ohne Finanzzusage",
           "text": "Nach mehr als zwei Stunden im Kanzleramt sprach Städtetagspräsident Burkhard Jung von einem desaströsen Ergebnis. Laut Landkreistag setzt Merz auf Ausgabenseite statt höherer Einnahmen; die Kommunen fordern 30 Mrd. € Soforthilfe.",
           "src": [
@@ -882,7 +1017,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-08",
-          "today": true,
           "title": "Spritpreisdeckel: Freie Tankstellen kündigen Protest und Klagen an",
           "text": "Das Kabinett hatte am 2. Dezember Kraftstoffhöchstpreisgesetz und Verordnung für einen befristeten Preisdeckel beschlossen; die freien Tankstellen wehren sich.",
           "src": [
@@ -895,7 +1029,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-08",
-          "today": true,
           "title": "DAX schließt 0,16 % im Minus bei 25.758,99 Punkten",
           "text": "Dünne Umsätze, KI-Zweifel und die Zurückhaltung vor der US-Zinsentscheidung am Mittwoch bremsten den Index, der zunächst bei 25.913 Punkten höher eröffnet hatte.",
           "src": [
@@ -912,7 +1045,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-08",
-          "today": true,
           "title": "Industrieproduktion sinkt im Oktober um 2,8 %",
           "text": "Vor allem die Autoindustrie belastete; Ökonomen halten ein Schrumpfen der Wirtschaft im vierten Quartal für möglich.",
           "src": [
@@ -927,9 +1059,40 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "spo",
+          "date": "2026-12-08",
+          "title": "Champions League: FC Bayern verliert 3:5 gegen Slavia Prag",
+          "text": "Nach 1:3 zur Pause reichte es nicht; die zweite Niederlage in Folge. Bayern liegt außerhalb der direkten Qualifikationsplätze.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html"
+            },
+            {
+              "n": "DFB Datencenter",
+              "u": "https://datencenter.dfb.de/datencenter/champions-league/2026-2027/spieltag/fc-bayern-muenchen-slavia-prag-2429525"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-08",
+          "title": "Handball-EM der Frauen: Deutschland schlägt Slowakei 29:18",
+          "text": "Dritter Vorrundensieg, Viola Leuchter warf acht Tore. Die Hauptrunde beginnt am Freitag in Kattowitz.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/handball-em-frauen-vorrunde-slowakei-deutschland-100.html"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/sport/handball/handball-em-deutschland-schlaegt-slowakei-mit-29-18/70658357"
+            }
+          ]
+        },
+        {
           "cat": "soc",
           "date": "2026-12-08",
-          "today": true,
           "title": "Glatteis und Eisregen: DWD-Unwetterwarnung für Teile Hessens, Thüringens und Sachsens",
           "text": "Verbreitet gefrierender Regen, im Süden Schnee und Frost; auf der A7 zwischen Würzburg, Fulda und Suhl wurde vor Eisregen gewarnt. In der Nacht zum Mittwoch nimmt der Niederschlag von Westen wieder zu, erneut mit Glatteis.",
           "src": [
@@ -940,18 +1103,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Euronews",
               "u": "https://de.euronews.com/2026/12/08/unwetterwarnung-eisregen-zieht-durch-deutschland"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "HDE-Konsumbarometer: Verbraucherstimmung zum Jahresende unter Vorjahr",
-          "text": "Der Handelsverband erwartet ein mäßiges Weihnachtsgeschäft; Preissorgen werden mit dem Iran-Krieg und gestiegenen Spritpreisen verbunden.",
-          "src": [
-            {
-              "n": "Lebensmittelpraxis",
-              "u": "https://lebensmittelpraxis.de/handel-aktuell/50657-hde-konsumbarometer-verbraucherstimmung-sinkt-zum-jahresende-2026-unter-vorjahresniveau.html"
             }
           ]
         },
@@ -992,6 +1143,18 @@ window.BRIEFING_DATA = {
             {
               "n": "finanzen.at",
               "u": "https://www.finanzen.at/nachrichten/aktien/sentix-konjunkturindex-deutschland-im-dezember-wieder-schwacher-1036828185"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-07",
+          "title": "HDE-Konsumbarometer: Verbraucherstimmung zum Jahresende unter Vorjahr",
+          "text": "Der Handelsverband erwartet ein mäßiges Weihnachtsgeschäft; Preissorgen werden mit dem Iran-Krieg und gestiegenen Spritpreisen verbunden.",
+          "src": [
+            {
+              "n": "Lebensmittelpraxis",
+              "u": "https://lebensmittelpraxis.de/handel-aktuell/50657-hde-konsumbarometer-verbraucherstimmung-sinkt-zum-jahresende-2026-unter-vorjahresniveau.html"
             }
           ]
         },
@@ -1232,66 +1395,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Sportschau",
               "u": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-03",
-          "title": "Merz eröffnet „Choose Europe“-Konferenz in München",
-          "text": "Der Kanzler nannte die Wissenschaftsfreiheit einen zentralen Wettbewerbsvorteil und Europa einen sicheren Hafen für freie Forschung. Laut Kommission sind seit dem Start 1,85 Mrd. € in über 100 Programme zugesagt (Angabe nicht unabhängig geprüft).",
-          "src": [
-            {
-              "n": "Bundesregierung",
-              "u": "https://www.bundesregierung.de/breg-de/aktuelles/choose-europe-konferenz-2463676"
-            },
-            {
-              "n": "Bundeskanzler.de",
-              "u": "https://www.bundeskanzler.de/bk-de/aktuelles/teilnahme-an-der-choose-europe-konferenz-in-muenchen-2462998"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-03",
-          "title": "DAX schließt kaum verändert bei 25.812,68 Punkten",
-          "text": "Anfängliche Gewinne gab der Index nach einer NSA-Warnung zu Cybersicherheit wieder ab; Deutsche Börse (−3,5 %) und Münchener Rück (−2,5 %) belasteten, Daimler Truck (+3,6 %) führte. Der MDax legte 0,41 % auf 30.435,73 Punkte zu.",
-          "src": [
-            {
-              "n": "dpa-AFX/ARIVA",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-erholung-stockt-12229812"
-            },
-            {
-              "n": "finanzen.at",
-              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-1036821912"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-03",
-          "title": "Konjunktur: Einkaufsmanagerindex auf Fünfjahreshoch, offene Stellen sinken",
-          "text": "Der PMI der Privatwirtschaft lag im November bei 55,9, dem höchsten Stand seit fünf Jahren. Zugleich ging die Zahl offener Stellen im dritten Quartal auf 952.100 zurück (−7 % zum Vorquartal).",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/konjunktur-deutschland-einkaufsmanagerindex-auf-fuenfjahreshoch-offene-stellen"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-03",
-          "title": "Bahn: Fahrplanwechsel am 13. Dezember, Deutschlandticket laut Berichten ab Januar teurer",
-          "text": "Die Fernverkehrspreise bleiben laut DB zum Fahrplanwechsel stabil; zusätzliche Sprinter verkehren zwischen Berlin und Stuttgart. Das Deutschlandticket soll laut Berichten ab 1. Januar 2027 66,80 € statt 63 € kosten.",
-          "src": [
-            {
-              "n": "Bahnpedia",
-              "u": "https://bahnpedia.de/fahrplanwechsel-dezember-2026/"
-            },
-            {
-              "n": "infranken.de",
-              "u": "https://www.infranken.de/ratgeber/verbraucher/aenderungen-im-dezember-2026-bahn-tanken-christbaumpreise-art-6412091"
             }
           ]
         }
