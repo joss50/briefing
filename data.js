@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-08T19:00:55+01:00",
+  "updated": "2026-12-09T01:10:08+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-08",
-      "title": "Robotik-Olympiade in Puerto Rico",
-      "note": "33 Schüler aus Panamá, bis 10. Dezember",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-08T21:00:00+01:00",
@@ -23,18 +16,17 @@ window.BRIEFING_DATA = {
       "note": "6. Spieltag; Anstoßzeit laut Sportschau"
     },
     {
-      "country": "pa",
-      "start": "2026-12-09",
-      "title": "Länderspiel Peru – Panamá in Cusco",
-      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-09",
       "title": "Regierungsbefragung mit Bundeskanzler Merz",
       "note": "Bundestag, Sitzungswoche 9.–11. Dezember",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-09T18:00:00-05:00",
+      "title": "Länderspiel Peru – Panamá in Cusco",
+      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026"
     },
     {
       "country": "de",
@@ -59,9 +51,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
-      "start": "2026-12-11",
-      "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
+      "start": "2026-12-10",
+      "title": "Robotik-Olympiade in Puerto Rico (Ende)",
+      "note": "33 Schüler aus Panamá",
       "allDay": true
     },
     {
@@ -69,6 +61,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-11",
       "title": "Bundestag: Pflegeneuordnungsgesetz",
       "note": "Verabschiedung laut Plan am 11. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-11",
+      "title": "Neue Kraftstoffpreise",
+      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
       "allDay": true
     },
     {
@@ -100,17 +99,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-17",
       "title": "EZB-Zinsentscheid",
       "note": "Laut aktiencheck.de am 17. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
       "allDay": true
     },
     {
@@ -133,35 +132,151 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Hegseth zum Kanal, Tiefgang-Kürzung, Regenwarnung, Nationalelf in Cusco",
+      "tagline": "Verfassungsprozess, Kanal-Transits, Beben in Veraguas, Nationalelf vor Peru-Spiel",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-07T19:10:31-05:00",
+      "updated": "2026-12-08T19:10:08-05:00",
       "lead": {
-        "title": "Kanal im Fokus: Hegseth-Aussage und Tiefgang-Kürzung",
-        "text": "US-Minister Hegseth sagte, man habe „mit Hilfe der Panamaer“ die Kontrolle über den Kanal zurückgewonnen, während Panamá im US-China-Handelsstreit Neutralität wahren will. Zugleich bleibt die Trockenheit Thema: Ab 27. Dezember sinkt der Tiefgang auf 49 Fuß. Im Land warnte Sinaproc vor Regen und hohen Wellen, die Nationalelf wartet in Cusco auf das Peru-Spiel."
+        "title": "Mulino treibt den Verfassungsprozess voran",
+        "text": "Präsident Mulino bekräftigte, dass er im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten will, und stellte eine Konsultation zum Bergbau in Aussicht. Eine Umfrage von VEA Panamá ergab im November 84,5 % Ablehnung der Regierungsarbeit. Am Kanal blieb der Verkehr stabil, in Veraguas bebte die Erde mit Stärke 4,8."
       },
       "stats": [
         {
-          "label": "Tötungsdelikte November",
-          "value": "49",
-          "detail": "zwei mehr als im Vorjahresmonat"
+          "label": "Kanal-Transits Okt.–Nov.",
+          "value": "2.023",
+          "detail": "−0,6 % zum Vorjahr; LNG-Tanker +81,8 %"
         },
         {
-          "label": "Kanal-Tiefgang ab 27.12.",
-          "value": "49 Fuß",
-          "detail": "zuvor 50 Fuß; 2027 voraussichtlich 32 Transits/Tag"
+          "label": "Beben in Veraguas",
+          "value": "M 4,8",
+          "detail": "14:51 Uhr, Tiefe 5 km (vorläufig)"
         },
         {
-          "label": "Nationalelf in Cusco",
+          "label": "Peru – Panamá (9.12., 18 Uhr)",
           "value": "22 Spieler",
-          "detail": "Test gegen Peru am 9. Dezember"
+          "detail": "Bilanz: Peru 9 Siege, Panamá 3 in 13 Duellen"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "title": "Mulino: Verfassunggebende Versammlung ab Januar 2027 – „das System funktioniert nicht“",
+          "text": "Der Präsident will im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten und hat auch das Wahlsystem für Abgeordnete als mögliches Thema genannt. Parallel kündigte er eine nationale Konsultation zur Zukunft des Bergbaus an.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/05/presidente-panameno-anuncia-para-enero-nuevo-proceso-constituyente/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "title": "Haushalt 2027: Budgetkommission schlägt 199,1 Mio. US-$ Mehrausgaben vor",
+          "text": "Zusätzliche Mittel sind unter anderem für den Katastrophenschutz Sinaproc und Krankenhäuser vorgesehen.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/tema/jose-raul-mulino/"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-08",
+          "title": "Kanal: Transits stabil – Containerschiffe und Flüssiggastanker legen zu",
+          "text": "In Oktober und November passierten 2.023 große Schiffe die Wasserstraße (−0,6 %). Containerschiffe stiegen um 4,4 %, LNG-Tanker um 81,8 %, Massengutfrachter fielen um 27,5 %.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/portacontenedores-y-gaseros-sostienen-el-trafico-por-el-canal-de-panama/"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-08",
+          "title": "Letztes Länderspiel des Jahres: Panamá trifft am Mittwoch in Cusco auf Peru",
+          "text": "Anpfiff ist am 9. Dezember um 18 Uhr Ortszeit im Estadio Inca Garcilaso de la Vega. Trainer Christiansen setzt auf 22 Spieler, überwiegend aus der heimischen Liga; in 13 Duellen hat Peru 9 Siege, Panamá 3.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/deportes/panama-vs-peru-cuando-y-donde-ver-el-ultimo-partido-la-seleccion-2026-n6100691"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/somos-la-sele/peru-vs-panama-partido-amistoso-confirmado-9-de-diciembre-2026-cuzco-futbol_1_2271971.html"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-08",
+          "title": "Erdbeben der Stärke 4,8 in Veraguas",
+          "text": "Das Geowissenschaftliche Institut der Universität Panamá meldete das Beben um 14:51 Uhr in 5 km Tiefe. Von Schäden war in den Quellen nichts zu lesen.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/reportan-sismo-magnitud-preliminar-48-veraguas-este-8-diciembre-n6100824"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-08",
+          "title": "Muttertag: Feiertagsfahrplan der Metro, vereinzelt Nachmittagsschauer",
+          "text": "Am 8. Dezember fuhr die Metro nach Feiertagsplan; der IMHPA erwartete teils bewölkten Himmel mit lokalen Schauern am Nachmittag.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/dia-la-madre-panama-en-que-regiones-se-esperan-lluvias-este-martes-8-diciembre-n6100783"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-08",
+          "title": "Sinaproc: Warnung vor Nordwind und rauer See an der Karibikküste bis Donnerstag",
+          "text": "Die Wellen können 1,6 bis 2,5 Meter erreichen; Badegäste und Kleinfischer sollen vorsichtig sein.",
+          "src": [
+            {
+              "n": "Eco TV",
+              "u": "https://www.ecotvpanama.com/nacionales/sinaproc-emite-aviso-prevencion-vientos-y-mar-picado-el-caribe-el-jueves-n6100800"
+            }
+          ],
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-08",
+          "title": "Notlandung eines Flugzeugs in Chame, Drogeneinsatz in Panamá Oeste",
+          "text": "Telemetro berichtete über eine Notlandung mit Verletzten in Chame sowie einen Polizeieinsatz gegen Drogen in Panamá Oeste.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/"
+            }
+          ],
+          "today": true
+        },
         {
           "cat": "pol",
           "date": "2026-12-07",
@@ -172,8 +287,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "eco",
@@ -197,8 +311,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "spo",
@@ -210,8 +323,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "spo",
@@ -239,8 +351,7 @@ window.BRIEFING_DATA = {
               "n": "Sinaproc",
               "u": "https://www.sinaproc.gob.pa/sinaproc-emite-aviso-de-vigilancia-por-incremento-del-oleaje-en-el-caribe-hasta-el-7-de-diciembre/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "soc",
@@ -252,8 +363,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "soc",
@@ -265,8 +375,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "soc",
@@ -278,8 +387,7 @@ window.BRIEFING_DATA = {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "soc",
@@ -291,8 +399,7 @@ window.BRIEFING_DATA = {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales"
             }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "pol",
