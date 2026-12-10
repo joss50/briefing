@@ -1,53 +1,13 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-10T01:10:13+01:00",
+  "updated": "2026-12-10T19:01:03+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-09T21:00:00+01:00",
-      "title": "Champions League: VfB Stuttgart – OSC Lille",
-      "note": "6. Spieltag"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-09T21:00:00+01:00",
-      "title": "Champions League: Borussia Dortmund – Inter Mailand",
-      "note": "6. Spieltag"
-    },
     {
       "country": "pa",
       "start": "2026-12-10",
       "title": "Robotik-Olympiade in Puerto Rico (Ende)",
       "note": "33 Schüler aus Panamá",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-10",
-      "title": "Destatis: endgültige Inflationszahlen November",
-      "note": "Vorläufig 2,6 %",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-10",
-      "title": "Ministerpräsidentenkonferenz mit Kanzler Merz",
-      "note": "Schwerpunkt Staatsmodernisierung",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-10",
-      "title": "Bundestag: Baugesetzbuch-Upgrade",
-      "note": "Abstimmung laut Sitzungswochenvorschau",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-10",
-      "title": "Bundestag: Abstimmung über Reservestärkungsgesetz",
-      "note": "Reservisten auch außerhalb des Spannungs-/Verteidigungsfalls",
       "allDay": true
     },
     {
@@ -60,16 +20,15 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-11",
-      "title": "Handball-EM Frauen: Hauptrunde in Kattowitz",
-      "note": "Deutschland gegen Polen oder Färöer",
+      "title": "Bundestag: Pflegeneuordnungsgesetz",
+      "note": "Verabschiedung laut Plan am 11. Dezember",
       "allDay": true
     },
     {
       "country": "de",
-      "start": "2026-12-11",
-      "title": "Bundestag: Pflegeneuordnungsgesetz",
-      "note": "Verabschiedung laut Plan am 11. Dezember",
-      "allDay": true
+      "start": "2026-12-11T18:00:00+01:00",
+      "title": "Handball-EM Frauen: Deutschland – Polen",
+      "note": "Hauptrunde in Kattowitz"
     },
     {
       "country": "pa",
@@ -132,6 +91,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-18",
       "title": "Bundesrat: Haushalt 2027 und Nachrichtendienst-Reform",
       "note": "Plenarsitzung",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-20",
+      "title": "Winteranfang",
+      "note": "Astronomischer Winterbeginn",
       "allDay": true
     },
     {
@@ -825,39 +791,164 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Merz nach Siegmund-Wahl im Kreuzfeuer, Rente verschoben, DAX 25.975, Glatteis",
+      "tagline": "Baugesetzbuch-Upgrade beschlossen, DAX −1,4 %, Inflation 2,6 %, BVB-Last-Minute-Sieg",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-09T19:00:55+01:00",
+      "updated": "2026-12-10T19:01:03+01:00",
       "lead": {
-        "title": "Merz im Kreuzfeuer: Regierungsbefragung nach der Siegmund-Wahl",
-        "text": "Bei der Regierungsbefragung im Bundestag wies Kanzler Merz den Vorwurf zurück, CDU-Abgeordnete hätten in Sachsen-Anhalt für AfD-Mann Siegmund gestimmt. Zugleich wurde klar, dass die Rentenreform nicht mehr vor Weihnachten ins Kabinett kommt; der Ton in der Koalition ist rau. Wirtschaftlich blieb es durchwachsen: Die Exporte sanken im Oktober, der DAX schloss dennoch fester."
+        "title": "Bundestag beschließt „Baugesetzbuch-Upgrade“ – Reservegesetz abgesetzt",
+        "text": "Der Bundestag hat den Wohnungsbau mit den Stimmen von Union und SPD zum überragenden öffentlichen Interesse erklärt. Das Reservestärkungsgesetz wurde dagegen kurzfristig von der Tagesordnung genommen. Parallel berieten Bund und Länder erstmals mit dem AfD-Ministerpräsidenten Siegmund über Staatsmodernisierung, und an der Börse drückten Zins- und KI-Sorgen den DAX deutlich ins Minus."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "25.975,26",
-          "detail": "+0,84 %; Tageshoch 26.072 Punkte"
+          "value": "25.605,05",
+          "detail": "−1,43 %; Zins- und KI-Sorgen"
         },
         {
-          "label": "Exporte Oktober",
-          "value": "−2,1 %",
-          "detail": "auf gut 138 Mrd. €; Europa und China schwächer"
+          "label": "Inflation November",
+          "value": "2,6 %",
+          "detail": "bestätigt; Oktober 2,8 %, Energie +9,6 %"
         },
         {
-          "label": "Neue Ausbildungsverträge",
-          "value": "459.459",
-          "detail": "−3,5 %; Industrie und Handel −6,6 %"
+          "label": "Champions League",
+          "value": "BVB 2:1 Inter",
+          "detail": "Beier in der 5. Minute der Nachspielzeit; Stuttgart 0:1 Lille"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "today": true,
+          "title": "Bundestag beschließt „Baugesetzbuch-Upgrade“",
+          "text": "Mit den Stimmen von Union und SPD erklärt der Bundestag den Wohnungsbau zum überragenden öffentlichen Interesse und strafft Bauleitplanverfahren. AfD, Grüne und Linke stimmten dagegen.",
+          "src": [
+            {
+              "n": "regionalheute.de",
+              "u": "https://regionalheute.de/bundestag-beschliesst-baugesetzbuch-upgrade-1796894702/"
+            },
+            {
+              "n": "Epoch Times",
+              "u": "https://www.epochtimes.de/politik/deutschland/bundestag-beschliesst-baugesetzbuch-upgrade-a5686491.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Reservestärkungsgesetz von der Tagesordnung abgesetzt",
+          "text": "Der Bundestag hat die für heute geplante Abstimmung über das Reservestärkungsgesetz abgesetzt. Einen Grund oder neuen Termin nennt der Bundestag nicht.",
+          "src": [
+            {
+              "n": "Deutscher Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-reservestaerkungsgesetz-1238530"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Ministerpräsidentenkonferenz: Siegmund erstmals dabei",
+          "text": "Bund und Länder berieten mit Kanzler Merz am Nachmittag über Staatsmodernisierung, Energiepolitik und Verteidigungsfähigkeit. Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) nahm erstmals teil; Ergebnisse lagen bis zum Abend nicht vor.",
+          "src": [
+            {
+              "n": "Stuttgarter Zeitung",
+              "u": "https://www.stuttgarter-zeitung.de/politik/ministerpraesidentenkonferenz-in-berlin-ulrich-siegmund-trifft-heute-auf-friedrich-merz-79839764.html"
+            },
+            {
+              "n": "Bundeskanzler.de",
+              "u": "https://www.bundeskanzler.de/bk-de/friedrich-merz/terminkalender-merz"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "DAX schließt 1,43 % im Minus bei 25.605,05 Punkten",
+          "text": "Zins- und KI-Sorgen sowie schwache US-Börsen belasteten den Leitindex. Rheinmetall gewann gut 3 %, SAP, Brenntag, Fresenius, adidas und BASF verloren je knapp 3 % oder mehr.",
+          "src": [
+            {
+              "n": "finanzen.net (dpa-AFX)",
+              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112525"
+            },
+            {
+              "n": "MarketScreener",
+              "u": "https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-autowerte-ziehen-dax-nach-unten-rheinmetall-stuetzt-ce7850d8db8bf72d"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Inflationsrate im November bei 2,6 % bestätigt",
+          "text": "Destatis bestätigt die vorläufige Zahl; im Oktober waren es 2,8 %. Energie liegt 9,6 % über Vorjahr, die Kerninflation beträgt 2,2 %.",
+          "src": [
+            {
+              "n": "Statistisches Bundesamt",
+              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+            },
+            {
+              "n": "Handelsblatt",
+              "u": "https://handelsblatt.com/politik/konjunktur/verbraucherpreise-inflationsrate-im-november-sinkt-weiter/100276624.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "DWD: Glätte, Dauerregen in Mittelgebirgen und Sturmböen",
+          "text": "Der Deutsche Wetterdienst warnt anfangs gebietsweise vor Glätte; die Schneefallgrenze steigt, in einigen Mittelgebirgen gibt es bis Freitagfrüh Dauerregen und in Hochlagen Sturmböen.",
+          "src": [
+            {
+              "n": "Deutscher Wetterdienst",
+              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "title": "Champions League: Dortmund schlägt Inter Mailand 2:1",
+          "text": "Maximilian Beier erzielte in der fünften Minute der Nachspielzeit den Siegtreffer, zuvor hatte Guirassy per Elfmeter ausgeglichen. Dortmund steht auf einem direkten Achtelfinalplatz.",
+          "src": [
+            {
+              "n": "UEFA.com",
+              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/sport/ueberblick/champions-league-dortmund-schlaegt-inter-dank-beier-mit-2-1/70661445"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "title": "Champions League: VfB Stuttgart verliert 0:1 gegen Lille",
+          "text": "Ayase Ueda traf früh nach einem Fehlpass im Aufbau, Stuttgart scheiterte nach der Pause am Pfosten. Es ist die dritte Niederlage in Folge.",
+          "src": [
+            {
+              "n": "UEFA.com",
+              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
+            },
+            {
+              "n": "Diebewertung",
+              "u": "https://www.diebewertung.de/champions-league-am-mittwoch-beier-erloest-dortmund-stuttgart-verliert-real-stuermt-an-die-spitze/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
           "title": "Regierungsbefragung: Merz weist Vorwurf zu Siegmund-Wahl zurück",
           "text": "Im Bundestag nannte Merz die Behauptung, CDU-Abgeordnete hätten für den AfD-Politiker gestimmt, „infam“; Demokratie und Rechtsstaat könnten nicht abgewählt werden. Die Sitzung wurde mehrfach unterbrochen, die Linke rief „Schämt euch, CDU!“.",
           "src": [
@@ -874,7 +965,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-09",
-          "today": true,
           "title": "Koalition im Streit: Merz räumt „erheblichen Zeitverzug“ bei der Rente ein",
           "text": "Ein Kabinettsbeschluss zur Rentenreform vor Weihnachten ist vom Tisch; das Gesamtpaket samt Kapitalrente soll 2027 kommen. Laut t-online sind SPD und Union nach Siegmund-Wahl und Rentenstreit gegenseitig verärgert.",
           "src": [
@@ -891,7 +981,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-09",
-          "today": true,
           "title": "Haushalt 2027 beschlossen – Bundesrat entscheidet am 18. Dezember",
           "text": "Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Am 10. Dezember stehen Reservestärkungsgesetz und Baugesetzbuch-Upgrade zur Abstimmung.",
           "src": [
@@ -908,7 +997,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-09",
-          "today": true,
           "title": "DAX schließt 0,84 % im Plus bei 25.975,26 Punkten",
           "text": "Der Index sprang zeitweise über 26.000 Punkte (Tageshoch 26.072), hielt die Marke aber nicht. Im Fokus standen die Fed-Entscheidung am Abend und Broadcom-Zahlen.",
           "src": [
@@ -925,7 +1013,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-09",
-          "today": true,
           "title": "Exporte sinken im Oktober um 2,1 %",
           "text": "Die Ausfuhren fielen auf gut 138 Mrd. €, vor allem nach Europa und China. Nach schwachen Aufträgen und Produktion trübt das die Aussichten fürs Schlussquartal.",
           "src": [
@@ -938,7 +1025,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-09",
-          "today": true,
           "title": "Weniger neue Ausbildungsverträge: −3,5 % auf 459.459",
           "text": "In Industrie und Handel sank die Zahl sogar um 6,6 %.",
           "src": [
@@ -951,7 +1037,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-09",
-          "today": true,
           "title": "Einkommensteuerreform: Merz offen für Teilbeschluss mit Entlastung für Familien",
           "text": "Laut dpa-AFX könnte die Entlastung zum 1. Januar 2027 vorgezogen werden.",
           "src": [
@@ -964,7 +1049,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-09",
-          "today": true,
           "title": "Glatteis: Warnstufe 3 in Rheinland-Pfalz und Saarland, Unfälle und Schulausfälle",
           "text": "Auf der A9 in Oberfranken krachte es in einer Stunde sechs- bis siebenmal wegen Blitzeises, in Osthessen fiel an mehreren Schulen der Präsenzunterricht aus. Ab dem Nachmittag soll sich die Lage entspannen.",
           "src": [
@@ -1327,86 +1411,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Sportschau",
               "u": "https://www.sportschau.de/wintersport/biathlon/hettich-walz-stuermt-in-hochfilzen-auf-podest,biathlon-hochfilzen-frauen-verfolgung--100.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "DAX schließt 0,4 % im Plus bei 25.917 Punkten",
-          "text": "Rüstungs-, Software- und Gesundheitswerte stützten den Index, Halbleiter und Banken belasteten; der MDax stieg 0,36 % auf 30.545 Punkte, der EuroStoxx 50 gab 0,31 % nach.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-12231166"
-            },
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Rheinmetall führt den DAX nach Bundeswehr-Bestellung an",
-          "text": "Die Aktie legte laut onvista um 4,6 % zu, nachdem die Bundeswehr eine sechsstellige Zahl 30-mm-Übungspatronen bestellt hatte (Lieferung 2026–2028). Ein Analyst stuft den Auftrag angesichts von rund 78 Mrd. € Auftragsbestand als klein ein; seit Jahresbeginn liegt die Aktie etwa 50 % im Minus.",
-          "src": [
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-04-dax-steigt-trotz-tech-schwaeche-rheinmetall-an-indexspitze-41121301-19-26587049"
-            },
-            {
-              "n": "goldesel.de",
-              "u": "https://goldesel.de/aktien/news/rheinmetall-aktie-bundeswehr-bestellt-30-mm-ubungsmunition-im-millionenwert"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "title": "Bundesliga: Bayern gewinnt 1:0 gegen Paderborn und führt die Tabelle an",
-          "text": "Michael Olise traf in der 11. Minute, Ersatztorwart Sven Ulreich hielt den Sieg mit mehreren Paraden fest; Bayern fehlten unter anderem Neuer und Kane.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101562534/bundesliga-fc-bayern-zittert-sich-zum-sieg-gegen-aufsteiger-paderborn.html"
-            },
-            {
-              "n": "ESPN",
-              "u": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "title": "Handball-EM der Frauen: Deutschland schlägt Schweden 29:23",
-          "text": "Zum Auftakt in Bratislava führte das DHB-Team zur Pause 17:12; Antje Döll und Jenny Behrend warfen je sechs Tore.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
-            },
-            {
-              "n": "Sport1",
-              "u": "https://sport1.de/news/handball/frauen-em/2026/12/handball-em-deutschland-schweden-heute-live-im-free-tv-und-livestream-dhb-frauen-legen-los"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "title": "Biathlon in Hochfilzen: Nawrath Zweiter im Sprint, Hettich-Walz Fünfte",
-          "text": "Philipp Nawrath holte fehlerfrei sein erstes Saisonpodest und lag 15,6 s hinter dem Norweger Einar Hedegart. Bei den Frauen gewann Lisa Vittozzi (ITA), Janina Hettich-Walz wurde nach einem Schießfehler Fünfte, 17,6 s hinter dem Podest.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/wintersport/biathlon/nawrath-holt-erstes-saisonpodest,biathlon-sprint-maenner-112.html"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html"
             }
           ]
         }
