@@ -1,24 +1,18 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-09T19:00:55+01:00",
+  "updated": "2026-12-10T01:10:13+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-09T18:00:00-05:00",
-      "title": "Länderspiel Peru – Panamá in Cusco",
-      "note": "Estadio Inca Garcilaso de la Vega; letztes Länderspiel 2026"
-    },
     {
       "country": "de",
       "start": "2026-12-09T21:00:00+01:00",
-      "title": "Champions League: Borussia Dortmund – Inter Mailand",
+      "title": "Champions League: VfB Stuttgart – OSC Lille",
       "note": "6. Spieltag"
     },
     {
       "country": "de",
       "start": "2026-12-09T21:00:00+01:00",
-      "title": "Champions League: VfB Stuttgart – OSC Lille",
+      "title": "Champions League: Borussia Dortmund – Inter Mailand",
       "note": "6. Spieltag"
     },
     {
@@ -31,15 +25,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-10",
-      "title": "Bundestag: Abstimmung über Reservestärkungsgesetz",
-      "note": "Reservisten auch außerhalb des Spannungs-/Verteidigungsfalls",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-10",
-      "title": "Bundestag: Baugesetzbuch-Upgrade",
-      "note": "Abstimmung laut Sitzungswochenvorschau",
+      "title": "Destatis: endgültige Inflationszahlen November",
+      "note": "Vorläufig 2,6 %",
       "allDay": true
     },
     {
@@ -52,22 +39,22 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-10",
-      "title": "Destatis: endgültige Inflationszahlen November",
-      "note": "Vorläufig 2,6 %",
+      "title": "Bundestag: Baugesetzbuch-Upgrade",
+      "note": "Abstimmung laut Sitzungswochenvorschau",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-10",
+      "title": "Bundestag: Abstimmung über Reservestärkungsgesetz",
+      "note": "Reservisten auch außerhalb des Spannungs-/Verteidigungsfalls",
       "allDay": true
     },
     {
       "country": "pa",
       "start": "2026-12-11",
       "title": "Neue Kraftstoffpreise",
-      "note": "Aktuelle Höchstpreise gelten bis 11. Dezember",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-11",
-      "title": "Bundestag: Pflegeneuordnungsgesetz",
-      "note": "Verabschiedung laut Plan am 11. Dezember",
+      "note": "Gelten bis 25. Dezember; Diesel billiger",
       "allDay": true
     },
     {
@@ -78,6 +65,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2026-12-11",
+      "title": "Bundestag: Pflegeneuordnungsgesetz",
+      "note": "Verabschiedung laut Plan am 11. Dezember",
+      "allDay": true
+    },
+    {
       "country": "pa",
       "start": "2026-12-12",
       "title": "Baseball: Panamericano U10 in Panamá",
@@ -85,10 +79,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-12",
+      "title": "Sinaproc-Regenwarnung endet",
+      "note": "Aviso gilt bis 23:59 Uhr",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-13",
-      "title": "Bahn: Fahrplanwechsel",
-      "note": "Fahrplan 2027 tritt in Kraft",
+      "title": "Hoffenheim – Bayern München",
+      "note": "Bundesliga",
       "allDay": true
     },
     {
@@ -101,8 +102,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-13",
-      "title": "Hoffenheim – Bayern München",
-      "note": "Bundesliga",
+      "title": "Bahn: Fahrplanwechsel",
+      "note": "Fahrplan 2027 tritt in Kraft",
       "allDay": true
     },
     {
@@ -122,15 +123,15 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-18",
-      "title": "Bundesrat: Haushalt 2027 und Nachrichtendienst-Reform",
-      "note": "Plenarsitzung",
+      "title": "Bundestag: letzte reguläre Sitzung des Jahres",
+      "note": "Laut Bundestag-Bericht",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-18",
-      "title": "Bundestag: letzte reguläre Sitzung des Jahres",
-      "note": "Laut Bundestag-Bericht",
+      "title": "Bundesrat: Haushalt 2027 und Nachrichtendienst-Reform",
+      "note": "Plenarsitzung",
       "allDay": true
     },
     {
@@ -146,35 +147,138 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Verfassungsprozess, Kanal-Transits, Beben in Veraguas, Nationalelf vor Peru-Spiel",
+      "tagline": "Korruptionsbilanz, Dieselpreis sinkt, Regenwarnung, Peru-Test",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-08T19:10:08-05:00",
+      "updated": "2026-12-09T19:10:13-05:00",
       "lead": {
-        "title": "Mulino treibt den Verfassungsprozess voran",
-        "text": "Präsident Mulino bekräftigte, dass er im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten will, und stellte eine Konsultation zum Bergbau in Aussicht. Eine Umfrage von VEA Panamá ergab im November 84,5 % Ablehnung der Regierungsarbeit. Am Kanal blieb der Verkehr stabil, in Veraguas bebte die Erde mit Stärke 4,8."
+        "title": "Korruptionsbilanz der Justiz prägt den Tag",
+        "text": "Die Staatsanwaltschaft bezifferte ihre Rückholungen im Korruptionsbereich auf 12,1 Mio. US-$, während Gewerkschafter ihr politische Verfolgung vorwerfen. Dazu sinkt der Dieselpreis ab Freitag, und Sinaproc warnt bis Samstag vor starkem Regen. Die Nationalelf lag in Cusco zur Pause gegen Peru 0:2 zurück."
       },
       "stats": [
         {
-          "label": "Kanal-Transits Okt.–Nov.",
-          "value": "2.023",
-          "detail": "−0,6 % zum Vorjahr; LNG-Tanker +81,8 %"
+          "label": "Korruption: zurückgeholt",
+          "value": "12,1 Mio. US-$",
+          "detail": "Über 7.000 Verfahren, 2.138 Anklagen"
         },
         {
-          "label": "Beben in Veraguas",
-          "value": "M 4,8",
-          "detail": "14:51 Uhr, Tiefe 5 km (vorläufig)"
+          "label": "Diesel ab 11.12.",
+          "value": "1,176 US-$",
+          "detail": "zuvor 1,300; gilt bis 25. Dezember"
         },
         {
-          "label": "Peru – Panamá (9.12., 18 Uhr)",
-          "value": "22 Spieler",
-          "detail": "Bilanz: Peru 9 Siege, Panamá 3 in 13 Duellen"
+          "label": "Peru – Panamá (Halbzeit)",
+          "value": "2:0",
+          "detail": "Tore: Succar 40., Da Silva 45.+2"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Staatsanwaltschaft zieht Korruptionsbilanz: 12,1 Mio. US-$ zurückgeholt",
+          "text": "Generalstaatsanwalt Luis Carlos Gómez Rudy meldete mehr als 7.000 Verfahren bei den Antikorruptions-Staatsanwaltschaften und 2.138 Anklagen; er will der Asamblea neue Gesetzentwürfe vorlegen. Die Zahlen weichen je nach Medium leicht ab (Telemetro nennt über 7.700 Verfahren).",
+          "src": [
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/sociedad/ministerio-publico-recupera-121-millones-en-investigaciones-por-corrupcion-1283172"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/la-corrupcion-sigue-galopando-panama-fiscalias-tramitan-mas-7000-causas-n6100947"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Gewerkschafter werfen der Justiz politische Verfolgung vor",
+          "text": "Juristen und Gewerkschaftsführer kündigten Anzeigen gegen die Staatsanwaltschaft an. Es handelt sich um Vorwürfe einer Seite.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/09/denuncian-en-panama-persecucion-politica-contra-dirigentes-sindicales/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Odebrecht-Urteil lässt weiter auf sich warten",
+          "text": "Laut TVN hat die Richterin im Fall Odebrecht und Blue Apple mehr als neun Monate nach der letzten Anhörung noch kein Urteil gesprochen; im Ifarhu-Fall wird ein Schaden von 76,2 Mio. US-$ beziffert.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/corrupcion-cemis-auxilios-ifarhu-odebrecht-blue-apple-panama_1_2274654.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Kraftstoffpreise ab Freitag: Diesel wird billiger",
+          "text": "Die neuen Höchstpreise gelten vom 11. bis 25. Dezember; Diesel sinkt auf 1,176 US-$ (zuvor 1,300). Zur Entwicklung bei Benzin weichen die Quellen ab.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/nuevos-precios-combustible-viernes-11-diciembre-diesel-baja_1_2274698.html"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/leve-aumento-en-las-gasolinas-y-tendencia-a-la-baja-en-el-precio-del-diesel-en-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Testspiel in Cusco: Peru führt zur Pause 2:0 gegen Panamá",
+          "text": "Succar (40.) nutzte einen Torwartfehler, Da Silva erhöhte in der Nachspielzeit (45.+2). Ein Endergebnis lag bei Redaktionsschluss nicht vor.",
+          "src": [
+            {
+              "n": "Libero",
+              "u": "https://libero.pe/futbol-peruano/seleccion-peruana/2026/12/09/gol-de-beto-da-silva-en-peru-vs-panama-amistoso-resultado-2-0-en-cusco-508212"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/somos-la-sele/peru-vs-panama-partido-amistoso-cusco-thomas-christiansen-selecciones_6_2274728.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Sinaproc: Warnung vor starkem Regen bis Samstag",
+          "text": "Der Aviso gilt von Mittwoch 13:30 Uhr bis Samstag, 12. Dezember, 23:59 Uhr; Überschwemmungen und steigende Flüsse sind möglich.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-prevencion-lluvias-significativas-panama-el-12-diciembre-n6100936"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-09",
+          "today": true,
+          "title": "Wetter: vereinzelt Regen am Karibikufer, Hitze im Pazifik",
+          "text": "Das Imhpa erwartete Höchstwerte von 29 bis 35 °C; im Pazifik lagen die Wellen über 1,6 m.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/clima-panama-lluvias-aisladas-calor-pronostico-del-tiempo-hoy-9-de-diciembre-de-2026_1_2274596.html"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-08",
@@ -189,21 +293,7 @@ window.BRIEFING_DATA = {
               "n": "La Estrella de Panamá",
               "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
             }
-          ],
-          "today": true
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Haushalt 2027: Budgetkommission schlägt 199,1 Mio. US-$ Mehrausgaben vor",
-          "text": "Zusätzliche Mittel sind unter anderem für den Katastrophenschutz Sinaproc und Krankenhäuser vorgesehen.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/tema/jose-raul-mulino/"
-            }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "eco",
@@ -219,25 +309,7 @@ window.BRIEFING_DATA = {
               "n": "Prensa Latina",
               "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
             }
-          ],
-          "today": true
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-08",
-          "title": "Letztes Länderspiel des Jahres: Panamá trifft am Mittwoch in Cusco auf Peru",
-          "text": "Anpfiff ist am 9. Dezember um 18 Uhr Ortszeit im Estadio Inca Garcilaso de la Vega. Trainer Christiansen setzt auf 22 Spieler, überwiegend aus der heimischen Liga; in 13 Duellen hat Peru 9 Siege, Panamá 3.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/deportes/panama-vs-peru-cuando-y-donde-ver-el-ultimo-partido-la-seleccion-2026-n6100691"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/tvmax/somos-la-sele/peru-vs-panama-partido-amistoso-confirmado-9-de-diciembre-2026-cuzco-futbol_1_2271971.html"
-            }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "soc",
@@ -249,47 +321,23 @@ window.BRIEFING_DATA = {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales/reportan-sismo-magnitud-preliminar-48-veraguas-este-8-diciembre-n6100824"
             }
-          ],
-          "today": true
+          ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-08",
-          "title": "Muttertag: Feiertagsfahrplan der Metro, vereinzelt Nachmittagsschauer",
-          "text": "Am 8. Dezember fuhr die Metro nach Feiertagsplan; der IMHPA erwartete teils bewölkten Himmel mit lokalen Schauern am Nachmittag.",
+          "cat": "eco",
+          "date": "2026-12-07",
+          "title": "Contraloría übernimmt Kontrolle über Bergbau-Verträge",
+          "text": "Laut Resolution 3489-2026 müssen Verträge und Zusatzvereinbarungen zum Bergbau, die Staatsmittel binden, über Contralor Anel Flores laufen. Das MEF bescheinigte zudem Mittel von knapp 29 Mio. US-$ für Rechtsberatung zum Bergbau-Urteil.",
           "src": [
             {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/dia-la-madre-panama-en-que-regiones-se-esperan-lluvias-este-martes-8-diciembre-n6100783"
-            }
-          ],
-          "today": true
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-08",
-          "title": "Sinaproc: Warnung vor Nordwind und rauer See an der Karibikküste bis Donnerstag",
-          "text": "Die Wellen können 1,6 bis 2,5 Meter erreichen; Badegäste und Kleinfischer sollen vorsichtig sein.",
-          "src": [
+              "n": "Crítica",
+              "u": "https://www.critica.com.pa/nacional/contralor-toma-el-control-de-los-refrendos-ligados-la-mineria-521269"
+            },
             {
-              "n": "Eco TV",
-              "u": "https://www.ecotvpanama.com/nacionales/sinaproc-emite-aviso-prevencion-vientos-y-mar-picado-el-caribe-el-jueves-n6100800"
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/minera-panama-mef-contrata-asesorias-contrato-minero_1_2272765.html"
             }
-          ],
-          "today": true
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-08",
-          "title": "Notlandung eines Flugzeugs in Chame, Drogeneinsatz in Panamá Oeste",
-          "text": "Telemetro berichtete über eine Notlandung mit Verletzten in Chame sowie einen Polizeieinsatz gegen Drogen in Panamá Oeste.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/"
-            }
-          ],
-          "today": true
+          ]
         },
         {
           "cat": "pol",
@@ -324,30 +372,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-07",
-          "title": "Nationalelf in Cusco eingetroffen: 22 Spieler für Testspiel gegen Peru",
-          "text": "Das Team von Thomas Christiansen bereitet sich auf das Länderspiel am 9. Dezember vor, das letzte des Jahres.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "title": "Plaza Amador feiert vierten Titel in Folge",
-          "text": "Nach 1:1 nach 120 Minuten setzte sich Plaza Amador im Elfmeterschießen 5:4 gegen Árabe Unido durch; es ist der elfte Titel des Klubs.",
-          "src": [
-            {
-              "n": "Panamá América",
-              "u": "https://www.panamaamerica.com.pa/deportes/plaza-amador-y-arabe-unido-final-donde-gano-el-futbol-panameno-1283061"
             }
           ]
         },
@@ -404,14 +428,14 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "Meduca: letzte Schulwoche des Jahres 2026",
-          "text": "Das Schuljahr geht diese Woche zu Ende; Dezember bringt zudem mehrere lange Wochenenden.",
+          "cat": "spo",
+          "date": "2026-12-06",
+          "title": "Plaza Amador feiert vierten Titel in Folge",
+          "text": "Nach 1:1 nach 120 Minuten setzte sich Plaza Amador im Elfmeterschießen 5:4 gegen Árabe Unido durch; es ist der elfte Titel des Klubs.",
           "src": [
             {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales"
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/deportes/plaza-amador-y-arabe-unido-final-donde-gano-el-futbol-panameno-1283061"
             }
           ]
         },
@@ -440,186 +464,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "Trump: Chinas Einfluss am Panamakanal sei beseitigt",
-          "text": "Der US-Präsident wiederholte, seine Regierung habe Chinas Einfluss im Umfeld des Kanals verdrängt. Zugleich verschärft Mulino im Hafenstreit um Balboa und Cristóbal den Ton gegenüber Peking.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/05/as-for-chinese-influence-over-the-panama-canal-trump-insists-he-eliminated-it/"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "Fall Zenia Vásquez: Richterin lehnt sechsmonatige Verlängerung der Ermittlungen ab",
-          "text": "Die Richterin wies den Antrag der Staatsanwaltschaft auf mehr Zeit für Ermittlungen gegen die frühere Generalsekretärin der Contraloría zurück.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-04",
-          "title": "Mulino: China „apuñalando por la espalda“ im Hafenstreit",
-          "text": "Der Präsident wirft Peking im Streit um die annullierte Konzession der Häfen Balboa und Cristóbal unfaires Spiel vor. Ab Januar 2027 will Panamá härter auftreten, eine Reise zu Xi Jinping schloss Mulino nicht aus.",
-          "src": [
-            {
-              "n": "Infobae/EFE",
-              "u": "https://www.infobae.com/panama/2026/12/04/mulino-endurecera-su-posicion-frente-a-china-y-no-descarta-viajar-a-beijing-para-reunirse-con-xi-jinping/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-cuestiona-a-china-sobre-panama-ports-no-juegan-justo-ni-legal-BM27815400"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-04",
-          "title": "Mulino kündigt für Januar 2027 Weg zur Verfassunggebenden Versammlung an",
-          "text": "Ab Januar will der Präsident einen Vorschlag für eine Constituyente zur Staatsreform vorbereiten; denkbar sei u. a. ein geänderter Wahlmodus für Abgeordnete. Es handelt sich um Ankündigungen, nicht um beschlossene Gesetze.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/politica/mulino-anuncia-que-trabajara-desde-enero-en-una-constituyente-para-reformar-el-estado/"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-05",
-          "title": "Zementhersteller kündigen Preiserhöhungen ab 1. Januar 2027 an",
-          "text": "Höhere Kosten für Treibstoff, Fracht und Klinker sind der Grund; Argos plant laut Bericht keine neuen Erhöhungen im Januar.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/05/cement-companies-in-panama-will-raise-their-prices-in-2027/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-05",
-          "title": "Chilibre: Motorschaden senkt vorübergehend die Trinkwasserproduktion",
-          "text": "Ein Defekt an der Pumpstation der Aufbereitungsanlage Chilibre verringerte zeitweise die Produktion von Trinkwasser.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Fitch bestätigt Panamás Rating BB+ mit stabilem Ausblick",
-          "text": "Fitch erwartet 5,2 % Wachstum 2026 und 4,3 % 2027; Zinszahlungen binden 2027 rund 19,5 % der Einnahmen. Eine Wiedereröffnung von Cobre Panamá ist im Basisszenario nicht enthalten.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/fitch-confirma-calificacion-panama-bb-mas-perspectiva-estable_1_2274042.html"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/fitch-mantiene-a-panama-sin-grado-de-inversion-y-advierte-sobre-los-desafios-fiscales/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Dritte Rate des 13. Monatsgehalts: 162,5 Mio. US-$ ausgezahlt",
-          "text": "Der Staat zahlte laut Contraloría die dritte Partida an über 200.000 Staatsbedienstete. Rentner erhalten zusätzlich den Weihnachtsbonus.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/gobierno-pagara-tercera-partida-del-decimo-este-4-diciembre-n6100164"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-4-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Gafilat mahnt schnellere Regulierung digitaler Vermögenswerte an",
-          "text": "Panamá soll Regeln gegen Geldwäsche mit Kryptowerten beschleunigen; die Regierung plant einen Gesetzentwurf für 2027.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/04/gafilat-advierte-que-panama-debe-acelerar-la-regulacion-de-los-activos-digitales-para-evitar-riesgos-financieros/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Stromnetz: Batteriespeicher für Solar- und Windüberschüsse geplant",
-          "text": "Die Energiesekretariat beauftragte ETESA mit der Ausschreibung von bis zu 100 MW; Verträge sollen bis zu 15 Jahre laufen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/04/panama-incorporara-baterias-para-aprovechar-los-excedentes-de-energia-solar-y-eolica/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Fernando Arce neuer Präsident des Fußballverbands Fepafut",
-          "text": "Arce wurde bei den Wahlen am Samstag zum Präsidenten der Federación Panameña de Fútbol gewählt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Plaza Amador gewinnt LPF-Finale im Elfmeterschießen und holt vierten Titel in Folge",
-          "text": "Nach 1:1 (Murillo, Peñalba per Elfmeter) setzte sich Plaza Amador gegen Árabe Unido mit 5:4 durch. Es ist der 11. Titel des Klubs und der erste Vierfach-Meister in Panamás Fußball.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/05/plaza-amador-conquista-tetracampeonato-del-futbol-panameno/"
-            },
-            {
-              "n": "TVN/TVMax",
-              "u": "https://www.tvn-2.com/tvmax/lpf/plaza-amador-campeon-final-lpf-deportivo-arabe-unido-torneo-apertura-2026-goles-penales_8_2274156.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "title": "WBSC Americas hält Baseball-Seminare in Panamá-Stadt",
-          "text": "Noch bis 6. Dezember geht es u. a. um Doping, Medizin und Schiedsrichterwesen.",
-          "src": [
-            {
-              "n": "Metro Libre",
-              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-4-de-diciembre-de-2026-PN27803480"
             }
           ]
         },
@@ -684,14 +528,82 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Lotterie: Hauptpreis im Sonntagslos 0377",
-          "text": "Der erste Preis der Dominical-Ziehung ging auf Nummer 0377, der zweite auf 4358.",
+          "cat": "pol",
+          "date": "2026-12-05",
+          "title": "Trump: Chinas Einfluss am Panamakanal sei beseitigt",
+          "text": "Der US-Präsident wiederholte, seine Regierung habe Chinas Einfluss im Umfeld des Kanals verdrängt. Zugleich verschärft Mulino im Hafenstreit um Balboa und Cristóbal den Ton gegenüber Peking.",
           "src": [
             {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/loterias/sorteo-del-domingo-6-de-diciembre-de-2026/"
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/05/as-for-chinese-influence-over-the-panama-canal-trump-insists-he-eliminated-it/"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-05",
+          "title": "Fall Zenia Vásquez: Richterin lehnt sechsmonatige Verlängerung der Ermittlungen ab",
+          "text": "Die Richterin wies den Antrag der Staatsanwaltschaft auf mehr Zeit für Ermittlungen gegen die frühere Generalsekretärin der Contraloría zurück.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-05",
+          "title": "Zementhersteller kündigen Preiserhöhungen ab 1. Januar 2027 an",
+          "text": "Höhere Kosten für Treibstoff, Fracht und Klinker sind der Grund; Argos plant laut Bericht keine neuen Erhöhungen im Januar.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/05/cement-companies-in-panama-will-raise-their-prices-in-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-05",
+          "title": "Chilibre: Motorschaden senkt vorübergehend die Trinkwasserproduktion",
+          "text": "Ein Defekt an der Pumpstation der Aufbereitungsanlage Chilibre verringerte zeitweise die Produktion von Trinkwasser.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-05",
+          "title": "Fernando Arce neuer Präsident des Fußballverbands Fepafut",
+          "text": "Arce wurde bei den Wahlen am Samstag zum Präsidenten der Federación Panameña de Fútbol gewählt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-05",
+          "title": "Plaza Amador gewinnt LPF-Finale im Elfmeterschießen und holt vierten Titel in Folge",
+          "text": "Nach 1:1 (Murillo, Peñalba per Elfmeter) setzte sich Plaza Amador gegen Árabe Unido mit 5:4 durch. Es ist der 11. Titel des Klubs und der erste Vierfach-Meister in Panamás Fußball.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/05/plaza-amador-conquista-tetracampeonato-del-futbol-panameno/"
+            },
+            {
+              "n": "TVN/TVMax",
+              "u": "https://www.tvn-2.com/tvmax/lpf/plaza-amador-campeon-final-lpf-deportivo-arabe-unido-torneo-apertura-2026-goles-penales_8_2274156.html"
             }
           ]
         },
@@ -740,6 +652,106 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://telemetro.com/bomberos/bomberos-han-atendido-mas-5000-emergencias-incendios-2026-n6100575"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-04",
+          "title": "Mulino: China „apuñalando por la espalda“ im Hafenstreit",
+          "text": "Der Präsident wirft Peking im Streit um die annullierte Konzession der Häfen Balboa und Cristóbal unfaires Spiel vor. Ab Januar 2027 will Panamá härter auftreten, eine Reise zu Xi Jinping schloss Mulino nicht aus.",
+          "src": [
+            {
+              "n": "Infobae/EFE",
+              "u": "https://www.infobae.com/panama/2026/12/04/mulino-endurecera-su-posicion-frente-a-china-y-no-descarta-viajar-a-beijing-para-reunirse-con-xi-jinping/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-cuestiona-a-china-sobre-panama-ports-no-juegan-justo-ni-legal-BM27815400"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-04",
+          "title": "Mulino kündigt für Januar 2027 Weg zur Verfassunggebenden Versammlung an",
+          "text": "Ab Januar will der Präsident einen Vorschlag für eine Constituyente zur Staatsreform vorbereiten; denkbar sei u. a. ein geänderter Wahlmodus für Abgeordnete. Es handelt sich um Ankündigungen, nicht um beschlossene Gesetze.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/mulino-anuncia-que-trabajara-desde-enero-en-una-constituyente-para-reformar-el-estado/"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "Fitch bestätigt Panamás Rating BB+ mit stabilem Ausblick",
+          "text": "Fitch erwartet 5,2 % Wachstum 2026 und 4,3 % 2027; Zinszahlungen binden 2027 rund 19,5 % der Einnahmen. Eine Wiedereröffnung von Cobre Panamá ist im Basisszenario nicht enthalten.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/fitch-confirma-calificacion-panama-bb-mas-perspectiva-estable_1_2274042.html"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/fitch-mantiene-a-panama-sin-grado-de-inversion-y-advierte-sobre-los-desafios-fiscales/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "Dritte Rate des 13. Monatsgehalts: 162,5 Mio. US-$ ausgezahlt",
+          "text": "Der Staat zahlte laut Contraloría die dritte Partida an über 200.000 Staatsbedienstete. Rentner erhalten zusätzlich den Weihnachtsbonus.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/gobierno-pagara-tercera-partida-del-decimo-este-4-diciembre-n6100164"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-4-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "Gafilat mahnt schnellere Regulierung digitaler Vermögenswerte an",
+          "text": "Panamá soll Regeln gegen Geldwäsche mit Kryptowerten beschleunigen; die Regierung plant einen Gesetzentwurf für 2027.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/04/gafilat-advierte-que-panama-debe-acelerar-la-regulacion-de-los-activos-digitales-para-evitar-riesgos-financieros/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-04",
+          "title": "Stromnetz: Batteriespeicher für Solar- und Windüberschüsse geplant",
+          "text": "Die Energiesekretariat beauftragte ETESA mit der Ausschreibung von bis zu 100 MW; Verträge sollen bis zu 15 Jahre laufen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/04/panama-incorporara-baterias-para-aprovechar-los-excedentes-de-energia-solar-y-eolica/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-04",
+          "title": "WBSC Americas hält Baseball-Seminare in Panamá-Stadt",
+          "text": "Noch bis 6. Dezember geht es u. a. um Doping, Medizin und Schiedsrichterwesen.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-4-de-diciembre-de-2026-PN27803480"
             }
           ]
         },
