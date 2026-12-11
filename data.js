@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-10T19:01:03+01:00",
+  "updated": "2026-12-11T01:10:13+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-10",
-      "title": "Robotik-Olympiade in Puerto Rico (Ende)",
-      "note": "33 Schüler aus Panamá",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-11",
@@ -113,39 +106,171 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Korruptionsbilanz, Dieselpreis sinkt, Regenwarnung, Peru-Test",
+      "tagline": "Hackerangriff auf Minsa, Belgien und Kanal-Neutralität, 0:4 in Peru",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-09T19:10:13-05:00",
+      "updated": "2026-12-10T19:10:13-05:00",
       "lead": {
-        "title": "Korruptionsbilanz der Justiz prägt den Tag",
-        "text": "Die Staatsanwaltschaft bezifferte ihre Rückholungen im Korruptionsbereich auf 12,1 Mio. US-$, während Gewerkschafter ihr politische Verfolgung vorwerfen. Dazu sinkt der Dieselpreis ab Freitag, und Sinaproc warnt bis Samstag vor starkem Regen. Die Nationalelf lag in Cusco zur Pause gegen Peru 0:2 zurück."
+        "title": "Datenleck beim Gesundheitsministerium bewegt das Land",
+        "text": "Das Minsa bestätigte einen Hackerangriff auf Überwachungs- und Impfregister; die Staatsanwaltschaft ermittelt, Medien nennen bis zu 2,4 Mio. betroffene Datensätze. Außerdem kündigte Belgien bei einem Treffen mit Mulino den Beitritt zum Neutralitätsprotokoll des Kanals an, und die Nationalelf verlor ihr Jahresabschlussspiel in Cusco 0:4."
       },
       "stats": [
         {
-          "label": "Korruption: zurückgeholt",
-          "value": "12,1 Mio. US-$",
-          "detail": "Über 7.000 Verfahren, 2.138 Anklagen"
+          "label": "Minsa-Datenleck",
+          "value": "ca. 2,4 Mio.",
+          "detail": "Datensätze laut Medienberichten, offiziell unbestätigt"
         },
         {
-          "label": "Diesel ab 11.12.",
-          "value": "1,176 US-$",
-          "detail": "zuvor 1,300; gilt bis 25. Dezember"
+          "label": "Metro Linie 1: Tunnel",
+          "value": "30,5 Mio. US-$",
+          "detail": "Ausschreibung, Laufzeit 60 Monate"
         },
         {
-          "label": "Peru – Panamá (Halbzeit)",
-          "value": "2:0",
-          "detail": "Tore: Succar 40., Da Silva 45.+2"
+          "label": "Peru – Panamá",
+          "value": "4:0",
+          "detail": "Länderspiel in Cusco, Doppelpack Beto da Silva"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "today": true,
+          "title": "Belgien beginnt Beitritt zum Neutralitätsprotokoll des Kanals",
+          "text": "Außenminister Maxime Prévot kündigte bei einem Treffen mit Präsident Mulino an, dass Belgien den Beitritt zum Protokoll des Neutralitätsvertrags einleitet; er wird nach Erfüllung der innerstaatlichen Voraussetzungen formalisiert. Mulino will die bilaterale Arbeit sofort anstoßen.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/belgica-inicia-tramite-para-adherirse-al-protocolo-de-neutralidad-del-canal-de-panama-AI27940617"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/10/belgica-inicia-adhesion-a-tratado-de-neutralidad-del-canal-de-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Hackerangriff auf Minsa: Staatsanwaltschaft ermittelt",
+          "text": "Das Gesundheitsministerium bestätigte den unbefugten Zugriff auf Systeme der epidemiologischen Überwachung und des Impfregisters. Betroffen sind laut Berichten Personendaten wie Ausweisnummern, Adressen und Impfdaten; die Staatsanwaltschaft ermittelt von Amts wegen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/10/ataque-informatico-al-ministerio-de-salud-de-panama-compromete-datos-personales-y-registros-de-vacunacion/"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/ministerio-publico-investiga-vulneracion-datos-minsa-fernandoboydgalindo_1_2274856.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Kabinett billigt IDB-Kredit über 300 Mio. US-$ für Energiewende",
+          "text": "Der Ministerrat genehmigte ein Darlehen der Interamerikanischen Entwicklungsbank von bis zu 300 Mio. US-$ für erneuerbare Energien, Elektromobilität und grüne Arbeitsplätze.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/mef-consejo-gabinete-aprueba-prestamo-300-millones-impulsar-la-transicion-energetica-panama-n6101004"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Metro schreibt 30,5 Mio. US-$ für Reparatur des Tunnels der Linie 1 aus",
+          "text": "Wegen Erosion und Hohlräumen zwischen Gleis- und Basisplatte soll der Tunnelabschnitt saniert werden; der Vertrag läuft über 60 Monate, gearbeitet wird nachts.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/metro-licita-305-millones-para-reparar-tunel-de-linea-1-PO27928689"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/metro-de-panama-licita-30-5-millones-para-rehabilitar-el-tunel-de-la-linea-1/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Neue Spritpreise ab Freitag: Super 95 steigt auf 4,28 US-$",
+          "text": "Das Energiesekretariat setzte die Preise für den 11. bis 25. Dezember fest: Benzin 95 Oktan 4,28, Benzin 91 unverändert 3,83, Diesel sinkt auf 4,45 US-$ je Gallone (Panamá/Colón).",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Test in Cusco: Panamá verliert 0:4 gegen Peru",
+          "text": "Im letzten Länderspiel des Jahres traf Peru durch Succar, einen Doppelpack von Beto da Silva und Lupú (Spiel vom Mittwochabend, Halbzeit 0:2).",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/peru/deportes/2026/12/09/peru-vs-panama-en-vivo-hoy-minuto-a-minuto-partido-amistoso-internacional-cusco-2026-goles-resumen-resultado/"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/deportes/panama-vs-peru-hoy-siga-en-directo-todas-las-incidencias-del-partido/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "Camino de Cruces wieder offen, Malaria-Ausbruch unter Kontrolle",
+          "text": "Der Nationalpark Camino de Cruces empfängt ab dem 10. Dezember wieder Besucher, nachdem der Malaria-Ausbruch rund um Merca Panamá eingedämmt wurde.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "IMHPA: vereinzelte Schauer, Gewitter in Darién und Panamá",
+          "text": "Am Donnerstag gab es vereinzelte Regenfälle an der Karibikseite und gelegentliche Schauer; in Darién und Panamá zudem mögliche Gewitter.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/imhpa-como-estara-el-clima-panama-este-jueves-10-diciembre-n6100970"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-10",
+          "today": true,
+          "title": "OPS/WHO: Panamá kommt bei Frühwarnsystem für Epidemien voran",
+          "text": "Die Panamerikanische Gesundheitsorganisation stellte Fortschritte bei der nationalen Roadmap für epidemiologische Intelligenz und Frühwarnung vor.",
+          "src": [
+            {
+              "n": "OPS/OMS",
+              "u": "https://www.paho.org/es/noticias/10-12-2026-panama-avanza-hoja-ruta-nacional-para-inteligencia-epidemica-alerta-temprana"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
           "title": "Staatsanwaltschaft zieht Korruptionsbilanz: 12,1 Mio. US-$ zurückgeholt",
           "text": "Generalstaatsanwalt Luis Carlos Gómez Rudy meldete mehr als 7.000 Verfahren bei den Antikorruptions-Staatsanwaltschaften und 2.138 Anklagen; er will der Asamblea neue Gesetzentwürfe vorlegen. Die Zahlen weichen je nach Medium leicht ab (Telemetro nennt über 7.700 Verfahren).",
           "src": [
@@ -162,7 +287,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-09",
-          "today": true,
           "title": "Gewerkschafter werfen der Justiz politische Verfolgung vor",
           "text": "Juristen und Gewerkschaftsführer kündigten Anzeigen gegen die Staatsanwaltschaft an. Es handelt sich um Vorwürfe einer Seite.",
           "src": [
@@ -175,7 +299,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-09",
-          "today": true,
           "title": "Odebrecht-Urteil lässt weiter auf sich warten",
           "text": "Laut TVN hat die Richterin im Fall Odebrecht und Blue Apple mehr als neun Monate nach der letzten Anhörung noch kein Urteil gesprochen; im Ifarhu-Fall wird ein Schaden von 76,2 Mio. US-$ beziffert.",
           "src": [
@@ -186,43 +309,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "today": true,
-          "title": "Kraftstoffpreise ab Freitag: Diesel wird billiger",
-          "text": "Die neuen Höchstpreise gelten vom 11. bis 25. Dezember; Diesel sinkt auf 1,176 US-$ (zuvor 1,300). Zur Entwicklung bei Benzin weichen die Quellen ab.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/nuevos-precios-combustible-viernes-11-diciembre-diesel-baja_1_2274698.html"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/leve-aumento-en-las-gasolinas-y-tendencia-a-la-baja-en-el-precio-del-diesel-en-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "today": true,
-          "title": "Testspiel in Cusco: Peru führt zur Pause 2:0 gegen Panamá",
-          "text": "Succar (40.) nutzte einen Torwartfehler, Da Silva erhöhte in der Nachspielzeit (45.+2). Ein Endergebnis lag bei Redaktionsschluss nicht vor.",
-          "src": [
-            {
-              "n": "Libero",
-              "u": "https://libero.pe/futbol-peruano/seleccion-peruana/2026/12/09/gol-de-beto-da-silva-en-peru-vs-panama-amistoso-resultado-2-0-en-cusco-508212"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/tvmax/somos-la-sele/peru-vs-panama-partido-amistoso-cusco-thomas-christiansen-selecciones_6_2274728.html"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-09",
-          "today": true,
           "title": "Sinaproc: Warnung vor starkem Regen bis Samstag",
           "text": "Der Aviso gilt von Mittwoch 13:30 Uhr bis Samstag, 12. Dezember, 23:59 Uhr; Überschwemmungen und steigende Flüsse sind möglich.",
           "src": [
@@ -235,7 +323,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-09",
-          "today": true,
           "title": "Wetter: vereinzelt Regen am Karibikufer, Hitze im Pazifik",
           "text": "Das Imhpa erwartete Höchstwerte von 29 bis 35 °C; im Pazifik lagen die Wellen über 1,6 m.",
           "src": [
@@ -618,170 +705,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://telemetro.com/bomberos/bomberos-han-atendido-mas-5000-emergencias-incendios-2026-n6100575"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-04",
-          "title": "Mulino: China „apuñalando por la espalda“ im Hafenstreit",
-          "text": "Der Präsident wirft Peking im Streit um die annullierte Konzession der Häfen Balboa und Cristóbal unfaires Spiel vor. Ab Januar 2027 will Panamá härter auftreten, eine Reise zu Xi Jinping schloss Mulino nicht aus.",
-          "src": [
-            {
-              "n": "Infobae/EFE",
-              "u": "https://www.infobae.com/panama/2026/12/04/mulino-endurecera-su-posicion-frente-a-china-y-no-descarta-viajar-a-beijing-para-reunirse-con-xi-jinping/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-cuestiona-a-china-sobre-panama-ports-no-juegan-justo-ni-legal-BM27815400"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-04",
-          "title": "Mulino kündigt für Januar 2027 Weg zur Verfassunggebenden Versammlung an",
-          "text": "Ab Januar will der Präsident einen Vorschlag für eine Constituyente zur Staatsreform vorbereiten; denkbar sei u. a. ein geänderter Wahlmodus für Abgeordnete. Es handelt sich um Ankündigungen, nicht um beschlossene Gesetze.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/politica/mulino-anuncia-que-trabajara-desde-enero-en-una-constituyente-para-reformar-el-estado/"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Fitch bestätigt Panamás Rating BB+ mit stabilem Ausblick",
-          "text": "Fitch erwartet 5,2 % Wachstum 2026 und 4,3 % 2027; Zinszahlungen binden 2027 rund 19,5 % der Einnahmen. Eine Wiedereröffnung von Cobre Panamá ist im Basisszenario nicht enthalten.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/fitch-confirma-calificacion-panama-bb-mas-perspectiva-estable_1_2274042.html"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/fitch-mantiene-a-panama-sin-grado-de-inversion-y-advierte-sobre-los-desafios-fiscales/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Dritte Rate des 13. Monatsgehalts: 162,5 Mio. US-$ ausgezahlt",
-          "text": "Der Staat zahlte laut Contraloría die dritte Partida an über 200.000 Staatsbedienstete. Rentner erhalten zusätzlich den Weihnachtsbonus.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/gobierno-pagara-tercera-partida-del-decimo-este-4-diciembre-n6100164"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-4-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Gafilat mahnt schnellere Regulierung digitaler Vermögenswerte an",
-          "text": "Panamá soll Regeln gegen Geldwäsche mit Kryptowerten beschleunigen; die Regierung plant einen Gesetzentwurf für 2027.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/04/gafilat-advierte-que-panama-debe-acelerar-la-regulacion-de-los-activos-digitales-para-evitar-riesgos-financieros/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-04",
-          "title": "Stromnetz: Batteriespeicher für Solar- und Windüberschüsse geplant",
-          "text": "Die Energiesekretariat beauftragte ETESA mit der Ausschreibung von bis zu 100 MW; Verträge sollen bis zu 15 Jahre laufen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/04/panama-incorporara-baterias-para-aprovechar-los-excedentes-de-energia-solar-y-eolica/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-04",
-          "title": "WBSC Americas hält Baseball-Seminare in Panamá-Stadt",
-          "text": "Noch bis 6. Dezember geht es u. a. um Doping, Medizin und Schiedsrichterwesen.",
-          "src": [
-            {
-              "n": "Metro Libre",
-              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-4-de-diciembre-de-2026-PN27803480"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Gedränge im IMA-Laden Pan de Azúcar – Polizei ordnet den Zugang",
-          "text": "In San Miguelito kam es zu Schubsereien; IMA-Chef Nilo Murillo machte Leute verantwortlich, die sich nicht anstellten, und sicherte die Versorgung zu.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/sociedad/largas-filas-en-el-ima-murillo-garantiza-el-abastecimiento/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Abriss des vom Erdbeben beschädigten Hotels Dos Continentes in Penonomé",
-          "text": "Die Arbeiten an dem seit dem Beben vom 9. Oktober beschädigten Gebäude haben begonnen.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-4-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Pacora: Umweltstaatsanwaltschaft findet 75 Hunde in schlechtem Zustand",
-          "text": "Bei einer Durchsuchung in Utivé fanden Ermittler zudem vergrabene Tierreste; die Hunde sollen versorgt und umgesiedelt werden.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com"
-            },
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/04/in-pacora-environmental-prosecutors-office-locates-75-dogs-in-alleged-conditions-of-mistreatment/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Shakira gibt am 13. Februar 2027 Konzert im Rommel-Fernández-Stadion",
-          "text": "Das Konzert gehört zu ihrer Tour und zum 20-jährigen Jubiläum des Veranstalters Magic Dreams.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/04/shakira-to-perform-february-13-2027-at-the-rommel-fernandez-stadium-panama-city/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-04",
-          "title": "Wetter: Schauer und gefühlte 41 °C in der Karibikregion",
-          "text": "Das IMHPA meldete wechselnde Regenfälle; am Wochenende beginnen zudem Weihnachtsbaum-Beleuchtungen im Land.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/imhpa/llovera-hoy-panama-estas-son-las-zonas-segun-el-imhpacon-aguaceros-y-sensacion-termica-41-c-n6100437"
             }
           ]
         }
