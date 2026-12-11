@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-11T01:10:13+01:00",
+  "updated": "2026-12-11T19:03:00+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -12,16 +12,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-11",
-      "title": "Bundestag: Pflegeneuordnungsgesetz",
-      "note": "Verabschiedung laut Plan am 11. Dezember",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-11T18:00:00+01:00",
-      "title": "Handball-EM Frauen: Deutschland – Polen",
-      "note": "Hauptrunde in Kattowitz"
+      "start": "2026-12-11T20:30:00+01:00",
+      "title": "Hamburger SV – Schalke 04",
+      "note": "Bundesliga, 13. Spieltag (Anstoß laut Sportschau)"
     },
     {
       "country": "pa",
@@ -59,6 +52,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2026-12-16",
+      "title": "Kabinett: Rentenreform (ursprünglicher Termin)",
+      "note": "Beschluss laut Regierungskreisen vor Weihnachten nicht mehr geplant",
+      "allDay": true
+    },
+    {
       "country": "pa",
       "start": "2026-12-17",
       "title": "Konzert Greeicy in den Islas de Atlapa",
@@ -82,7 +82,7 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-18",
-      "title": "Bundesrat: Haushalt 2027 und Nachrichtendienst-Reform",
+      "title": "Bundesrat: Haushalt 2027, Pflege- und Wohngeldgesetz",
       "note": "Plenarsitzung",
       "allDay": true
     },
@@ -714,39 +714,123 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Baugesetzbuch-Upgrade beschlossen, DAX −1,4 %, Inflation 2,6 %, BVB-Last-Minute-Sieg",
+      "tagline": "Pflegereform und Wohngeld beschlossen, DAX −1,1 %, Handball-EM, Glätte zum Wochenende",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-10T19:01:03+01:00",
+      "updated": "2026-12-11T19:03:00+01:00",
       "lead": {
-        "title": "Bundestag beschließt „Baugesetzbuch-Upgrade“ – Reservegesetz abgesetzt",
-        "text": "Der Bundestag hat den Wohnungsbau mit den Stimmen von Union und SPD zum überragenden öffentlichen Interesse erklärt. Das Reservestärkungsgesetz wurde dagegen kurzfristig von der Tagesordnung genommen. Parallel berieten Bund und Länder erstmals mit dem AfD-Ministerpräsidenten Siegmund über Staatsmodernisierung, und an der Börse drückten Zins- und KI-Sorgen den DAX deutlich ins Minus."
+        "title": "Bundestag beschließt Pflegereform und setzt Wohngelderhöhung aus",
+        "text": "Zum Ende der Sitzungswoche verabschiedete der Bundestag mit den Stimmen von Union und SPD das Pflegeneuordnungsgesetz (305 zu 269) sowie die Wohngeld-Reform ohne Erhöhung 2027. Beide Gesetze brauchen noch den Bundesrat, der am 18. Dezember tagt. An der Börse drückten Zins- und KI-Sorgen den DAX unter 25.400 Punkte, auf Wochensicht ein Minus von rund 2,3 %."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "25.605,05",
-          "detail": "−1,43 %; Zins- und KI-Sorgen"
+          "value": "25.315,60",
+          "detail": "−1,13 %; Woche −2,3 %"
         },
         {
-          "label": "Inflation November",
-          "value": "2,6 %",
-          "detail": "bestätigt; Oktober 2,8 %, Energie +9,6 %"
+          "label": "Pflegereform",
+          "value": "305 : 269",
+          "detail": "Bundestag, namentliche Abstimmung; 1 Enthaltung"
         },
         {
-          "label": "Champions League",
-          "value": "BVB 2:1 Inter",
-          "detail": "Beier in der 5. Minute der Nachspielzeit; Stuttgart 0:1 Lille"
+          "label": "Handball-EM Frauen",
+          "value": "DE führt",
+          "detail": "Gegen Polen deutlich vorn, Endstand offen"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "today": true,
+          "title": "Bundestag beschließt Pflegeneuordnungsgesetz",
+          "text": "In namentlicher Abstimmung stimmten 305 Abgeordnete von Union und SPD dafür, 269 dagegen, einer enthielt sich. Das Gesetz soll am 1. Januar 2027 in Kraft treten; der Bundesrat muss noch zustimmen.",
+          "src": [
+            {
+              "n": "Ärzteblatt",
+              "u": "https://www.aerzteblatt.de/news/bundestag-beschliesst-pflegeneuordnungsgesetz-e51ad40f-4f1d-4cc1-9440-ff355a984734"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/politik/pflegereform-bundestag-beschliesst-gesetz-mit-305-stimmen/70665327"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Wohngeld-Reform beschlossen: keine Erhöhung 2027",
+          "text": "Mit den Stimmen von Union und SPD setzt der Bundestag die reguläre Wohngeldanpassung zum 1. Januar 2027 aus; die Opposition stimmte dagegen. Das Verfahren wird vereinfacht, die Zustimmung des Bundesrats steht noch aus.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html"
+            },
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-11-bundestag-beschliesst-reform-des-wohngeldes-keine-erhoehung-naechstes-jahr-0-20-26590800"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "DAX schließt 1,13 % im Minus bei 25.315,60 Punkten",
+          "text": "Zins- und KI-Finanzierungssorgen drückten den Index zeitweise unter 25.000 Punkte (Tief 24.891); auf Wochensicht ergibt sich ein Minus von rund 2,3 %. BMW, Symrise und MTU legten zu, Deutsche Börse, DHL und BASF verloren deutlich.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-12238981"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-13-prozent-tiefer-wegen-ki-und-zinssorgen/70666456"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Handball-EM Frauen: DHB-Team startet stark in die Hauptrunde",
+          "text": "Gegen Polen in Kattowitz führte Deutschland laut Livetickern deutlich, zeitweise mit zehn Toren; ein Endergebnis lag bei Redaktionsschluss noch nicht vor.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000341/deutschland_polen/liveticker"
+            },
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/handball/ehf-em-frauen/ma12000341/deutschland_polen/liveticker/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Wetter: Zum Wochenende wird es bis ins Flachland glatt",
+          "text": "Laut Berliner Kurier bringt kältere Luft Schnee und Glätte bis in tiefere Lagen; der DWD erwartet am Samstag Sturmböen in exponierten Mittelgebirgslagen. In den Alpen fallen oberhalb von 1.200 bis 1.500 Metern 40 bis 70 cm Neuschnee.",
+          "src": [
+            {
+              "n": "Berliner Kurier",
+              "u": "https://www.berliner-kurier.de/article/schnee-sturm-und-gewitter-dwd-warnt-vor-winterwetter-10690014"
+            },
+            {
+              "n": "news.de",
+              "u": "https://www.news.de/panorama/859457587/wettervorhersage-dezember-gibt-es-am-wochenende-unwetter-in-deutschland/1/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-10",
           "title": "Bundestag beschließt „Baugesetzbuch-Upgrade“",
           "text": "Mit den Stimmen von Union und SPD erklärt der Bundestag den Wohnungsbau zum überragenden öffentlichen Interesse und strafft Bauleitplanverfahren. AfD, Grüne und Linke stimmten dagegen.",
           "src": [
@@ -763,7 +847,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-10",
-          "today": true,
           "title": "Reservestärkungsgesetz von der Tagesordnung abgesetzt",
           "text": "Der Bundestag hat die für heute geplante Abstimmung über das Reservestärkungsgesetz abgesetzt. Einen Grund oder neuen Termin nennt der Bundestag nicht.",
           "src": [
@@ -776,7 +859,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-10",
-          "today": true,
           "title": "Ministerpräsidentenkonferenz: Siegmund erstmals dabei",
           "text": "Bund und Länder berieten mit Kanzler Merz am Nachmittag über Staatsmodernisierung, Energiepolitik und Verteidigungsfähigkeit. Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) nahm erstmals teil; Ergebnisse lagen bis zum Abend nicht vor.",
           "src": [
@@ -793,7 +875,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-10",
-          "today": true,
           "title": "DAX schließt 1,43 % im Minus bei 25.605,05 Punkten",
           "text": "Zins- und KI-Sorgen sowie schwache US-Börsen belasteten den Leitindex. Rheinmetall gewann gut 3 %, SAP, Brenntag, Fresenius, adidas und BASF verloren je knapp 3 % oder mehr.",
           "src": [
@@ -810,7 +891,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-10",
-          "today": true,
           "title": "Inflationsrate im November bei 2,6 % bestätigt",
           "text": "Destatis bestätigt die vorläufige Zahl; im Oktober waren es 2,8 %. Energie liegt 9,6 % über Vorjahr, die Kerninflation beträgt 2,2 %.",
           "src": [
@@ -827,7 +907,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-10",
-          "today": true,
           "title": "DWD: Glätte, Dauerregen in Mittelgebirgen und Sturmböen",
           "text": "Der Deutsche Wetterdienst warnt anfangs gebietsweise vor Glätte; die Schneefallgrenze steigt, in einigen Mittelgebirgen gibt es bis Freitagfrüh Dauerregen und in Hochlagen Sturmböen.",
           "src": [
@@ -1250,90 +1329,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Volksstimme",
               "u": "https://www.volksstimme.de/panorama/neblig-trubes-wetter-zum-nikolaus-wochenende-4367753"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "Grüne: Vermögensabgabe ab 100 Mio. Euro und Wachstumskurs beschlossen",
-          "text": "Der Bundesparteitag in Berlin stimmte mit 55,8 % für den Antrag der Grünen Jugend, sehr große Vermögen ab 100 Mio. € zu besteuern; der Vorstand wollte 500 Mio. €. Zugleich bekannten sich die Delegierten zu einer wachstumsorientierten Wirtschaftspolitik mit Deregulierung und Preisdeckeln in besonderen Fällen.",
-          "src": [
-            {
-              "n": "Handelsblatt",
-              "u": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-wollen-krisen-preisdeckel-und-vermoegenssteuer/100273880.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Gruener-Bundesparteitag/!6236407/"
-            },
-            {
-              "n": "Stuttgarter Nachrichten",
-              "u": "https://www.stuttgarter-nachrichten.de/politik/parteitag-in-berlin-gruene-wollen-vermoegen-ab-100-millionen-euro-besteuern-79821758.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "BSW: Vier stellvertretende Vorsitzende treten aus",
-          "text": "Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti verlassen die Partei und begründen das mit einer „Lagerbildung mit der AfD“. Wagenknecht bedauert die Austritte und weist den Vorwurf zurück.",
-          "src": [
-            {
-              "n": "Handelsblatt",
-              "u": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275324.html"
-            },
-            {
-              "n": "Neue Westfälische",
-              "u": "https://www.nw.de/nachrichten/nachrichten/24478507_Wagenknecht-bedauert-Austritt-von-Gruendungsmitgliedern.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Bundesliga: Schick-Hattrick dreht Leverkusen gegen Gladbach zum 3:1",
-          "text": "Nach 0:1-Rückstand traf Patrik Schick in der Schlussphase dreimal (80., 89., 96., zwei Elfmeter); Leverkusen ist Zweiter, Gladbach bleibt mit fünf Punkten Letzter.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
-            },
-            {
-              "n": "sport.ORF.at",
-              "u": "https://sport.orf.at/stories/3165871"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Bundesliga: Leipzig verliert erstes Heimspiel der Saison 1:3 gegen Mainz",
-          "text": "Nach acht Wechseln in der Startelf unterlag Leipzig Mainz trotz des Ausgleichs durch Rocco Reitz und fiel auf Rang fünf zurück.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html"
-            },
-            {
-              "n": "Sky Sport Austria",
-              "u": "https://www.skysportaustria.at/leipzig-patzer-gegen-mainz-schick-laesst-leverkusen-jubeln/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Biathlon: Hettich-Walz wird Dritte in der Verfolgung von Hochfilzen",
-          "text": "Janina Hettich-Walz holte mit nur einem Schießfehler ihr erstes Saisonpodest, Siegerin wurde Julia Simon (FRA) vor Karoline Offigstad Knotten (NOR).",
-          "src": [
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/biathlon/hochfilzen/2026/verfolgung-frauen-janina-hettich-walz-stuermt-aufs-podest-tannheimer-mit-aufholjagd-in-die-top-15-simon-sieg_sto23361776/story.shtml"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/wintersport/biathlon/hettich-walz-stuermt-in-hochfilzen-auf-podest,biathlon-hochfilzen-frauen-verfolgung--100.html"
             }
           ]
         }
