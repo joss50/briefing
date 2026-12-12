@@ -1,20 +1,27 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-11T19:03:00+01:00",
+  "updated": "2026-12-12T01:10:09+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-11",
-      "title": "Neue Kraftstoffpreise",
-      "note": "Gelten bis 25. Dezember; Diesel billiger",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-11T20:30:00+01:00",
       "title": "Hamburger SV – Schalke 04",
       "note": "Bundesliga, 13. Spieltag (Anstoß laut Sportschau)"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-12",
+      "title": "OEA-Ministertreffen zur organisierten Kriminalität",
+      "note": "Zweiter Tag in Atlapa, Abschlusserklärung erwartet",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-12",
+      "title": "Weihnachtsparade „City of Stars“",
+      "note": "Sperrungen an Cinta Costera und Av. Balboa",
+      "allDay": true
     },
     {
       "country": "pa",
@@ -59,17 +66,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-17",
       "title": "EZB-Zinsentscheid",
       "note": "Laut aktiencheck.de am 17. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
       "allDay": true
     },
     {
@@ -95,6 +102,13 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2026-12-25",
+      "title": "Spritpreise gelten bis heute",
+      "note": "Neue Preise danach",
+      "allDay": true
+    },
+    {
+      "country": "pa",
       "start": "2026-12-27",
       "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
       "note": "Neopanamax-Schleusen",
@@ -106,44 +120,86 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Hackerangriff auf Minsa, Belgien und Kanal-Neutralität, 0:4 in Peru",
+      "tagline": "OEA-Gipfel gegen Organisierte Kriminalität, neue Spritpreise, Parade-Streit",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-10T19:10:13-05:00",
+      "updated": "2026-12-11T19:10:09-05:00",
       "lead": {
-        "title": "Datenleck beim Gesundheitsministerium bewegt das Land",
-        "text": "Das Minsa bestätigte einen Hackerangriff auf Überwachungs- und Impfregister; die Staatsanwaltschaft ermittelt, Medien nennen bis zu 2,4 Mio. betroffene Datensätze. Außerdem kündigte Belgien bei einem Treffen mit Mulino den Beitritt zum Neutralitätsprotokoll des Kanals an, und die Nationalelf verlor ihr Jahresabschlussspiel in Cusco 0:4."
+        "title": "Panamá wird Gastgeber im Kampf gegen organisierte Kriminalität",
+        "text": "In Atlapa begann das erste interministerielle OEA-Treffen zur transnationalen organisierten Kriminalität. Mulino forderte eine gemeinsame Strategie: Kein Land könne den Kampf allein gewinnen. Daneben prägten neue Spritpreise und der Streit um die Weihnachtsparade den Tag."
       },
       "stats": [
         {
-          "label": "Minsa-Datenleck",
-          "value": "ca. 2,4 Mio.",
-          "detail": "Datensätze laut Medienberichten, offiziell unbestätigt"
+          "label": "Drogenfunde 2026",
+          "value": "ca. 90 t",
+          "detail": "Beschlagnahmt in den ersten zehn Monaten"
         },
         {
-          "label": "Metro Linie 1: Tunnel",
-          "value": "30,5 Mio. US-$",
-          "detail": "Ausschreibung, Laufzeit 60 Monate"
+          "label": "Super 95",
+          "value": "4,28 US-$",
+          "detail": "je Gallone, gültig 11.–25. Dezember; Diesel 4,45 US-$"
         },
         {
-          "label": "Peru – Panamá",
-          "value": "4:0",
-          "detail": "Länderspiel in Cusco, Doppelpack Beto da Silva"
+          "label": "Centrobásket U15",
+          "value": "61:66",
+          "detail": "gegen Mexiko, Silber für Panamá"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "today": true,
-          "title": "Belgien beginnt Beitritt zum Neutralitätsprotokoll des Kanals",
-          "text": "Außenminister Maxime Prévot kündigte bei einem Treffen mit Präsident Mulino an, dass Belgien den Beitritt zum Protokoll des Neutralitätsvertrags einleitet; er wird nach Erfüllung der innerstaatlichen Voraussetzungen formalisiert. Mulino will die bilaterale Arbeit sofort anstoßen.",
+          "title": "OEA-Ministertreffen gegen organisierte Kriminalität in Panamá eröffnet",
+          "text": "Mulino eröffnete in Atlapa die erste interministerielle Konferenz zur transnationalen organisierten Kriminalität: „Kein Land kann diesen Kampf allein gewinnen.“ Das Treffen mit Außen- und Sicherheitsministern der Amerikas dauert bis Samstag und soll mit einer Ministererklärung enden.",
           "src": [
             {
-              "n": "La Estrella de Panamá",
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-ningun-pais-puede-ganar-esta-batalla-contra-el-crimen-organizado-actuando-solo-HK27963073"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://prensa-latina.cu/2026/12/11/llaman-en-panama-a-estrategia-comun-contra-el-crimen-organizado"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Mulino unterzeichnet Gesetz 567 zur Dezentralisierung",
+          "text": "Das Gesetz vom 10. Dezember ändert das Gesetz 37 von 2009 zur Dezentralisierung der öffentlichen Verwaltung.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Rechnungshof und Stadtverwaltung streiten über Weihnachtsparade",
+          "text": "Die Contraloría prüft rechtliche Schritte und mögliche Sanktionen wegen der von der Stadt angeordneten Sperrung der Parkplätze an der Cinta Costera.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/11/panamas-comptroller-office-and-the-mayors-office-are-in-conflict-over-the-christmas-parade/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-10",
+          "title": "Belgien beginnt Beitritt zum Neutralitätsprotokoll des Kanals",
+          "text": "Bei einem Treffen mit Mulino kündigte Belgien den Beitritt zum Neutralitätsprotokoll des Panamakanals an.",
+          "src": [
+            {
+              "n": "La Estrella",
               "u": "https://www.laestrella.com.pa/panama/nacional/belgica-inicia-tramite-para-adherirse-al-protocolo-de-neutralidad-del-canal-de-panama-AI27940617"
             },
             {
@@ -155,9 +211,8 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-10",
-          "today": true,
           "title": "Hackerangriff auf Minsa: Staatsanwaltschaft ermittelt",
-          "text": "Das Gesundheitsministerium bestätigte den unbefugten Zugriff auf Systeme der epidemiologischen Überwachung und des Impfregisters. Betroffen sind laut Berichten Personendaten wie Ausweisnummern, Adressen und Impfdaten; die Staatsanwaltschaft ermittelt von Amts wegen.",
+          "text": "Das Gesundheitsministerium bestätigte einen Angriff auf Überwachungs- und Impfregister; Medien nennen bis zu 2,4 Mio. betroffene Datensätze.",
           "src": [
             {
               "n": "Infobae",
@@ -171,10 +226,22 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "today": true,
+          "title": "Neue Spritpreise gelten bis 25. Dezember: Super 95 steigt, Diesel sinkt",
+          "text": "Super 95 kostet 4,28 US-$ je Gallone, Super 91 bleibt bei 3,83 US-$, Diesel fällt auf 4,45 US-$.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-10",
           "title": "Kabinett billigt IDB-Kredit über 300 Mio. US-$ für Energiewende",
-          "text": "Der Ministerrat genehmigte ein Darlehen der Interamerikanischen Entwicklungsbank von bis zu 300 Mio. US-$ für erneuerbare Energien, Elektromobilität und grüne Arbeitsplätze.",
+          "text": "Der Ministerrat genehmigte ein Darlehen zur Förderung der Energiewende.",
           "src": [
             {
               "n": "Telemetro",
@@ -185,12 +252,11 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-10",
-          "today": true,
           "title": "Metro schreibt 30,5 Mio. US-$ für Reparatur des Tunnels der Linie 1 aus",
-          "text": "Wegen Erosion und Hohlräumen zwischen Gleis- und Basisplatte soll der Tunnelabschnitt saniert werden; der Vertrag läuft über 60 Monate, gearbeitet wird nachts.",
+          "text": "Die Ausschreibung hat eine Laufzeit von 60 Monaten.",
           "src": [
             {
-              "n": "La Estrella de Panamá",
+              "n": "La Estrella",
               "u": "https://www.laestrella.com.pa/panama/nacional/metro-licita-305-millones-para-reparar-tunel-de-linea-1-PO27928689"
             },
             {
@@ -201,70 +267,138 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-10",
-          "today": true,
-          "title": "Neue Spritpreise ab Freitag: Super 95 steigt auf 4,28 US-$",
-          "text": "Das Energiesekretariat setzte die Preise für den 11. bis 25. Dezember fest: Benzin 95 Oktan 4,28, Benzin 91 unverändert 3,83, Diesel sinkt auf 4,45 US-$ je Gallone (Panamá/Colón).",
+          "date": "2026-12-09",
+          "title": "MEF-Forum zu öffentlichen Investitionen; Moody’s sieht Ausblick stabil",
+          "text": "Regierung und Privatsektor berieten über Projekte wie Río Indio und Häfen. Moody’s bestätigte Baa3 mit stabilem Ausblick und erwartet 5 % Wachstum.",
           "src": [
             {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/el-mef-reunio-a-sectores-publico-y-privado-para-analizar-el-futuro-de-las-inversiones-publicas-en-panama-LL27795961"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/06/panama-busca-recuperar-grado-de-inversion-y-contener-deuda-publica/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-08",
+          "title": "Kanal: Transits stabil – Containerschiffe und Flüssiggastanker legen zu",
+          "text": "In Oktober und November gab es 2.023 Transits großer Schiffe (−0,6 %); Massengutfrachter fielen um 27,5 %. Ab 27. Dezember sinkt der Tiefgang auf 49 Fuß.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/portacontenedores-y-gaseros-sostienen-el-trafico-por-el-canal-de-panama/"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "U15-Basketballer holen Silber bei der Centrobásket",
+          "text": "Die Auswahl verlor das letzte Spiel 61:66 gegen Mexiko und belegte den zweiten Platz.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/deportes/la-seleccion-panamena-u15-se-quedo-con-la-medalla-de-plata-en-el-centrobasket/"
             }
           ]
         },
         {
           "cat": "spo",
           "date": "2026-12-10",
-          "today": true,
-          "title": "Test in Cusco: Panamá verliert 0:4 gegen Peru",
-          "text": "Im letzten Länderspiel des Jahres traf Peru durch Succar, einen Doppelpack von Beto da Silva und Lupú (Spiel vom Mittwochabend, Halbzeit 0:2).",
+          "title": "U16-Fußballerinnen verlieren 0:5 in El Salvador",
+          "text": "Im UNCAF-Turnier in Santa Tecla spielte Panamá nach einem Platzverweis in Unterzahl; die Torhüterin hielt einen Elfmeter.",
+          "src": [
+            {
+              "n": "elsalvador.com",
+              "u": "https://www.elsalvador.com/deportes/futbol/selecta-femenina-sub-15-uncaf/1308304/2026/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "title": "Jahresabschluss in Cusco: Panamá verliert 0:4 gegen Peru",
+          "text": "Im Länderspiel ging es laut Trainer vor allem um die Sichtung von Talenten mit Blick auf 2030.",
           "src": [
             {
               "n": "Infobae",
-              "u": "https://www.infobae.com/peru/deportes/2026/12/09/peru-vs-panama-en-vivo-hoy-minuto-a-minuto-partido-amistoso-internacional-cusco-2026-goles-resumen-resultado/"
+              "u": "https://www.infobae.com/panama/2026/12/10/panama-se-quedo-sin-oxigeno-en-cusco-y-cerro-el-ano-con-una-goleada-de-4-0-ante-peru/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Weihnachtsparade: Straßensperrungen an Cinta Costera und Avenida Balboa",
+          "text": "Wegen der Parade „City of Stars“ am Samstag werden Teile gesperrt, erwartet werden über 350.000 Besucher.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://laestrella.com.pa/panama/nacional/que-calles-estaran-cerradas-por-el-desfile-de-navidad-city-of-stars-esto-debe-saber-PI27948722"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Frau stirbt auf Weihnachtsmesse in La Chorrera",
+          "text": "Die Behörde IMA empfiehlt, dass Angehörige für ältere und chronisch kranke Menschen einkaufen.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/11/ima-recommends-that-family-members-do-the-shopping-for-vulnerable-people-as-a-woman-dies-at-a-christmas-fair/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Rund 90 Tonnen Drogen in zehn Monaten beschlagnahmt",
+          "text": "Die Zahl wurde am Rande des OEA-Treffens genannt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
+          "today": true,
+          "title": "Regenwarnung gilt bis Samstag, Schauer und Böen",
+          "text": "Sinaproc warnt vor starkem Regen in Ngäbe-Buglé, Colón, Veraguas, Bocas del Toro und Chiriquí; landesweit 32–34 °C und Böen bis 50 km/h.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-prevencion-lluvias-significativas-panama-el-12-diciembre-n6100936"
             },
             {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/panama-vs-peru-hoy-siga-en-directo-todas-las-incidencias-del-partido/"
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/informacion-util/clima-en-panama-pronostico-para-este-viernes-11-de-diciembre-CJ27954204"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-10",
-          "today": true,
           "title": "Camino de Cruces wieder offen, Malaria-Ausbruch unter Kontrolle",
-          "text": "Der Nationalpark Camino de Cruces empfängt ab dem 10. Dezember wieder Besucher, nachdem der Malaria-Ausbruch rund um Merca Panamá eingedämmt wurde.",
+          "text": "Meldung aus dem Tagesüberblick von Destino Panamá.",
           "src": [
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-10",
-          "today": true,
-          "title": "IMHPA: vereinzelte Schauer, Gewitter in Darién und Panamá",
-          "text": "Am Donnerstag gab es vereinzelte Regenfälle an der Karibikseite und gelegentliche Schauer; in Darién und Panamá zudem mögliche Gewitter.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/imhpa-como-estara-el-clima-panama-este-jueves-10-diciembre-n6100970"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-10",
-          "today": true,
-          "title": "OPS/WHO: Panamá kommt bei Frühwarnsystem für Epidemien voran",
-          "text": "Die Panamerikanische Gesundheitsorganisation stellte Fortschritte bei der nationalen Roadmap für epidemiologische Intelligenz und Frühwarnung vor.",
-          "src": [
-            {
-              "n": "OPS/OMS",
-              "u": "https://www.paho.org/es/noticias/10-12-2026-panama-avanza-hoja-ruta-nacional-para-inteligencia-epidemica-alerta-temprana"
             }
           ]
         },
@@ -309,30 +443,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-09",
-          "title": "Sinaproc: Warnung vor starkem Regen bis Samstag",
-          "text": "Der Aviso gilt von Mittwoch 13:30 Uhr bis Samstag, 12. Dezember, 23:59 Uhr; Überschwemmungen und steigende Flüsse sind möglich.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-prevencion-lluvias-significativas-panama-el-12-diciembre-n6100936"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-09",
-          "title": "Wetter: vereinzelt Regen am Karibikufer, Hitze im Pazifik",
-          "text": "Das Imhpa erwartete Höchstwerte von 29 bis 35 °C; im Pazifik lagen die Wellen über 1,6 m.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/clima-panama-lluvias-aisladas-calor-pronostico-del-tiempo-hoy-9-de-diciembre-de-2026_1_2274596.html"
-            }
-          ]
-        },
-        {
           "cat": "pol",
           "date": "2026-12-08",
           "title": "Mulino: Verfassunggebende Versammlung ab Januar 2027 – „das System funktioniert nicht“",
@@ -345,22 +455,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Estrella de Panamá",
               "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-08",
-          "title": "Kanal: Transits stabil – Containerschiffe und Flüssiggastanker legen zu",
-          "text": "In Oktober und November passierten 2.023 große Schiffe die Wasserstraße (−0,6 %). Containerschiffe stiegen um 4,4 %, LNG-Tanker um 81,8 %, Massengutfrachter fielen um 27,5 %.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/portacontenedores-y-gaseros-sostienen-el-trafico-por-el-canal-de-panama/"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
             }
           ]
         },
@@ -425,22 +519,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "Sinaproc: Regenwarnung bis 13:30 Uhr und Wellenwarnung an der Karibikküste",
-          "text": "Betroffen sind u. a. Colón, Guna Yala, Bocas del Toro, Darién und Azuero; die Wellenwarnung gilt bis 23:59 Uhr.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/atencion-el-sinaproc-mantiene-aviso-por-lluvias-en-varias-regiones-del-pais/"
-            },
-            {
-              "n": "Sinaproc",
-              "u": "https://www.sinaproc.gob.pa/sinaproc-emite-aviso-de-vigilancia-por-incremento-del-oleaje-en-el-caribe-hasta-el-7-de-diciembre/"
             }
           ]
         },
@@ -561,150 +639,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Estrella de Panamá",
               "u": "https://www.laestrella.com.pa/panama/nacional/cinta-costera-se-iluminara-con-el-gran-encendido-del-arbol-navideno-este-6-de-diciembre-PI27853518"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Wetter: Schauer und Gewitter, mitunter raue See",
-          "text": "Das Imhpa erwartete wechselhaftes Wetter mit Gewittern vor allem mittags und nachmittags; in der Provinz Panamá bis 33 °C.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/informacion-util/como-estara-el-clima-este-domingo-6-de-diciembre-imhpa-advierte-sobre-lluvias-y-mar-picado-AI27853120"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/panama/clima-panama-pronostico-del-tiempo-este-sabado-5-y-domingo-6-diciembre-2026-n6100541"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "Trump: Chinas Einfluss am Panamakanal sei beseitigt",
-          "text": "Der US-Präsident wiederholte, seine Regierung habe Chinas Einfluss im Umfeld des Kanals verdrängt. Zugleich verschärft Mulino im Hafenstreit um Balboa und Cristóbal den Ton gegenüber Peking.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/05/as-for-chinese-influence-over-the-panama-canal-trump-insists-he-eliminated-it/"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-05",
-          "title": "Fall Zenia Vásquez: Richterin lehnt sechsmonatige Verlängerung der Ermittlungen ab",
-          "text": "Die Richterin wies den Antrag der Staatsanwaltschaft auf mehr Zeit für Ermittlungen gegen die frühere Generalsekretärin der Contraloría zurück.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-05",
-          "title": "Zementhersteller kündigen Preiserhöhungen ab 1. Januar 2027 an",
-          "text": "Höhere Kosten für Treibstoff, Fracht und Klinker sind der Grund; Argos plant laut Bericht keine neuen Erhöhungen im Januar.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/05/cement-companies-in-panama-will-raise-their-prices-in-2027/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-05",
-          "title": "Chilibre: Motorschaden senkt vorübergehend die Trinkwasserproduktion",
-          "text": "Ein Defekt an der Pumpstation der Aufbereitungsanlage Chilibre verringerte zeitweise die Produktion von Trinkwasser.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Fernando Arce neuer Präsident des Fußballverbands Fepafut",
-          "text": "Arce wurde bei den Wahlen am Samstag zum Präsidenten der Federación Panameña de Fútbol gewählt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-5-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-05",
-          "title": "Plaza Amador gewinnt LPF-Finale im Elfmeterschießen und holt vierten Titel in Folge",
-          "text": "Nach 1:1 (Murillo, Peñalba per Elfmeter) setzte sich Plaza Amador gegen Árabe Unido mit 5:4 durch. Es ist der 11. Titel des Klubs und der erste Vierfach-Meister in Panamás Fußball.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/05/plaza-amador-conquista-tetracampeonato-del-futbol-panameno/"
-            },
-            {
-              "n": "TVN/TVMax",
-              "u": "https://www.tvn-2.com/tvmax/lpf/plaza-amador-campeon-final-lpf-deportivo-arabe-unido-torneo-apertura-2026-goles-penales_8_2274156.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-05",
-          "title": "Nachbeben der Stärke 4,6 bei Tonosí",
-          "text": "Das Beben um 3:57 Uhr (Tiefe 5 km, rund 10 km westlich von Tonosí) liegt im Nachbebengebiet des Erdbebens vom 9. Oktober; Schäden wurden zunächst nicht gemeldet.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/lo-que-debes-saber-de-las-noticias-de-panama-y-el-mundo-este-sabado-5-de-diciembre-DJ27847631"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-05",
-          "title": "Mides startet „Misión Mamá“ für 5.000 vom Erdbeben betroffene Mütter",
-          "text": "Das Sozialministerium will in Coclé, Herrera, Los Santos und Veraguas Lebensmittel und Betreuung bereitstellen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/mision-mama-llevara-alimentos-y-atencion-integral-5000-madres-afectadas-el-terremoto-panama-n6100567"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-05",
-          "title": "Minsa warnt vor Haartransplantationen ohne Genehmigung",
-          "text": "Das Gesundheitsministerium entdeckte ein Angebot ohne sanitäre Zulassung und warnt vor einem beworbenen Verfahren.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/05/la-promesa-turca-contra-la-calvicie-que-encendio-las-alarmas-del-ministerio-de-salud-de-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-05",
-          "title": "Bomberos: über 5.000 Brandeinsätze 2026",
-          "text": "Die Feuerwehr verzeichnet mehr als 5.000 Notfälle durch Brände in diesem Jahr.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://telemetro.com/bomberos/bomberos-han-atendido-mas-5000-emergencias-incendios-2026-n6100575"
             }
           ]
         }
