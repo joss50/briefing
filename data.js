@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-12T01:10:09+01:00",
+  "updated": "2026-12-12T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-11T20:30:00+01:00",
-      "title": "Hamburger SV – Schalke 04",
-      "note": "Bundesliga, 13. Spieltag (Anstoß laut Sportschau)"
-    },
     {
       "country": "pa",
       "start": "2026-12-12",
@@ -57,6 +51,19 @@ window.BRIEFING_DATA = {
       "title": "Bahn: Fahrplanwechsel",
       "note": "Fahrplan 2027 tritt in Kraft",
       "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-13",
+      "title": "Bundesliga: Mainz 05 – SC Freiburg",
+      "note": "13. Spieltag",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-13T18:00:00+01:00",
+      "title": "Handball-EM Frauen: Deutschland – Frankreich",
+      "note": "Hauptrunde, live ARD/Dyn"
     },
     {
       "country": "de",
@@ -648,39 +655,153 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Pflegereform und Wohngeld beschlossen, DAX −1,1 %, Handball-EM, Glätte zum Wochenende",
+      "tagline": "BVB-Kantersieg und Kölner Überraschung, Glätte am dritten Advent, Fahrplanwechsel steht bevor",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-11T19:03:00+01:00",
+      "updated": "2026-12-12T19:05:00+01:00",
       "lead": {
-        "title": "Bundestag beschließt Pflegereform und setzt Wohngelderhöhung aus",
-        "text": "Zum Ende der Sitzungswoche verabschiedete der Bundestag mit den Stimmen von Union und SPD das Pflegeneuordnungsgesetz (305 zu 269) sowie die Wohngeld-Reform ohne Erhöhung 2027. Beide Gesetze brauchen noch den Bundesrat, der am 18. Dezember tagt. An der Börse drückten Zins- und KI-Sorgen den DAX unter 25.400 Punkte, auf Wochensicht ein Minus von rund 2,3 %."
+        "title": "Fußball-Samstag: Dortmund und Köln siegen deutlich, Union verliert zum fünften Mal in Folge",
+        "text": "Am 13. Bundesliga-Spieltag baute Tabellenführer Dortmund beim 4:2 gegen Augsburg seinen Vorsprung aus, Köln schlug Champions-League-Teilnehmer Leipzig 4:1. Union Berlin kassierte beim 1:2 in Stuttgart die fünfte Niederlage in Folge. Abseits des Sports sorgten Schnee und Glätte am dritten Adventswochenende für zahlreiche Unfälle, etwa 127 allein im Raum Chemnitz."
       },
       "stats": [
         {
-          "label": "DAX-Schluss",
+          "label": "BVB – Augsburg",
+          "value": "4:2",
+          "detail": "Halbzeit 4:0; Dortmund baut Tabellenführung aus"
+        },
+        {
+          "label": "DHB-Frauen bei der EM",
+          "value": "36:24",
+          "detail": "Sieg gegen Polen (Fr.), 4:0 Punkte in der Hauptrunde"
+        },
+        {
+          "label": "DAX-Schluss (Fr.)",
           "value": "25.315,60",
-          "detail": "−1,13 %; Woche −2,3 %"
-        },
-        {
-          "label": "Pflegereform",
-          "value": "305 : 269",
-          "detail": "Bundestag, namentliche Abstimmung; 1 Enthaltung"
-        },
-        {
-          "label": "Handball-EM Frauen",
-          "value": "DE führt",
-          "detail": "Gegen Polen deutlich vorn, Endstand offen"
+          "detail": "−1,13 %; Samstag kein Handel"
         }
       ],
       "items": [
         {
+          "cat": "spo",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Dortmund schlägt Augsburg 4:2 und baut Tabellenführung aus",
+          "text": "Der BVB führte zur Pause 4:0; Augsburg verkürzte nach dem Seitenwechsel durch Anton Kade und Fabian Rieder.",
+          "src": [
+            {
+              "n": "fussballnationalmannschaft.net",
+              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-bvb-augsburg-4-2-123354092.html"
+            },
+            {
+              "n": "SRF",
+              "u": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-13-spieltag-verrueckter-bundesliga-samstag-rieder-trifft-gegen-dortmund"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Köln überrascht Leipzig mit 4:1, Union verliert in Stuttgart 1:2",
+          "text": "Mikey Moore erzielte beide Kölner Tore der ersten Halbzeit. Union kassierte die fünfte Pleite in Folge; Elversberg gewann bei Aufsteiger Paderborn 4:1.",
+          "src": [
+            {
+              "n": "fussballnationalmannschaft.net",
+              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-tabelle-bundesliga-samstag-123354011.html"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Biathlon-Weltcup: Fichtner und Hettich-Walz in der Verfolgung auf den Plätzen 15 und 21",
+          "text": "Maren Kirkeeide (Norwegen) gewann in Le Grand-Bornand fehlerfrei vor Elvira Öberg und Océane Michelon. Das Podium verpassten die deutschen Frauen deutlich.",
+          "src": [
+            {
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/biathlon/le-grand-bornand/2026/10-km-verfolgungsrennen-der-frauen_mtc22029841/live-commentary.shtml"
+            },
+            {
+              "n": "Wikipedia",
+              "u": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_in_Le_Grand-Bornand_2026/27"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Schnee und Glätte zum dritten Advent: Dutzende Unfälle",
+          "text": "In Chemnitz zählte die Polizei binnen eines Tages 127 witterungsbedingte Unfälle mit 18 Verletzten. Der DWD erwartet am Sonntag im Nordosten bis zu zehn Zentimeter Schnee, in höheren Lagen Glätte und Sturmböen.",
+          "src": [
+            {
+              "n": "news.de",
+              "u": "https://www.news.de/panorama/860266258/deutscher-wetterdienst-warnt-vor-glatteis-schnee-und-sturmboeen-turbulentes-wetter-am-dritten-advent-in-deutschland/1/"
+            },
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/panorama/wetter-adventswochenende-regen-schnee-glaette-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Fahrplanwechsel am Sonntag: neue ICE-Sprinter-Linie Hamburg–München",
+          "text": "Die neue Linie hält nur in Hannover und Nürnberg (5:20 Std.), die Direktverbindung Berlin–Paris kehrt zurück. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro.",
+          "src": [
+            {
+              "n": "Verbraucherschutzforum Berlin",
+              "u": "https://verbraucherschutzforum.berlin/2026-12-11/neuer-bahnfahrplan-ab-13-dezember-2026-schnellere-ice-verbindungen-und-mehr-direktzuege-ins-in-und-ausland-453542/"
+            },
+            {
+              "n": "bahndampf.de",
+              "u": "https://www.bahndampf.de/deutsche-bahn/db-fahrplanwechsel"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Proteste gegen AfD-Regierung in Sachsen-Anhalt",
+          "text": "Laut ZDFheute-Newsticker gibt es nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten bundesweit Proteste.",
+          "src": [
+            {
+              "n": "ZDFheute Newsticker",
+              "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Börse nach Wochenminus: KI-Finanzierungsangst belastet den DAX",
+          "text": "Der Samstag brachte keinen Handel; der DAX hatte die Woche mit 25.315,60 Punkten und 2,3 % Minus beendet. Zuvor war er zeitweise unter die 25.000er-Marke gefallen.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+            },
+            {
+              "n": "Börsenmorgen",
+              "u": "https://www.severint.net/2026/12/12/boersenmorgen-12-dezember-2026-ipos-ascend-smartnews-ausblick/"
+            }
+          ]
+        },
+        {
           "cat": "pol",
           "date": "2026-12-11",
-          "today": true,
           "title": "Bundestag beschließt Pflegeneuordnungsgesetz",
           "text": "In namentlicher Abstimmung stimmten 305 Abgeordnete von Union und SPD dafür, 269 dagegen, einer enthielt sich. Das Gesetz soll am 1. Januar 2027 in Kraft treten; der Bundesrat muss noch zustimmen.",
           "src": [
@@ -697,7 +818,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-11",
-          "today": true,
           "title": "Wohngeld-Reform beschlossen: keine Erhöhung 2027",
           "text": "Mit den Stimmen von Union und SPD setzt der Bundestag die reguläre Wohngeldanpassung zum 1. Januar 2027 aus; die Opposition stimmte dagegen. Das Verfahren wird vereinfacht, die Zustimmung des Bundesrats steht noch aus.",
           "src": [
@@ -714,7 +834,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-11",
-          "today": true,
           "title": "DAX schließt 1,13 % im Minus bei 25.315,60 Punkten",
           "text": "Zins- und KI-Finanzierungssorgen drückten den Index zeitweise unter 25.000 Punkte (Tief 24.891); auf Wochensicht ergibt sich ein Minus von rund 2,3 %. BMW, Symrise und MTU legten zu, Deutsche Börse, DHL und BASF verloren deutlich.",
           "src": [
@@ -731,24 +850,22 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-11",
-          "today": true,
-          "title": "Handball-EM Frauen: DHB-Team startet stark in die Hauptrunde",
-          "text": "Gegen Polen in Kattowitz führte Deutschland laut Livetickern deutlich, zeitweise mit zehn Toren; ein Endergebnis lag bei Redaktionsschluss noch nicht vor.",
+          "title": "Handball-EM Frauen: Deutschland schlägt Polen 36:24",
+          "text": "Nach 23:12 zur Pause gewann das DHB-Team die Hauptrunden-Partie in Kattowitz ohne die erkrankten Wachter und Leuchter; Antje Döll warf neun Tore. Am Sonntag (18 Uhr) wartet Frankreich.",
           "src": [
             {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000341/deutschland_polen/liveticker"
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html"
             },
             {
-              "n": "sport.de",
-              "u": "https://www.sport.de/handball/ehf-em-frauen/ma12000341/deutschland_polen/liveticker/"
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/mehr-sport/handball/id_101573476/handball-em-dhb-frauen-feiern-kantersieg-gegen-co-gastgeber-polen.html"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-11",
-          "today": true,
           "title": "Wetter: Zum Wochenende wird es bis ins Flachland glatt",
           "text": "Laut Berliner Kurier bringt kältere Luft Schnee und Glätte bis in tiefere Lagen; der DWD erwartet am Samstag Sturmböen in exponierten Mittelgebirgslagen. In den Alpen fallen oberhalb von 1.200 bis 1.500 Metern 40 bis 70 cm Neuschnee.",
           "src": [
@@ -1208,61 +1325,29 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "spo",
-          "date": "2026-12-06",
-          "title": "Handball-EM der Frauen: Deutschland schlägt Serbien 33:13",
-          "text": "Das DHB-Team gewann in Bratislava klar und hat die Hauptrunde sicher; der Gruppensieg ist so gut wie perfekt. Am Dienstag folgt die Slowakei.",
+          "date": "2026-12-11",
+          "title": "Schalke gewinnt 3:1 beim Hamburger SV",
+          "text": "Karaman und Sylla trafen früh, Hwang erhöhte kurz vor der Pause; Bornauw verkürzte per Kopf für den HSV.",
           "src": [
             {
-              "n": "Sport1",
-              "u": "https://www.sport1.de/news/handball/frauen-em/2026/12/handball-em-der-frauen-deutschland-serbien-live-im-free-tv-livestream-ticker"
+              "n": "Bundesliga.com",
+              "u": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
             },
             {
-              "n": "Handball-Team",
-              "u": "https://handball.nationalmannschaft.net/frauen-em-2026-deutschland-serbien-liveticker/"
+              "n": "fussballnationalmannschaft.net",
+              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hsv-schalke-1-3-2-123353626.html"
             }
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "title": "Revierderby: Dortmund gewinnt 1:0 auf Schalke",
-          "text": "Serhou Guirassy erzielte in der 19. Minute das Tor des Tages. Schalke bleibt in dieser Saison ohne Heimtor in der Bundesliga, der BVB kehrt laut Berichten an die Tabellenspitze zurück.",
+          "cat": "eco",
+          "date": "2026-12-10",
+          "title": "RWI senkt Wachstumsprognose: 1,3 % für 2026, 0,9 % für 2027",
+          "text": "Kern der Schwäche sei, dass Unternehmen im Inland kaum investieren; für 2028 erwartet das Institut 0,4 %.",
           "src": [
             {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "title": "Biathlon: Deutsche Männer-Staffel in Hochfilzen Vierte",
-          "text": "Norwegen gewann vor Italien. Das deutsche Quartett verpasste das Podest nach elf Strafrunden.",
-          "src": [
-            {
-              "n": "xc-ski.de",
-              "u": "https://www.xc-ski.de/events/biathlon-weltcup/biathlon-weltcup-news/biathlon-weltcup-hochfilzen-mit-gewaltigem-antritt-zum-sieg-norwegens-staffel-gewinnt-vor-italien/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Nikolaus-Sonntag: Frost und Nebel, im Osten bis −10 Grad",
-          "text": "Zum zweiten Advent bleibt es kalt. Der DWD erwartet in Berlin/Brandenburg Nebel und Hochnebel mit −1 bis −4 Grad und örtlicher Glätte.",
-          "src": [
-            {
-              "n": "daswetter.com",
-              "u": "https://www.daswetter.com/nachrichten/vorhersage/bibberwetter-am-nikolaus-sonntag-bis-minus-10-grad-jetzt-klopft-die-russenkalte-an-doch-dann-kommt-die-wende.html"
-            },
-            {
-              "n": "Volksstimme",
-              "u": "https://www.volksstimme.de/panorama/neblig-trubes-wetter-zum-nikolaus-wochenende-4367753"
+              "n": "supertipp-online",
+              "u": "https://supertipp-online.de/nachrichten/nrw/rwi-firmen-investieren-kaum-konjunktur-fasst-keinen-tritt-id622337"
             }
           ]
         }
