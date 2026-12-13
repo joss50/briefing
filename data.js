@@ -1,34 +1,48 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-12T19:05:00+01:00",
+  "updated": "2026-12-13T01:10:11+01:00",
   "agenda": [
     {
       "country": "pa",
-      "start": "2026-12-12",
-      "title": "OEA-Ministertreffen zur organisierten Kriminalität",
-      "note": "Zweiter Tag in Atlapa, Abschlusserklärung erwartet",
+      "start": "2026-12-13",
+      "title": "Sinaproc: Wind- und Seegangswarnung endet",
+      "note": "Karibik, Wellen bis 2,30 m",
       "allDay": true
     },
     {
       "country": "pa",
-      "start": "2026-12-12",
-      "title": "Weihnachtsparade „City of Stars“",
-      "note": "Sperrungen an Cinta Costera und Av. Balboa",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
       "allDay": true
     },
     {
       "country": "pa",
-      "start": "2026-12-12",
-      "title": "Baseball: Panamericano U10 in Panamá",
-      "note": "Bis 18. Dezember, sechs Teams",
+      "start": "2026-12-18",
+      "title": "Baseball: Panamericano U10 endet",
+      "note": "Turnier in Panamá",
       "allDay": true
     },
     {
       "country": "pa",
-      "start": "2026-12-12",
-      "title": "Sinaproc-Regenwarnung endet",
-      "note": "Aviso gilt bis 23:59 Uhr",
+      "start": "2026-12-25",
+      "title": "Spritpreise gelten bis heute",
+      "note": "Neue Preise danach",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-27",
+      "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
+      "note": "Neopanamax-Schleusen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
+      "note": "Bis Jahresende erwartet",
       "allDay": true
     },
     {
@@ -80,13 +94,6 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-18",
       "title": "Bundestag: letzte reguläre Sitzung des Jahres",
@@ -106,20 +113,6 @@ window.BRIEFING_DATA = {
       "title": "Winteranfang",
       "note": "Astronomischer Winterbeginn",
       "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Spritpreise gelten bis heute",
-      "note": "Neue Preise danach",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-27",
-      "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
-      "note": "Neopanamax-Schleusen",
-      "allDay": true
     }
   ],
   "countries": [
@@ -127,39 +120,68 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "OEA-Gipfel gegen Organisierte Kriminalität, neue Spritpreise, Parade-Streit",
+      "tagline": "OEA-Erklärung gegen Kriminalität, Weihnachtsparade, Wind- und Regenwarnungen",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-11T19:10:09-05:00",
+      "updated": "2026-12-12T19:10:11-05:00",
       "lead": {
-        "title": "Panamá wird Gastgeber im Kampf gegen organisierte Kriminalität",
-        "text": "In Atlapa begann das erste interministerielle OEA-Treffen zur transnationalen organisierten Kriminalität. Mulino forderte eine gemeinsame Strategie: Kein Land könne den Kampf allein gewinnen. Daneben prägten neue Spritpreise und der Streit um die Weihnachtsparade den Tag."
+        "title": "OEA-Treffen in Panamá endet mit gemeinsamer Erklärung",
+        "text": "Nach zwei Tagen in Atlapa verabschiedeten die Minister der Amerikas eine Erklärung zur engeren Zusammenarbeit gegen organisierte Kriminalität. Panamá regte gemeinsame Messgrößen für Reaktionszeiten und Gerichtsergebnisse an. Abends rückte die Weihnachtsparade auf der Cinta Costera in den Mittelpunkt, begleitet von Regen- und Windwarnungen."
       },
       "stats": [
         {
-          "label": "Drogenfunde 2026",
-          "value": "ca. 90 t",
-          "detail": "Beschlagnahmt in den ersten zehn Monaten"
+          "label": "Weihnachtsparade",
+          "value": "20 Wagen",
+          "detail": "44 Kapellen auf 2,8 km; Stadt erwartete 15 Mio. US-$ Effekt"
         },
         {
-          "label": "Super 95",
-          "value": "4,28 US-$",
-          "detail": "je Gallone, gültig 11.–25. Dezember; Diesel 4,45 US-$"
+          "label": "Seegang Karibik",
+          "value": "bis 2,30 m",
+          "detail": "Sinaproc-Warnung bis Sonntag, 13. Dezember"
         },
         {
-          "label": "Centrobásket U15",
-          "value": "61:66",
-          "detail": "gegen Mexiko, Silber für Panamá"
+          "label": "Kanal-Transits",
+          "value": "34 → 32",
+          "detail": "Reduzierung pro Tag für Jan./Feb. 2027 erwartet"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "today": true,
+          "title": "OEA-Ministertreffen endet mit Erklärung gegen organisierte Kriminalität",
+          "text": "Außenminister Martínez-Acha schloss das Treffen in Atlapa ab; verabschiedet wurde eine Erklärung zur Stärkung der Zusammenarbeit gegen Netzwerke und Finanzen der Kriminalität. Panamá schlug gemeinsame Indikatoren für Reaktionszeiten und Gerichtsergebnisse vor, OEA-Generalsekretär Ramdin bot technische Hilfe bei der Verfolgung der Erlöse an.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/panama-propone-medir-la-cooperacion-contra-el-crimen-organizado-con-plazos-y-resultados-judiciales-HL27977642"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/la-oea-plantea-investigar-las-finanzas-del-crimen-organizado-desde-el-inicio-de-los-procesos-penales-HL27976256"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Mulino unterzeichnet Gesetz 569 zu Ciudad del Saber",
+          "text": "Das Gesetz formalisiert die Verlängerung der Steuervorteile für Ciudad del Saber. Zudem betonte Mulino erneut, der Kanal gehöre seit dem 31. Dezember 1999 den Panamaern.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-11",
           "title": "OEA-Ministertreffen gegen organisierte Kriminalität in Panamá eröffnet",
           "text": "Mulino eröffnete in Atlapa die erste interministerielle Konferenz zur transnationalen organisierten Kriminalität: „Kein Land kann diesen Kampf allein gewinnen.“ Das Treffen mit Außen- und Sicherheitsministern der Amerikas dauert bis Samstag und soll mit einer Ministererklärung enden.",
           "src": [
@@ -176,7 +198,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-11",
-          "today": true,
           "title": "Mulino unterzeichnet Gesetz 567 zur Dezentralisierung",
           "text": "Das Gesetz vom 10. Dezember ändert das Gesetz 37 von 2009 zur Dezentralisierung der öffentlichen Verwaltung.",
           "src": [
@@ -189,7 +210,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-11",
-          "today": true,
           "title": "Rechnungshof und Stadtverwaltung streiten über Weihnachtsparade",
           "text": "Die Contraloría prüft rechtliche Schritte und mögliche Sanktionen wegen der von der Stadt angeordneten Sperrung der Parkplätze an der Cinta Costera.",
           "src": [
@@ -232,9 +252,93 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "title": "Staatsanwaltschaft zieht Korruptionsbilanz: 12,1 Mio. US-$ zurückgeholt",
+          "text": "Generalstaatsanwalt Luis Carlos Gómez Rudy meldete mehr als 7.000 Verfahren bei den Antikorruptions-Staatsanwaltschaften und 2.138 Anklagen; er will der Asamblea neue Gesetzentwürfe vorlegen. Die Zahlen weichen je nach Medium leicht ab (Telemetro nennt über 7.700 Verfahren).",
+          "src": [
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/sociedad/ministerio-publico-recupera-121-millones-en-investigaciones-por-corrupcion-1283172"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/la-corrupcion-sigue-galopando-panama-fiscalias-tramitan-mas-7000-causas-n6100947"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "title": "Gewerkschafter werfen der Justiz politische Verfolgung vor",
+          "text": "Juristen und Gewerkschaftsführer kündigten Anzeigen gegen die Staatsanwaltschaft an. Es handelt sich um Vorwürfe einer Seite.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/09/denuncian-en-panama-persecucion-politica-contra-dirigentes-sindicales/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-09",
+          "title": "Odebrecht-Urteil lässt weiter auf sich warten",
+          "text": "Laut TVN hat die Richterin im Fall Odebrecht und Blue Apple mehr als neun Monate nach der letzten Anhörung noch kein Urteil gesprochen; im Ifarhu-Fall wird ein Schaden von 76,2 Mio. US-$ beziffert.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/corrupcion-cemis-auxilios-ifarhu-odebrecht-blue-apple-panama_1_2274654.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-08",
+          "title": "Mulino: Verfassunggebende Versammlung ab Januar 2027 – „das System funktioniert nicht“",
+          "text": "Der Präsident will im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten und hat auch das Wahlsystem für Abgeordnete als mögliches Thema genannt. Parallel kündigte er eine nationale Konsultation zur Zukunft des Bergbaus an.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/05/presidente-panameno-anuncia-para-enero-nuevo-proceso-constituyente/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-07",
+          "title": "Hegseth: USA haben „mit Hilfe der Panamaer“ die Kontrolle über den Kanal zurückgewonnen",
+          "text": "US-Kriegsminister Pete Hegseth äußerte sich in einer Rede entsprechend. Parallel sieht sich Panamá im Handelsstreit zwischen den USA und China zu einer neutralen Haltung gedrängt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Stadt erwartet 15 Mio. US-$ Wirtschaftseffekt durch Weihnachtsparade",
+          "text": "Die Alcaldía rechnete vorab mit rund 350.000 Besuchern und einem Effekt von 15 Mio. US-$ für Händler, Gastronomie und Verkehr. Die städtischen Weihnachtsaktivitäten kosten laut Destino Panamá insgesamt 4,4 Mio. US-$.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/alcaldia-panama-estima-15-millones-desfile-de-navidad-2026_1_2275026.html"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
           "cat": "eco",
           "date": "2026-12-11",
-          "today": true,
           "title": "Neue Spritpreise gelten bis 25. Dezember: Super 95 steigt, Diesel sinkt",
           "text": "Super 95 kostet 4,28 US-$ je Gallone, Super 91 bleibt bei 3,83 US-$, Diesel fällt auf 4,45 US-$.",
           "src": [
@@ -305,9 +409,48 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "title": "Contraloría übernimmt Kontrolle über Bergbau-Verträge",
+          "text": "Laut Resolution 3489-2026 müssen Verträge und Zusatzvereinbarungen zum Bergbau, die Staatsmittel binden, über Contralor Anel Flores laufen. Das MEF bescheinigte zudem Mittel von knapp 29 Mio. US-$ für Rechtsberatung zum Bergbau-Urteil.",
+          "src": [
+            {
+              "n": "Crítica",
+              "u": "https://www.critica.com.pa/nacional/contralor-toma-el-control-de-los-refrendos-ligados-la-mineria-521269"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/minera-panama-mef-contrata-asesorias-contrato-minero_1_2272765.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "title": "Kanal-Tiefgang sinkt ab 27. Dezember auf 49 Fuß – weniger Transits 2027 erwartet",
+          "text": "Nach dem trockensten November der Kanalgeschichte senkt die ACP den Tiefgang der Neopanamax-Schleusen. Anfang 2027 sollen die täglichen Transits von 34 auf 32 fallen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/03/el-canal-de-panama-reducira-el-calado-de-los-buques-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-07",
+          "title": "IDAAN vergibt Auftrag zur Modernisierung der Anlage Trapichito in La Chorrera",
+          "text": "Die Wasserbehörde gab den Startschuss für den Ausbau der Trinkwasseraufbereitung Trapichito.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
           "cat": "spo",
           "date": "2026-12-11",
-          "today": true,
           "title": "U15-Basketballer holen Silber bei der Centrobásket",
           "text": "Die Auswahl verlor das letzte Spiel 61:66 gegen Mexiko und belegte den zweiten Platz.",
           "src": [
@@ -343,8 +486,54 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "today": true,
+          "title": "Weihnachtsparade „City of Stars“ auf der Cinta Costera",
+          "text": "Der 2,8 km lange Umzug mit 20 Wagen und 44 Kapellen begann um 15 Uhr; der Metro fuhr bis Mitternacht. La Estrella sprach von „Dutzenden“ Zuschauern – eine bestätigte Besucherzahl liegt nicht vor.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/city-of-stars-decenas-de-personas-disfrutan-del-desfile-navideno-en-la-cinta-costera-IL27979414"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/metro-panama-extiende-su-horario-las-1200-am-el-desfile-navidad-este-sabado-n6101225"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Sinaproc warnt vor starkem Wind und Seegang im Karibikraum bis Sonntag",
+          "text": "Wellen bis 2,30 m; zusätzlich galt bis 23:59 Uhr die Regenwarnung, vor allem für Nord-Veraguas und das Hochland von Chiriquí.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-fuertes-vientos-y-mar-picado-el-caribe-panameno-el-13-diciembre-n6101239"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-12",
+          "today": true,
+          "title": "Wohnungsbrand in Chanis",
+          "text": "Ein Apartment brannte vollständig aus.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-11",
           "title": "Weihnachtsparade: Straßensperrungen an Cinta Costera und Avenida Balboa",
           "text": "Wegen der Parade „City of Stars“ am Samstag werden Teile gesperrt, erwartet werden über 350.000 Besucher.",
           "src": [
@@ -357,7 +546,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-11",
-          "today": true,
           "title": "Frau stirbt auf Weihnachtsmesse in La Chorrera",
           "text": "Die Behörde IMA empfiehlt, dass Angehörige für ältere und chronisch kranke Menschen einkaufen.",
           "src": [
@@ -370,7 +558,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-11",
-          "today": true,
           "title": "Rund 90 Tonnen Drogen in zehn Monaten beschlagnahmt",
           "text": "Die Zahl wurde am Rande des OEA-Treffens genannt.",
           "src": [
@@ -383,7 +570,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-11",
-          "today": true,
           "title": "Regenwarnung gilt bis Samstag, Schauer und Böen",
           "text": "Sinaproc warnt vor starkem Regen in Ngäbe-Buglé, Colón, Veraguas, Bocas del Toro und Chiriquí; landesweit 32–34 °C und Böen bis 50 km/h.",
           "src": [
@@ -410,62 +596,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Staatsanwaltschaft zieht Korruptionsbilanz: 12,1 Mio. US-$ zurückgeholt",
-          "text": "Generalstaatsanwalt Luis Carlos Gómez Rudy meldete mehr als 7.000 Verfahren bei den Antikorruptions-Staatsanwaltschaften und 2.138 Anklagen; er will der Asamblea neue Gesetzentwürfe vorlegen. Die Zahlen weichen je nach Medium leicht ab (Telemetro nennt über 7.700 Verfahren).",
-          "src": [
-            {
-              "n": "Panamá América",
-              "u": "https://www.panamaamerica.com.pa/sociedad/ministerio-publico-recupera-121-millones-en-investigaciones-por-corrupcion-1283172"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/la-corrupcion-sigue-galopando-panama-fiscalias-tramitan-mas-7000-causas-n6100947"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Gewerkschafter werfen der Justiz politische Verfolgung vor",
-          "text": "Juristen und Gewerkschaftsführer kündigten Anzeigen gegen die Staatsanwaltschaft an. Es handelt sich um Vorwürfe einer Seite.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/09/denuncian-en-panama-persecucion-politica-contra-dirigentes-sindicales/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Odebrecht-Urteil lässt weiter auf sich warten",
-          "text": "Laut TVN hat die Richterin im Fall Odebrecht und Blue Apple mehr als neun Monate nach der letzten Anhörung noch kein Urteil gesprochen; im Ifarhu-Fall wird ein Schaden von 76,2 Mio. US-$ beziffert.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/corrupcion-cemis-auxilios-ifarhu-odebrecht-blue-apple-panama_1_2274654.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Mulino: Verfassunggebende Versammlung ab Januar 2027 – „das System funktioniert nicht“",
-          "text": "Der Präsident will im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten und hat auch das Wahlsystem für Abgeordnete als mögliches Thema genannt. Parallel kündigte er eine nationale Konsultation zur Zukunft des Bergbaus an.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/05/presidente-panameno-anuncia-para-enero-nuevo-proceso-constituyente/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-08",
           "title": "Erdbeben der Stärke 4,8 in Veraguas",
@@ -474,58 +604,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales/reportan-sismo-magnitud-preliminar-48-veraguas-este-8-diciembre-n6100824"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Contraloría übernimmt Kontrolle über Bergbau-Verträge",
-          "text": "Laut Resolution 3489-2026 müssen Verträge und Zusatzvereinbarungen zum Bergbau, die Staatsmittel binden, über Contralor Anel Flores laufen. Das MEF bescheinigte zudem Mittel von knapp 29 Mio. US-$ für Rechtsberatung zum Bergbau-Urteil.",
-          "src": [
-            {
-              "n": "Crítica",
-              "u": "https://www.critica.com.pa/nacional/contralor-toma-el-control-de-los-refrendos-ligados-la-mineria-521269"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/minera-panama-mef-contrata-asesorias-contrato-minero_1_2272765.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-07",
-          "title": "Hegseth: USA haben „mit Hilfe der Panamaer“ die Kontrolle über den Kanal zurückgewonnen",
-          "text": "US-Kriegsminister Pete Hegseth äußerte sich in einer Rede entsprechend. Parallel sieht sich Panamá im Handelsstreit zwischen den USA und China zu einer neutralen Haltung gedrängt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Kanal-Tiefgang sinkt ab 27. Dezember auf 49 Fuß – weniger Transits 2027 erwartet",
-          "text": "Nach dem trockensten November der Kanalgeschichte senkt die ACP den Tiefgang der Neopanamax-Schleusen. Anfang 2027 sollen die täglichen Transits von 34 auf 32 fallen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/03/el-canal-de-panama-reducira-el-calado-de-los-buques-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "IDAAN vergibt Auftrag zur Modernisierung der Anlage Trapichito in La Chorrera",
-          "text": "Die Wasserbehörde gab den Startschuss für den Ausbau der Trinkwasseraufbereitung Trapichito.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
           ]
         },
@@ -562,90 +640,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-06",
-          "title": "Plaza Amador feiert vierten Titel in Folge",
-          "text": "Nach 1:1 nach 120 Minuten setzte sich Plaza Amador im Elfmeterschießen 5:4 gegen Árabe Unido durch; es ist der elfte Titel des Klubs.",
-          "src": [
-            {
-              "n": "Panamá América",
-              "u": "https://www.panamaamerica.com.pa/deportes/plaza-amador-y-arabe-unido-final-donde-gano-el-futbol-panameno-1283061"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-06",
-          "title": "China blockiert laut Lloyd's List Panamás Aufnahme in die Schifffahrtskammer ICS",
-          "text": "Der Antrag des panamaischen Reederverbands auf ICS-Vollmitgliedschaft hängt laut Lloyd's List mit Pekings Streit um die Hutchison-Hafenkonzessionen in Balboa und Cristóbal zusammen. Eine unabhängige Bestätigung liegt nicht vor.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/06/china-blocks-panamas-entry-into-the-international-chamber-of-shipping/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-06",
-          "title": "Neue Verfassung kehrt in die politische Debatte zurück",
-          "text": "Nach Mulinos Ankündigung, ab Januar 2027 den Weg zu einer Verfassunggebenden Versammlung zu bereiten, wird die Idee wieder diskutiert; als Befürworter nennt Prensa Latina Miguel Antonio Bernal.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/06/nueva-constitucion-vuelve-al-debate-politico-panameno/"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Kleinflugzeug verunglückt in Chame – vier Verletzte",
-          "text": "Bei dem Unfall in Chame wurden vier Personen verletzt.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Betania: Zwei Männer wegen Geldwäsche angeklagt, 370.100 US-$ in Fahrzeug gefunden",
-          "text": "Ein Richter erhob Anklage gegen zwei Männer, nachdem in einem Fahrzeug über 370.100 US-$ Bargeld entdeckt worden waren.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-6-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-06",
-          "title": "Cinta Costera: Weihnachtsbaum wird am Abend beleuchtet",
-          "text": "Die Alcaldía schaltete den Baum am Mirador del Pacífico mit Musik und Programm für Familien ein; Beginn war für 18 Uhr angesetzt.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/encendido-luces-navidenas-panama-conoce-el-horario-y-lugar-del-evento-este-domingo-6-diciembre-n6100624"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/cinta-costera-se-iluminara-con-el-gran-encendido-del-arbol-navideno-este-6-de-diciembre-PI27853518"
             }
           ]
         }
