@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-13T01:10:11+01:00",
+  "updated": "2026-12-13T19:00:53+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -47,37 +47,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-13",
-      "title": "Hoffenheim – Bayern München",
-      "note": "Bundesliga",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-13",
-      "title": "DFB-Pokal: Auslosung des Viertelfinals",
-      "note": "Deutsches Fußballmuseum Dortmund",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-13",
-      "title": "Bahn: Fahrplanwechsel",
-      "note": "Fahrplan 2027 tritt in Kraft",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-13",
-      "title": "Bundesliga: Mainz 05 – SC Freiburg",
-      "note": "13. Spieltag",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-13T18:00:00+01:00",
-      "title": "Handball-EM Frauen: Deutschland – Frankreich",
-      "note": "Hauptrunde, live ARD/Dyn"
+      "start": "2026-12-13T19:30:00+01:00",
+      "title": "Bundesliga: Werder Bremen – Bayer Leverkusen",
+      "note": "13. Spieltag, Abendspiel"
     },
     {
       "country": "de",
@@ -109,9 +81,23 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-18",
+      "title": "Verfallstag an den Terminbörsen",
+      "note": "Zeitgleich ifo-Geschäftsklima in der Woche",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-20",
       "title": "Winteranfang",
       "note": "Astronomischer Winterbeginn",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-01",
+      "title": "Spritpreisdeckel soll für drei Monate starten",
+      "note": "Laut Koalition; Gesetzentwurf vom Kabinett am 2.12. beschlossen",
       "allDay": true
     }
   ],
@@ -649,39 +635,176 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "BVB-Kantersieg und Kölner Überraschung, Glätte am dritten Advent, Fahrplanwechsel steht bevor",
+      "tagline": "Freiburg siegt in Mainz, Fahrplanwechsel bei der Bahn, Winterwetter im Nordosten, Wochenausblick mit EZB",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-12T19:05:00+01:00",
+      "updated": "2026-12-13T19:00:53+01:00",
       "lead": {
-        "title": "Fußball-Samstag: Dortmund und Köln siegen deutlich, Union verliert zum fünften Mal in Folge",
-        "text": "Am 13. Bundesliga-Spieltag baute Tabellenführer Dortmund beim 4:2 gegen Augsburg seinen Vorsprung aus, Köln schlug Champions-League-Teilnehmer Leipzig 4:1. Union Berlin kassierte beim 1:2 in Stuttgart die fünfte Niederlage in Folge. Abseits des Sports sorgten Schnee und Glätte am dritten Adventswochenende für zahlreiche Unfälle, etwa 127 allein im Raum Chemnitz."
+        "title": "Bundesliga-Sonntag und Fahrplanwechsel prägen den dritten Advent",
+        "text": "Freiburg gewann 4:1 in Mainz, in Hoffenheim führte Bayern-Gegner TSG zuletzt 2:1, am Abend steht noch Bremen – Leverkusen an. Bei der Bahn trat der neue Fahrplan mit zusätzlichen ICE-Sprintern in Kraft. Im Nordosten sorgte Schnee für Glätte, ab Montag wird es milder."
       },
       "stats": [
         {
-          "label": "BVB – Augsburg",
-          "value": "4:2",
-          "detail": "Halbzeit 4:0; Dortmund baut Tabellenführung aus"
+          "label": "Mainz – Freiburg",
+          "value": "1:4",
+          "detail": "Matanović mit Doppelpack"
         },
         {
-          "label": "DHB-Frauen bei der EM",
-          "value": "36:24",
-          "detail": "Sieg gegen Polen (Fr.), 4:0 Punkte in der Hauptrunde"
-        },
-        {
-          "label": "DAX-Schluss (Fr.)",
+          "label": "DAX-Wochenschluss (Fr.)",
           "value": "25.315,60",
-          "detail": "−1,13 %; Samstag kein Handel"
+          "detail": "−2,3 % auf Wochensicht; EZB-Entscheid am 17.12."
+        },
+        {
+          "label": "Biathlon Annecy",
+          "value": "Platz 12",
+          "detail": "Horn bester Deutscher im Männer-Massenstart"
         }
       ],
       "items": [
         {
+          "cat": "eco",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Wochenausblick: EZB-Entscheid, ZEW und ifo nach DAX-Wochenminus",
+          "text": "Der DAX schloss die Woche bei 25.315,60 Punkten (−2,3 %), belastet von der KI-Finanzierungsangst. In der neuen Woche stehen EZB (17.12.), ZEW, ifo und der Verfallstag (18.12.) an.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+            },
+            {
+              "n": "XTB",
+              "u": "https://www.xtb.com/de/Marktanalysen/Trading-News/dax-tendenz-leicht-aufwaerts-chartanalyse-prognose-wochenausblick"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Freiburg gewinnt 4:1 in Mainz",
+          "text": "Igor Matanović traf doppelt, Mainz ging durch Königsdörffer zunächst in Führung; Freiburg lag zur Pause 2:1 vorn und rückte vorübergehend auf Rang zwei.",
+          "src": [
+            {
+              "n": "news.de",
+              "u": "https://www.news.de/sport/860268190/fsv-mainz-05-vs-sc-freiburg-am-13-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+            },
+            {
+              "n": "t-online",
+              "u": "https://t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/1-4-freiburg-gewinnt-gegen-mainz-bundesliga-liveticker.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Hoffenheim führt gegen Bayern 2:1 (Stand 71. Minute)",
+          "text": "Hložek traf doppelt, für die Bayern glich Brown zwischenzeitlich aus. Ein Endergebnis lag bei Redaktionsschluss nicht vor; Bremen – Leverkusen läuft ab 19:30 Uhr.",
+          "src": [
+            {
+              "n": "bundesliga.com",
+              "u": "https://bundesliga.com/de/bundesliga/spieltag/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen/liveticker"
+            },
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/fussball/deutschland-bundesliga/ma12194143/tsg-hoffenheim_fc-bayern-muenchen/liveticker/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Biathlon-Massenstarts in Annecy: Horn bester Deutscher als Zwölfter",
+          "text": "Bei den Männern siegte Martin Uldal vor Botn und Claude, Horn blieb knapp außerhalb der Top Ten. Bei den Frauen gewann Lou Jeanmonnot; Hettich-Walz wurde 13., Kink 22., Fichtner 28.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2592/annecy/ma11978435/ergebnisse"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978444/ergebnisse"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Fahrplanwechsel: Neue ICE-Sprinter und Halbstundentakt Berlin–Hamburg",
+          "text": "Seit heute gilt der Fahrplan 2027: Der Hamburg–München-Sprinter hält nur in Hannover und Nürnberg, Berlin–Stuttgart bekommt drei Sprinter je Richtung. Fernverkehrspreise bleiben laut DB stabil.",
+          "src": [
+            {
+              "n": "netz-trends.de",
+              "u": "https://www.netz-trends.de/bahn-fahrplanwechsel-13-dezember-neue-ice-sprinter-hamburg-muenchen-berlin-stuttgart/"
+            },
+            {
+              "n": "bahndampf.de",
+              "u": "https://www.bahndampf.de/deutsche-bahn/db-fahrplanwechsel"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "DWD: Schnee und Glätte im Nordosten, ab Montag deutlich milder",
+          "text": "Östlich der Elbe fielen 1 bis 5 cm Schnee, stellenweise bis 10 cm von Nordfriesland bis in die Prignitz. Am Montag zieht von Westen Regen auf, die Temperaturen steigen.",
+          "src": [
+            {
+              "n": "Deutscher Wetterdienst",
+              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-12",
+          "title": "Proteste gegen AfD-Regierung in Sachsen-Anhalt",
+          "text": "Laut ZDFheute-Newsticker gibt es nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten bundesweit Proteste.",
+          "src": [
+            {
+              "n": "ZDFheute Newsticker",
+              "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-12",
+          "title": "Warken übt Selbstkritik am Bild der Bundesregierung",
+          "text": "Kanzleramtsministerin Nina Warken sorgt sich um die öffentliche Wahrnehmung der Koalition und räumt Selbstkritik ein. Gute Regierungsleistungen würden oft nicht gewürdigt.",
+          "src": [
+            {
+              "n": "nachrichten-heute.net",
+              "u": "https://nachrichten-heute.net/1806277-warken-sorgt-sich-um-oeffentliche-wahrnehmung-der-bundesregierung.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-12",
+          "title": "Börse nach Wochenminus: KI-Finanzierungsangst belastet den DAX",
+          "text": "Der Samstag brachte keinen Handel; der DAX hatte die Woche mit 25.315,60 Punkten und 2,3 % Minus beendet. Zuvor war er zeitweise unter die 25.000er-Marke gefallen.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
+            },
+            {
+              "n": "Börsenmorgen",
+              "u": "https://www.severint.net/2026/12/12/boersenmorgen-12-dezember-2026-ipos-ascend-smartnews-ausblick/"
+            }
+          ]
+        },
+        {
           "cat": "spo",
           "date": "2026-12-12",
-          "today": true,
           "title": "Dortmund schlägt Augsburg 4:2 und baut Tabellenführung aus",
           "text": "Der BVB führte zur Pause 4:0; Augsburg verkürzte nach dem Seitenwechsel durch Anton Kade und Fabian Rieder.",
           "src": [
@@ -698,7 +821,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-12",
-          "today": true,
           "title": "Köln überrascht Leipzig mit 4:1, Union verliert in Stuttgart 1:2",
           "text": "Mikey Moore erzielte beide Kölner Tore der ersten Halbzeit. Union kassierte die fünfte Pleite in Folge; Elversberg gewann bei Aufsteiger Paderborn 4:1.",
           "src": [
@@ -715,7 +837,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-12",
-          "today": true,
           "title": "Biathlon-Weltcup: Fichtner und Hettich-Walz in der Verfolgung auf den Plätzen 15 und 21",
           "text": "Maren Kirkeeide (Norwegen) gewann in Le Grand-Bornand fehlerfrei vor Elvira Öberg und Océane Michelon. Das Podium verpassten die deutschen Frauen deutlich.",
           "src": [
@@ -732,7 +853,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-12",
-          "today": true,
           "title": "Schnee und Glätte zum dritten Advent: Dutzende Unfälle",
           "text": "In Chemnitz zählte die Polizei binnen eines Tages 127 witterungsbedingte Unfälle mit 18 Verletzten. Der DWD erwartet am Sonntag im Nordosten bis zu zehn Zentimeter Schnee, in höheren Lagen Glätte und Sturmböen.",
           "src": [
@@ -743,53 +863,6 @@ window.BRIEFING_DATA = {
             {
               "n": "ZDFheute",
               "u": "https://www.zdfheute.de/panorama/wetter-adventswochenende-regen-schnee-glaette-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-12",
-          "today": true,
-          "title": "Fahrplanwechsel am Sonntag: neue ICE-Sprinter-Linie Hamburg–München",
-          "text": "Die neue Linie hält nur in Hannover und Nürnberg (5:20 Std.), die Direktverbindung Berlin–Paris kehrt zurück. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro.",
-          "src": [
-            {
-              "n": "Verbraucherschutzforum Berlin",
-              "u": "https://verbraucherschutzforum.berlin/2026-12-11/neuer-bahnfahrplan-ab-13-dezember-2026-schnellere-ice-verbindungen-und-mehr-direktzuege-ins-in-und-ausland-453542/"
-            },
-            {
-              "n": "bahndampf.de",
-              "u": "https://www.bahndampf.de/deutsche-bahn/db-fahrplanwechsel"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-12",
-          "today": true,
-          "title": "Proteste gegen AfD-Regierung in Sachsen-Anhalt",
-          "text": "Laut ZDFheute-Newsticker gibt es nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten bundesweit Proteste.",
-          "src": [
-            {
-              "n": "ZDFheute Newsticker",
-              "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-12",
-          "today": true,
-          "title": "Börse nach Wochenminus: KI-Finanzierungsangst belastet den DAX",
-          "text": "Der Samstag brachte keinen Handel; der DAX hatte die Woche mit 25.315,60 Punkten und 2,3 % Minus beendet. Zuvor war er zeitweise unter die 25.000er-Marke gefallen.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
-            },
-            {
-              "n": "Börsenmorgen",
-              "u": "https://www.severint.net/2026/12/12/boersenmorgen-12-dezember-2026-ipos-ascend-smartnews-ausblick/"
             }
           ]
         },
@@ -854,6 +927,22 @@ window.BRIEFING_DATA = {
             {
               "n": "t-online",
               "u": "https://www.t-online.de/sport/mehr-sport/handball/id_101573476/handball-em-dhb-frauen-feiern-kantersieg-gegen-co-gastgeber-polen.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-11",
+          "title": "Schalke gewinnt 3:1 beim Hamburger SV",
+          "text": "Karaman und Sylla trafen früh, Hwang erhöhte kurz vor der Pause; Bornauw verkürzte per Kopf für den HSV.",
+          "src": [
+            {
+              "n": "Bundesliga.com",
+              "u": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
+            },
+            {
+              "n": "fussballnationalmannschaft.net",
+              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hsv-schalke-1-3-2-123353626.html"
             }
           ]
         },
@@ -950,6 +1039,18 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "eco",
+          "date": "2026-12-10",
+          "title": "RWI senkt Wachstumsprognose: 1,3 % für 2026, 0,9 % für 2027",
+          "text": "Kern der Schwäche sei, dass Unternehmen im Inland kaum investieren; für 2028 erwartet das Institut 0,4 %.",
+          "src": [
+            {
+              "n": "supertipp-online",
+              "u": "https://supertipp-online.de/nachrichten/nrw/rwi-firmen-investieren-kaum-konjunktur-fasst-keinen-tritt-id622337"
+            }
+          ]
+        },
+        {
           "cat": "soc",
           "date": "2026-12-10",
           "title": "DWD: Glätte, Dauerregen in Mittelgebirgen und Sturmböen",
@@ -958,38 +1059,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Deutscher Wetterdienst",
               "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "title": "Champions League: Dortmund schlägt Inter Mailand 2:1",
-          "text": "Maximilian Beier erzielte in der fünften Minute der Nachspielzeit den Siegtreffer, zuvor hatte Guirassy per Elfmeter ausgeglichen. Dortmund steht auf einem direkten Achtelfinalplatz.",
-          "src": [
-            {
-              "n": "UEFA.com",
-              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/sport/ueberblick/champions-league-dortmund-schlaegt-inter-dank-beier-mit-2-1/70661445"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "title": "Champions League: VfB Stuttgart verliert 0:1 gegen Lille",
-          "text": "Ayase Ueda traf früh nach einem Fehlpass im Aufbau, Stuttgart scheiterte nach der Pause am Pfosten. Es ist die dritte Niederlage in Folge.",
-          "src": [
-            {
-              "n": "UEFA.com",
-              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
-            },
-            {
-              "n": "Diebewertung",
-              "u": "https://www.diebewertung.de/champions-league-am-mittwoch-beier-erloest-dortmund-stuttgart-verliert-real-stuermt-an-die-spitze/"
             }
           ]
         },
@@ -1090,6 +1159,38 @@ window.BRIEFING_DATA = {
             {
               "n": "dpa-AFX/ariva.de",
               "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-12236152"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "title": "Champions League: Dortmund schlägt Inter Mailand 2:1",
+          "text": "Maximilian Beier erzielte in der fünften Minute der Nachspielzeit den Siegtreffer, zuvor hatte Guirassy per Elfmeter ausgeglichen. Dortmund steht auf einem direkten Achtelfinalplatz.",
+          "src": [
+            {
+              "n": "UEFA.com",
+              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/sport/ueberblick/champions-league-dortmund-schlaegt-inter-dank-beier-mit-2-1/70661445"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-09",
+          "title": "Champions League: VfB Stuttgart verliert 0:1 gegen Lille",
+          "text": "Ayase Ueda traf früh nach einem Fehlpass im Aufbau, Stuttgart scheiterte nach der Pause am Pfosten. Es ist die dritte Niederlage in Folge.",
+          "src": [
+            {
+              "n": "UEFA.com",
+              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
+            },
+            {
+              "n": "Diebewertung",
+              "u": "https://www.diebewertung.de/champions-league-am-mittwoch-beier-erloest-dortmund-stuttgart-verliert-real-stuermt-an-die-spitze/"
             }
           ]
         },
@@ -1246,102 +1347,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Euronews",
               "u": "https://de.euronews.com/2026/12/08/unwetterwarnung-eisregen-zieht-durch-deutschland"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "DAX schließt 0,45 % im Minus bei 25.799 Punkten",
-          "text": "Der Leitindex scheiterte nach der starken Vorwoche weiter an der 26.000er-Marke; Tageshoch 25.936, Tagestief 25.782 Punkte. Belastet wurden Chipwerte durch die Nvidia-Turbulenzen, Infineon verlor 3,5 %.",
-          "src": [
-            {
-              "n": "finanzen.net",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-16106288"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/infineon-aktie-tecdax-verlierer-des-tages-2026-12-07"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Industrieaufträge brechen im Oktober um 3,1 % ein",
-          "text": "Laut Destatis sank der reale Auftragseingang im Verarbeitenden Gewerbe zum Vormonat, besonders in Autoindustrie (−7,9 %) und Maschinenbau (−8,6 %). Die Inlandsaufträge fielen um 10,5 %, die Auslandsaufträge legten um 2,1 % zu.",
-          "src": [
-            {
-              "n": "Destatis",
-              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Sentix-Konjunkturindex Deutschland fällt im Dezember auf −7,3",
-          "text": "Nach −3,3 im November trübt sich die Stimmung laut Sentix ein; genannt werden hohe Standort- und Energiekosten sowie die Sorge vor einer Gasmangellage im Winter.",
-          "src": [
-            {
-              "n": "finanzen.at",
-              "u": "https://www.finanzen.at/nachrichten/aktien/sentix-konjunkturindex-deutschland-im-dezember-wieder-schwacher-1036828185"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "HDE-Konsumbarometer: Verbraucherstimmung zum Jahresende unter Vorjahr",
-          "text": "Der Handelsverband erwartet ein mäßiges Weihnachtsgeschäft; Preissorgen werden mit dem Iran-Krieg und gestiegenen Spritpreisen verbunden.",
-          "src": [
-            {
-              "n": "Lebensmittelpraxis",
-              "u": "https://lebensmittelpraxis.de/handel-aktuell/50657-hde-konsumbarometer-verbraucherstimmung-sinkt-zum-jahresende-2026-unter-vorjahresniveau.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "DWD warnt vor Glatteis in der Nacht zu Dienstag",
-          "text": "Regen und Schnee treffen auf gefrorene Böden: Erhöhte Glatteisgefahr vom Mittelgebirgsraum, am Dienstag auch im Süden; in Nordbayern gilt eine Warnung vor markanter Glätte.",
-          "src": [
-            {
-              "n": "DWD Warnlagebericht",
-              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
-            },
-            {
-              "n": "Stuttgarter Zeitung",
-              "u": "https://www.stuttgarter-zeitung.de/lokales/baden-wuerttemberg/glatteiswarnung-fuer-baden-wuerttemberg-diese-landkreise-sind-betroffen-79828204.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-11",
-          "title": "Schalke gewinnt 3:1 beim Hamburger SV",
-          "text": "Karaman und Sylla trafen früh, Hwang erhöhte kurz vor der Pause; Bornauw verkürzte per Kopf für den HSV.",
-          "src": [
-            {
-              "n": "Bundesliga.com",
-              "u": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
-            },
-            {
-              "n": "fussballnationalmannschaft.net",
-              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hsv-schalke-1-3-2-123353626.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "RWI senkt Wachstumsprognose: 1,3 % für 2026, 0,9 % für 2027",
-          "text": "Kern der Schwäche sei, dass Unternehmen im Inland kaum investieren; für 2028 erwartet das Institut 0,4 %.",
-          "src": [
-            {
-              "n": "supertipp-online",
-              "u": "https://supertipp-online.de/nachrichten/nrw/rwi-firmen-investieren-kaum-konjunktur-fasst-keinen-tritt-id622337"
             }
           ]
         }
