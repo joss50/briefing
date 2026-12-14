@@ -1,13 +1,32 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-13T19:00:53+01:00",
+  "updated": "2026-12-14T01:10:12+01:00",
   "agenda": [
     {
+      "country": "de",
+      "start": "2026-12-13T19:30:00+01:00",
+      "title": "Bundesliga: Werder Bremen – Bayer Leverkusen",
+      "note": "13. Spieltag, Abendspiel"
+    },
+    {
       "country": "pa",
-      "start": "2026-12-13",
-      "title": "Sinaproc: Wind- und Seegangswarnung endet",
-      "note": "Karibik, Wellen bis 2,30 m",
+      "start": "2026-12-14T10:30:00-05:00",
+      "title": "Anhörung Félix Tijerino (Garantiegericht, Plaza Ágora)",
+      "note": "Vorführung angeordnet; Verleumdungsklage"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-15",
+      "title": "Baseball: Vorbereitung Liga Provincial Panamá Metro startet",
+      "note": "Estadio Rod Carew",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-16",
+      "title": "Kabinett: Rentenreform (ursprünglicher Termin)",
+      "note": "Beschluss laut Regierungskreisen vor Weihnachten nicht mehr geplant",
       "allDay": true
     },
     {
@@ -18,51 +37,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-18",
-      "title": "Baseball: Panamericano U10 endet",
-      "note": "Turnier in Panamá",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Spritpreise gelten bis heute",
-      "note": "Neue Preise danach",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-27",
-      "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
-      "note": "Neopanamax-Schleusen",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
-      "note": "Bis Jahresende erwartet",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-13T19:30:00+01:00",
-      "title": "Bundesliga: Werder Bremen – Bayer Leverkusen",
-      "note": "13. Spieltag, Abendspiel"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-16",
-      "title": "Kabinett: Rentenreform (ursprünglicher Termin)",
-      "note": "Beschluss laut Regierungskreisen vor Weihnachten nicht mehr geplant",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-17",
       "title": "EZB-Zinsentscheid",
       "note": "Laut aktiencheck.de am 17. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-18",
+      "title": "Baseball: Panamericano U10 endet",
+      "note": "Turnier in La Chorrera",
       "allDay": true
     },
     {
@@ -94,6 +79,34 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-25",
+      "title": "Spritpreise gelten bis heute",
+      "note": "Neue Preise danach",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-27",
+      "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
+      "note": "Neopanamax-Schleusen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
+      "note": "Bis Jahresende erwartet",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-01",
+      "title": "Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
+      "note": "Handelskammer fordert Leitfäden",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2027-01-01",
       "title": "Spritpreisdeckel soll für drei Monate starten",
@@ -106,39 +119,183 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "OEA-Erklärung gegen Kriminalität, Weihnachtsparade, Wind- und Regenwarnungen",
+      "tagline": "Parteien-Rennen für 2029, Fall Tijerino, Donoso-Dialog, Acodeco-Kontrollen",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-12T19:10:11-05:00",
+      "updated": "2026-12-13T19:10:12-05:00",
       "lead": {
-        "title": "OEA-Treffen in Panamá endet mit gemeinsamer Erklärung",
-        "text": "Nach zwei Tagen in Atlapa verabschiedeten die Minister der Amerikas eine Erklärung zur engeren Zusammenarbeit gegen organisierte Kriminalität. Panamá regte gemeinsame Messgrößen für Reaktionszeiten und Gerichtsergebnisse an. Abends rückte die Weihnachtsparade auf der Cinta Costera in den Mittelpunkt, begleitet von Regen- und Windwarnungen."
+        "title": "Parteien-Rennen für 2029 und Streit um den Fall Tijerino",
+        "text": "Am Sonntag standen die politischen Weichenstellungen im Vordergrund: 18 Gruppen streben die Anerkennung als Partei für 2029 an, und die für Montag angeordnete Vorführung des Journalisten Félix Tijerino sorgt für Debatten über Pressefreiheit. Zugleich sucht die Regierung vor der Bürgerbeteiligung zur Donoso-Mine den Dialog mit Produzenten, die Blockaden fürchten. Wirtschaftlich fielen Acodeco-Funde bei Weihnachtskontrollen und die Forderung nach klaren Regeln zum Substanzgesetz auf."
       },
       "stats": [
         {
-          "label": "Weihnachtsparade",
-          "value": "20 Wagen",
-          "detail": "44 Kapellen auf 2,8 km; Stadt erwartete 15 Mio. US-$ Effekt"
+          "label": "Neue Parteien-Anwärter",
+          "value": "18 Gruppen",
+          "detail": "9 anerkannt in Gründung, 9 im Verfahren; 45.503 Unterschriften nötig"
         },
         {
-          "label": "Seegang Karibik",
-          "value": "bis 2,30 m",
-          "detail": "Sinaproc-Warnung bis Sonntag, 13. Dezember"
+          "label": "Acodeco-Kontrollen",
+          "value": "480 Produkte",
+          "detail": "abgelaufen entdeckt bei 906 Besuchen"
         },
         {
-          "label": "Kanal-Transits",
-          "value": "34 → 32",
-          "detail": "Reduzierung pro Tag für Jan./Feb. 2027 erwartet"
+          "label": "Kanal-Tiefgang",
+          "value": "49 Fuß",
+          "detail": "Neopanamax ab 27. Dezember (zuvor 50 Fuß)"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "today": true,
+          "title": "18 Gruppen wollen bis 2029 als Partei anerkannt werden",
+          "text": "Laut Tribunal Electoral sind neun davon bereits als Parteien in Gründung anerkannt, neun weitere noch im Verfahren. Für die Anerkennung braucht es mindestens 45.503 Unterschriften (2 % der gültigen Stimmen von 2024).",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/elecciones-2029-18-agrupaciones-buscan-ser-partido-politico/"
+            },
+            {
+              "n": "La Gaceta de Panamá",
+              "u": "https://www.lagacetadepanama.com/politica/18-agrupaciones-buscan-convertirse-partido-politico-rumbo-2029/20261213121059018177.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Journalist Tijerino soll am Montag zur Anhörung vorgeführt werden",
+          "text": "Ein Garantiegericht ordnete am 11. Dezember an, dass die Polizei Félix Tijerino zur Anhörung am 14. Dezember (10:30 Uhr) bringt; Grundlage ist eine Verleumdungsklage des Anwalts Héctor Infante. Tijerinos Anwalt spricht von einer Gefahr für die Pressefreiheit.",
+          "src": [
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/juez-de-garantias-ordena-la-conduccion-de-felix-tijerino-alonso-DL27976500"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/ordenan-conduccion-de-periodista-para-audiencia-de-imputacion-NL27977875"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Regierung sucht Dialog zur Donoso-Mine – Erzeuger fürchten Blockaden",
+          "text": "Handelsminister Moltó traf Produzenten aus Chiriquí; sie wollen keine neuen Straßensperren wie 2023. Verhandlungen soll es erst nach der Bürgerbeteiligung geben, die im ersten Quartal 2027 erwartet wird.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://prensa-latina.cu/2026/12/13/consultas-en-panama-sobre-mineria-metalica-productores-preocupados"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/economia/productores-de-chiriqui-temen-nuevos-cierres-de-vias-durante-el-debate-sobre-la-mina-de-cobre-de-donoso-BL27977574"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Acodeco findet bei Weihnachtskontrollen 480 abgelaufene Produkte",
+          "text": "Bei 906 Kontrollbesuchen (2., 3., 9. und 10. Dezember) fielen zudem Waren ohne Preisauszeichnung und Angebote mit abgelaufenem Datum auf. Die Kontrollen laufen über die Feiertage weiter.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/acodeco-detecta-480-productos-vencidos-operativo-navidad-2026-n6101295"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/panama/nacional/casi-500-productos-vencidos-y-ofertas-vencidas-el-saldo-del-operativo-navideno-de-acodeco-HE27983620"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Handelskammer fordert vom MEF klare Regeln zum Substanzgesetz",
+          "text": "Das Gesetz 526 gilt ab dem Steuerjahr 2027 für Konzerngesellschaften mit passiven Auslandseinkünften. Kammerpräsident Aurelio Barría verlangt Leitfäden und Prüfkriterien; das Gesetz solle kein zusätzliches Steuerinstrument werden.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/ley-de-sustancia-economica-camara-de-comercio-pide-al-mef-aclarar-aplicacion-de-la-ley/"
+            },
+            {
+              "n": "La Estrella",
+              "u": "https://www.laestrella.com.pa/economia/empresarios-exigen-al-mef-publicar-guias-claras-para-implementar-la-ley-de-sustancia-economica-en-2027-ME27982680"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Baseballverband wählt Jaime Robinson erneut zum Präsidenten",
+          "text": "Die FEDEBEIS bestimmte ihren Vorstand für 2027–2030; Robinson wurde im Amt bestätigt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-13-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Heißer Sonntag mit extremer UV-Strahlung und Böen",
+          "text": "Laut IMHPA bis 35 °C, vereinzelt Regen an der Karibikseite und Böen bis 50 km/h; die Sinaproc-Warnung vor Wind und Seegang (Wellen 1,40–2,20 m) galt bis 23:59 Uhr.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/calor-radiacion-uv-extrema-y-rafagas-viento-el-pronostico-este-domingo-panama-n6101279"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/panama-tendra-domingo-caluroso-lluvias_1_2275219.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Weihnachtsparade lockt große Menschenmengen – Zahlen uneinheitlich",
+          "text": "Die Stadt hatte mit 350.000 Besuchern gerechnet; die Berichte sprechen von „Tausenden“ bis „großem Andrang“, eine verifizierte Zählung liegt nicht vor.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/sociedad/la-alegria-navidena-se-apodera-de-la-cinta-costera/"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-13-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "today": true,
+          "title": "Sonderziehung der Lotería Nacional auf den 13. Dezember vorgezogen",
+          "text": "Die ursprünglich für den 20. Dezember angesetzte Sonderziehung fand laut Telemetro am Sonntag statt; die reguläre Ziehung begann um 15 Uhr.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/loteria-nacional-panama-anuncia-cambios-las-fechas-sorteos-diciembre-2026-n6099904"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-12",
           "title": "OEA-Ministertreffen endet mit Erklärung gegen organisierte Kriminalität",
           "text": "Außenminister Martínez-Acha schloss das Treffen in Atlapa ab; verabschiedet wurde eine Erklärung zur Stärkung der Zusammenarbeit gegen Netzwerke und Finanzen der Kriminalität. Panamá schlug gemeinsame Indikatoren für Reaktionszeiten und Gerichtsergebnisse vor, OEA-Generalsekretär Ramdin bot technische Hilfe bei der Verfolgung der Erlöse an.",
           "src": [
@@ -155,7 +312,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-12",
-          "today": true,
           "title": "Mulino unterzeichnet Gesetz 569 zu Ciudad del Saber",
           "text": "Das Gesetz formalisiert die Verlängerung der Steuervorteile für Ciudad del Saber. Zudem betonte Mulino erneut, der Kanal gehöre seit dem 31. Dezember 1999 den Panamaern.",
           "src": [
@@ -294,21 +450,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-07",
-          "title": "Hegseth: USA haben „mit Hilfe der Panamaer“ die Kontrolle über den Kanal zurückgewonnen",
-          "text": "US-Kriegsminister Pete Hegseth äußerte sich in einer Rede entsprechend. Parallel sieht sich Panamá im Handelsstreit zwischen den USA und China zu einer neutralen Haltung gedrängt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-12",
-          "today": true,
           "title": "Stadt erwartet 15 Mio. US-$ Wirtschaftseffekt durch Weihnachtsparade",
           "text": "Die Alcaldía rechnete vorab mit rund 350.000 Besuchern und einem Effekt von 15 Mio. US-$ für Händler, Gastronomie und Verkehr. Die städtischen Weihnachtsaktivitäten kosten laut Destino Panamá insgesamt 4,4 Mio. US-$.",
           "src": [
@@ -395,46 +538,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Contraloría übernimmt Kontrolle über Bergbau-Verträge",
-          "text": "Laut Resolution 3489-2026 müssen Verträge und Zusatzvereinbarungen zum Bergbau, die Staatsmittel binden, über Contralor Anel Flores laufen. Das MEF bescheinigte zudem Mittel von knapp 29 Mio. US-$ für Rechtsberatung zum Bergbau-Urteil.",
-          "src": [
-            {
-              "n": "Crítica",
-              "u": "https://www.critica.com.pa/nacional/contralor-toma-el-control-de-los-refrendos-ligados-la-mineria-521269"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/minera-panama-mef-contrata-asesorias-contrato-minero_1_2272765.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "Kanal-Tiefgang sinkt ab 27. Dezember auf 49 Fuß – weniger Transits 2027 erwartet",
-          "text": "Nach dem trockensten November der Kanalgeschichte senkt die ACP den Tiefgang der Neopanamax-Schleusen. Anfang 2027 sollen die täglichen Transits von 34 auf 32 fallen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/03/el-canal-de-panama-reducira-el-calado-de-los-buques-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-07",
-          "title": "IDAAN vergibt Auftrag zur Modernisierung der Anlage Trapichito in La Chorrera",
-          "text": "Die Wasserbehörde gab den Startschuss für den Ausbau der Trinkwasseraufbereitung Trapichito.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-12-11",
           "title": "U15-Basketballer holen Silber bei der Centrobásket",
@@ -473,7 +576,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-12",
-          "today": true,
           "title": "Weihnachtsparade „City of Stars“ auf der Cinta Costera",
           "text": "Der 2,8 km lange Umzug mit 20 Wagen und 44 Kapellen begann um 15 Uhr; der Metro fuhr bis Mitternacht. La Estrella sprach von „Dutzenden“ Zuschauern – eine bestätigte Besucherzahl liegt nicht vor.",
           "src": [
@@ -490,7 +592,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-12",
-          "today": true,
           "title": "Sinaproc warnt vor starkem Wind und Seegang im Karibikraum bis Sonntag",
           "text": "Wellen bis 2,30 m; zusätzlich galt bis 23:59 Uhr die Regenwarnung, vor allem für Nord-Veraguas und das Hochland von Chiriquí.",
           "src": [
@@ -507,7 +608,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-12",
-          "today": true,
           "title": "Wohnungsbrand in Chanis",
           "text": "Ein Apartment brannte vollständig aus.",
           "src": [
@@ -590,42 +690,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales/reportan-sismo-magnitud-preliminar-48-veraguas-este-8-diciembre-n6100824"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "49 Tötungsdelikte im November – zwei mehr als im Vorjahresmonat",
-          "text": "Die Zahl der Tötungsdelikte lag im November 2026 bei 49.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "Minsa und Südkommando: Untersuchungen für 160 Patienten",
-          "text": "Eine Aktion mit Koloskopien und Endoskopien kommt Patienten aus den Provinzen Panamá und Veraguas zugute.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-07",
-          "title": "Cinta Costera: Weihnachtsbaum mit 257.980 LED-Lichtern",
-          "text": "Bürgermeister Mayer Mizrachi schaltete den 20 Meter hohen Baum ein.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-7-de-diciembre-de-2026/"
             }
           ]
         }
