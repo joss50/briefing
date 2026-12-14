@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-14T01:10:12+01:00",
+  "updated": "2026-12-14T19:00:52+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-13T19:30:00+01:00",
-      "title": "Bundesliga: Werder Bremen – Bayer Leverkusen",
-      "note": "13. Spieltag, Abendspiel"
-    },
     {
       "country": "pa",
       "start": "2026-12-14T10:30:00-05:00",
@@ -39,8 +33,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-17",
-      "title": "EZB-Zinsentscheid",
-      "note": "Laut aktiencheck.de am 17. Dezember",
+      "title": "EZB- und BoE-Zinsentscheid",
+      "note": "Donnerstag; BoJ folgt am Freitag",
       "allDay": true
     },
     {
@@ -67,8 +61,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-18",
-      "title": "Verfallstag an den Terminbörsen",
-      "note": "Zeitgleich ifo-Geschäftsklima in der Woche",
+      "title": "Großer Verfallstag an den Terminbörsen",
+      "note": "Letzter großer Optionsverfall des Jahres",
       "allDay": true
     },
     {
@@ -699,39 +693,81 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Freiburg siegt in Mainz, Fahrplanwechsel bei der Bahn, Winterwetter im Nordosten, Wochenausblick mit EZB",
+      "tagline": "Bayern-Pleite in Hoffenheim, DAX über 25.000, Pflegereform vor dem Bundesrat, Tauwetter im Anmarsch",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-13T19:00:53+01:00",
+      "updated": "2026-12-14T19:00:52+01:00",
       "lead": {
-        "title": "Bundesliga-Sonntag und Fahrplanwechsel prägen den dritten Advent",
-        "text": "Freiburg gewann 4:1 in Mainz, in Hoffenheim führte Bayern-Gegner TSG zuletzt 2:1, am Abend steht noch Bremen – Leverkusen an. Bei der Bahn trat der neue Fahrplan mit zusätzlichen ICE-Sprintern in Kraft. Im Nordosten sorgte Schnee für Glätte, ab Montag wird es milder."
+        "title": "Bayern verliert in Hoffenheim, DAX hält die 25.000er Marke",
+        "text": "Die TSG Hoffenheim fügte dem FC Bayern mit 3:1 die erste Bundesliga-Niederlage der Saison zu, Dortmund führt mit 30 Punkten. An der Börse hielt der DAX am Montag mit einem Plus von 0,17 % die 25.000 Punkte, getragen von Bayer (+4,8 %) und den Autowerten. Politisch rückt die Pflegereform vor die Länderkammer, zugleich bringt Winterwetter im Nordosten Glätte, während ab Dienstag Tauwetter einsetzt."
       },
       "stats": [
         {
-          "label": "Mainz – Freiburg",
-          "value": "1:4",
-          "detail": "Matanović mit Doppelpack"
+          "label": "DAX-Schluss",
+          "value": "25.358,32",
+          "detail": "+0,17 %; EZB-Entscheid am 17.12."
         },
         {
-          "label": "DAX-Wochenschluss (Fr.)",
-          "value": "25.315,60",
-          "detail": "−2,3 % auf Wochensicht; EZB-Entscheid am 17.12."
+          "label": "Hoffenheim – Bayern",
+          "value": "3:1",
+          "detail": "Erste Saisonniederlage der Bayern"
         },
         {
-          "label": "Biathlon Annecy",
-          "value": "Platz 12",
-          "detail": "Horn bester Deutscher im Männer-Massenstart"
+          "label": "Handball-EM Frauen",
+          "value": "23:22",
+          "detail": "Sieg gegen Frankreich, 6:0 Punkte"
         }
       ],
       "items": [
         {
           "cat": "eco",
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "today": true,
+          "title": "DAX schließt 0,17 % im Plus bei 25.358,32 Punkten",
+          "text": "Der Leitindex hielt die 25.000-Punkte-Marke, die er am Freitag zeitweise unterschritten hatte. Die Anleger warteten auf die Zinsentscheide von EZB und Bank of England am Donnerstag; der MDax verlor 0,34 % auf 30.225,60 Punkte.",
+          "src": [
+            {
+              "n": "finanzen.net (dpa-AFX)",
+              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-16117056"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Bayer führt den DAX an, Autowerte gefragt",
+          "text": "Bayer schloss 4,8 % im Plus, nachdem die Aktie nach dem Rückschlag beim Schlaganfall-Kandidaten Milvexian von Bristol Myers Squibb zeitweise über 11 % gestiegen war. Volkswagen legte 3,1 %, BMW 2,7 % und Mercedes 1,8 % zu.",
+          "src": [
+            {
+              "n": "ARIVA.DE (dpa-AFX)",
+              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Glätte im Nordosten, sonst Regen und mildere Luft",
+          "text": "Der DWD warnte am Morgen in Brandenburg und Mecklenburg vor Schneeglätte und gefrierender Nässe, im übrigen Land fiel verbreitet Regen bei 3 bis 11 Grad. In der Nacht zu Dienstag ist östlich der Linie Rostock–Berlin–Dresden gefrierender Regen möglich.",
+          "src": [
+            {
+              "n": "proplanta.de (DWD)",
+              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/dwd-wetterwarnungen-fuer-deutschland-14-12-2026_article1797231741.html"
+            },
+            {
+              "n": "wetter.com",
+              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-dienstag-15-dezember-2026-temperaturen-auf-dem-weg-nach-oben_aid_6b1fa41184b71275c00c2c61.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-13",
           "title": "Wochenausblick: EZB-Entscheid, ZEW und ifo nach DAX-Wochenminus",
           "text": "Der DAX schloss die Woche bei 25.315,60 Punkten (−2,3 %), belastet von der KI-Finanzierungsangst. In der neuen Woche stehen EZB (17.12.), ZEW, ifo und der Verfallstag (18.12.) an.",
           "src": [
@@ -748,7 +784,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-13",
-          "today": true,
           "title": "Freiburg gewinnt 4:1 in Mainz",
           "text": "Igor Matanović traf doppelt, Mainz ging durch Königsdörffer zunächst in Führung; Freiburg lag zur Pause 2:1 vorn und rückte vorübergehend auf Rang zwei.",
           "src": [
@@ -765,24 +800,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-13",
-          "today": true,
-          "title": "Hoffenheim führt gegen Bayern 2:1 (Stand 71. Minute)",
-          "text": "Hložek traf doppelt, für die Bayern glich Brown zwischenzeitlich aus. Ein Endergebnis lag bei Redaktionsschluss nicht vor; Bremen – Leverkusen läuft ab 19:30 Uhr.",
-          "src": [
-            {
-              "n": "bundesliga.com",
-              "u": "https://bundesliga.com/de/bundesliga/spieltag/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen/liveticker"
-            },
-            {
-              "n": "sport.de",
-              "u": "https://www.sport.de/fussball/deutschland-bundesliga/ma12194143/tsg-hoffenheim_fc-bayern-muenchen/liveticker/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "today": true,
           "title": "Biathlon-Massenstarts in Annecy: Horn bester Deutscher als Zwölfter",
           "text": "Bei den Männern siegte Martin Uldal vor Botn und Claude, Horn blieb knapp außerhalb der Top Ten. Bei den Frauen gewann Lou Jeanmonnot; Hettich-Walz wurde 13., Kink 22., Fichtner 28.",
           "src": [
@@ -799,7 +816,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-13",
-          "today": true,
           "title": "Fahrplanwechsel: Neue ICE-Sprinter und Halbstundentakt Berlin–Hamburg",
           "text": "Seit heute gilt der Fahrplan 2027: Der Hamburg–München-Sprinter hält nur in Hannover und Nürnberg, Berlin–Stuttgart bekommt drei Sprinter je Richtung. Fernverkehrspreise bleiben laut DB stabil.",
           "src": [
@@ -816,13 +832,64 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-13",
-          "today": true,
           "title": "DWD: Schnee und Glätte im Nordosten, ab Montag deutlich milder",
           "text": "Östlich der Elbe fielen 1 bis 5 cm Schnee, stellenweise bis 10 cm von Nordfriesland bis in die Prignitz. Am Montag zieht von Westen Regen auf, die Temperaturen steigen.",
           "src": [
             {
               "n": "Deutscher Wetterdienst",
               "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "title": "Hoffenheim schlägt Bayern 3:1 – erste Saisonniederlage",
+          "text": "Hložek traf per Elfmeter und erneut in der 65. Minute, Asllani machte in der 85. Minute alles klar; Brown hatte für Bayern ausgeglichen. Bayerns Serie von 32 Auswärtsspielen ohne Niederlage endete, Dortmund führt mit 30 Punkten vor Leverkusen (28), Freiburg (27) und Bayern (26).",
+          "src": [
+            {
+              "n": "Presse Augsburg",
+              "u": "https://presse-augsburg.de/1-bundesliga-hoffenheim-fuegt-bayern-erste-saisonniederlage-zu/"
+            },
+            {
+              "n": "DFB-Datencenter",
+              "u": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/current"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "title": "Leverkusen gewinnt 3:0 in Bremen",
+          "text": "Bayer 04 siegte am 13. Spieltag bei Werder, die damit erstmals in dieser Saison zu Hause verloren.",
+          "src": [
+            {
+              "n": "fussballnationalmannschaft.net",
+              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-werder-leverkusen-0-3-2-123355158.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "title": "Handball-EM der Frauen: Deutschland schlägt Frankreich 23:22",
+          "text": "Das DHB-Team gewann ohne die erkrankte Kapitänin Antje Döll einen Krimi und führt die Hauptrundengruppe mit 6:0 Punkten an.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-13",
+          "title": "Weihnachtstauwetter: Bis zu 12 Grad zum Wochenstart",
+          "text": "Ab Dienstag wird es im Westen und Südwesten deutlich milder, im Nordosten bleibt örtlich Frost mit Glättegefahr.",
+          "src": [
+            {
+              "n": "The Weather Channel",
+              "u": "https://weather.com/de-DE/wetter/deutschland/news/2026-12-13-bis-zu-12-grad-weihnachtstauwetter-erreicht-deutschland"
             }
           ]
         },
@@ -1023,6 +1090,18 @@ window.BRIEFING_DATA = {
             {
               "n": "news.de",
               "u": "https://www.news.de/panorama/859457587/wettervorhersage-dezember-gibt-es-am-wochenende-unwetter-in-deutschland/1/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-11",
+          "title": "Pflegereform: Bundesrat entscheidet am 18. Dezember",
+          "text": "Das Pflegeneuordnungsgesetz passierte den Bundestag mit 305 zu 269 Stimmen und soll ein Defizit von rund 8 Mrd. Euro 2027 ausgleichen. CDU-Generalsekretär Linnemann kündigte eine größere Reform nach dem Bericht der Strukturkommission im Januar an.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/deutschland/id_101572660/pflegereform-2027-bundestag-beschliesst-erste-stufe-der-neuregelung.html"
             }
           ]
         },
@@ -1275,142 +1354,14 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "AfD-Politiker Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
-          "text": "Im ersten Wahlgang erhielt Siegmund 41 Stimmen (Zieschang/CDU 26, von Angern/Linke 10), im zweiten 44 von 83 – mehr, als die AfD-Fraktion Abgeordnete hat. Er ist der erste AfD-Regierungschef eines Bundeslands.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
-            },
-            {
-              "n": "Landtag Sachsen-Anhalt",
-              "u": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Linke fordert Sofortmaßnahmen zum Schutz der Grundrechte nach AfD-Regierungsübernahme",
-          "text": "Die Linksfraktion verlangt von der Bundesregierung Schutzmaßnahmen, nachdem die AfD in Sachsen-Anhalt den Regierungschef stellt.",
-          "src": [
-            {
-              "n": "Yahoo Nachrichten/AFP",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-8-dezem-2026-170012689.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Kommunen nach Treffen mit Merz ohne Finanzzusage",
-          "text": "Nach mehr als zwei Stunden im Kanzleramt sprach Städtetagspräsident Burkhard Jung von einem desaströsen Ergebnis. Laut Landkreistag setzt Merz auf Ausgabenseite statt höherer Einnahmen; die Kommunen fordern 30 Mrd. € Soforthilfe.",
-          "src": [
-            {
-              "n": "Staatsanzeiger",
-              "u": "https://www.staatsanzeiger.de/nachrichten/kreis-und-kommune/kommunen-nach-merz-treffen-enttaeuscht-ueber-ausbleibende-finanzhilfen/"
-            },
-            {
-              "n": "ARIVA/dpa",
-              "u": "https://www.ariva.de/news/kommunen-nach-merz-treffen-ohne-konkrete-finanzzusage-12234284"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Spritpreisdeckel: Freie Tankstellen kündigen Protest und Klagen an",
-          "text": "Das Kabinett hatte am 2. Dezember Kraftstoffhöchstpreisgesetz und Verordnung für einen befristeten Preisdeckel beschlossen; die freien Tankstellen wehren sich.",
-          "src": [
-            {
-              "n": "infranken.de",
-              "u": "https://www.infranken.de/ratgeber/karriere-geld/kritik-am-spritpreisdeckel-freie-tankstellen-planen-protest-und-klagen-art-6416949"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-08",
-          "title": "DAX schließt 0,16 % im Minus bei 25.758,99 Punkten",
-          "text": "Dünne Umsätze, KI-Zweifel und die Zurückhaltung vor der US-Zinsentscheidung am Mittwoch bremsten den Index, der zunächst bei 25.913 Punkten höher eröffnet hatte.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-schwaechelt-vor-12234761"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-16-prozent-tiefer-vor-us-zinsentscheidung/70658223"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-08",
-          "title": "Industrieproduktion sinkt im Oktober um 2,8 %",
-          "text": "Vor allem die Autoindustrie belastete; Ökonomen halten ein Schrumpfen der Wirtschaft im vierten Quartal für möglich.",
-          "src": [
-            {
-              "n": "ad-hoc-news/dpa-AFX",
-              "u": "https://www.ad-hoc-news.de/wirtschaft/dpa-afx-ueberblick-konjunktur-vom-08-12-2026-12-30-uhr/70657926"
-            },
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-08-12-2026-12-30-uhr-12234700"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-08",
-          "title": "Champions League: FC Bayern verliert 3:5 gegen Slavia Prag",
-          "text": "Nach 1:3 zur Pause reichte es nicht; die zweite Niederlage in Folge. Bayern liegt außerhalb der direkten Qualifikationsplätze.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html"
-            },
-            {
-              "n": "DFB Datencenter",
-              "u": "https://datencenter.dfb.de/datencenter/champions-league/2026-2027/spieltag/fc-bayern-muenchen-slavia-prag-2429525"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-08",
-          "title": "Handball-EM der Frauen: Deutschland schlägt Slowakei 29:18",
-          "text": "Dritter Vorrundensieg, Viola Leuchter warf acht Tore. Die Hauptrunde beginnt am Freitag in Kattowitz.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball-em-frauen-vorrunde-slowakei-deutschland-100.html"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/sport/handball/handball-em-deutschland-schlaegt-slowakei-mit-29-18/70658357"
-            }
-          ]
-        },
-        {
           "cat": "soc",
-          "date": "2026-12-08",
-          "title": "Glatteis und Eisregen: DWD-Unwetterwarnung für Teile Hessens, Thüringens und Sachsens",
-          "text": "Verbreitet gefrierender Regen, im Süden Schnee und Frost; auf der A7 zwischen Würzburg, Fulda und Suhl wurde vor Eisregen gewarnt. In der Nacht zum Mittwoch nimmt der Niederschlag von Westen wieder zu, erneut mit Glatteis.",
+          "date": "2026-12-09",
+          "title": "Neues Produkthaftungsgesetz in Kraft",
+          "text": "Die erste umfassende Reform seit 1989 erweitert die Haftung der Hersteller auf Software und KI.",
           "src": [
             {
-              "n": "proplanta/DWD",
-              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/dwd-wetterwarnungen-fuer-deutschland-08-12-2026_article1796713341.html"
-            },
-            {
-              "n": "Euronews",
-              "u": "https://de.euronews.com/2026/12/08/unwetterwarnung-eisregen-zieht-durch-deutschland"
+              "n": "news.de",
+              "u": "https://www.news.de/panorama/860216221/neue-gesetze-im-dezember-2026-aktuell-buergergeld-ende-produkthaftung-diese-gesetzesaenderungen-seit-01-12-muessen-verbraucher-kennen/1/"
             }
           ]
         }
