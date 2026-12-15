@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-14T19:00:52+01:00",
+  "updated": "2026-12-15T01:10:08+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-14T10:30:00-05:00",
-      "title": "Anhörung Félix Tijerino (Garantiegericht, Plaza Ágora)",
-      "note": "Vorführung angeordnet; Verleumdungsklage"
-    },
     {
       "country": "pa",
       "start": "2026-12-15",
@@ -113,39 +107,152 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Parteien-Rennen für 2029, Fall Tijerino, Donoso-Dialog, Acodeco-Kontrollen",
+      "tagline": "Tijerino-Anhörung vertagt, Vorsitz der Demokratien-Gemeinschaft, Hafenpläne am Kanal, Shakira ausverkauft",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-13T19:10:12-05:00",
+      "updated": "2026-12-14T19:10:08-05:00",
       "lead": {
-        "title": "Parteien-Rennen für 2029 und Streit um den Fall Tijerino",
-        "text": "Am Sonntag standen die politischen Weichenstellungen im Vordergrund: 18 Gruppen streben die Anerkennung als Partei für 2029 an, und die für Montag angeordnete Vorführung des Journalisten Félix Tijerino sorgt für Debatten über Pressefreiheit. Zugleich sucht die Regierung vor der Bürgerbeteiligung zur Donoso-Mine den Dialog mit Produzenten, die Blockaden fürchten. Wirtschaftlich fielen Acodeco-Funde bei Weihnachtskontrollen und die Forderung nach klaren Regeln zum Substanzgesetz auf."
+        "title": "Tijerino-Anhörung vertagt – Panamá als Gastgeber der Demokratien",
+        "text": "Der Fall des Journalisten Félix Tijerino bekam am Montag eine Wendung: Die Anhörung wurde nach einem Habeas-Corpus-Antrag auf den 21. Januar 2027 verschoben. Diplomatisch stand die Sitzung der Gemeinschaft der Demokratien im Zentrum, bei der Panamá den Vorsitz für 2027 behält. Wirtschaftlich meldete die Kanalbehörde den Dialog mit drei Konzernen über zwei neue Häfen für 2,6 Mrd. US-$."
       },
       "stats": [
         {
-          "label": "Neue Parteien-Anwärter",
-          "value": "18 Gruppen",
-          "detail": "9 anerkannt in Gründung, 9 im Verfahren; 45.503 Unterschriften nötig"
+          "label": "Hafenprojekt Corozal/Telfers",
+          "value": "2,6 Mrd. US-$",
+          "detail": "Dialog mit drei präqualifizierten Konzernen; Vergabe laut Berichten Ende 2027"
         },
         {
-          "label": "Acodeco-Kontrollen",
-          "value": "480 Produkte",
-          "detail": "abgelaufen entdeckt bei 906 Besuchen"
+          "label": "Demokratien-Gemeinschaft",
+          "value": "31 Staaten",
+          "detail": "Panamá behält 2027 den Pro-tempore-Vorsitz"
         },
         {
-          "label": "Kanal-Tiefgang",
-          "value": "49 Fuß",
-          "detail": "Neopanamax ab 27. Dezember (zuvor 50 Fuß)"
+          "label": "Shakira in Panamá",
+          "value": "Ausverkauft",
+          "detail": "Rommel Fernández, 13. Februar 2027, rund 30.000 Plätze"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "today": true,
+          "title": "Tijerino-Anhörung vertagt: Habeas-Corpus-Antrag, neuer Termin 21. Januar 2027",
+          "text": "Der Garantierichter Edgar Naterón setzte die für Montag angeordnete Vorführung und Anhörung des Journalisten Félix Tijerino aus, nachdem die Verteidigung Habeas Corpus beantragt hatte. Der neue Termin ist der 21. Januar 2027, 8:30 Uhr, in Plaza Ágora.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/caso-de-felix-tijerino-aplazan-audiencia-por-presuntos-delitos-contra-el-honor-GK28002567"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Panamá behält 2027 Vorsitz der Gemeinschaft der Demokratien",
+          "text": "Bei der 42. Sitzung des Leitungsgremiums in Panamá, geleitet von Außenminister Martínez-Acha, wurde Panamá einstimmig im Pro-tempore-Vorsitz für 2027 bestätigt. Delegationen aus 31 Staaten berieten über Desinformation, Korruption und transnationale Netzwerke.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/comunidad-de-las-democracias-ratifica-a-panama-en-su-presidencia-pro-tempore-para-2027-AK28003210"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/canciller-martinez-acha-aboga-salida-democratica-venezuela-nicaragua-cuba-bielorusia_1_2275369.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Kanalbehörde verhandelt mit drei Konzernen über Häfen Corozal und Telfers",
+          "text": "Die ACP hat den Dialog mit den drei präqualifizierten Bietern aufgenommen. Das Vorhaben für zwei neue Umschlagterminals umfasst rund 2,6 Mrd. US-$; die Vergabe wird laut Berichten Ende 2027 erwartet.",
+          "src": [
+            {
+              "n": "Forbes Centroamérica",
+              "u": "https://forbescentroamerica.com/2026/12/14/panama-avanza-con-tres-empresas-en-la-licitacion-de-dos-puertos-por-2-600-mdd"
+            },
+            {
+              "n": "El Nuevo Diario",
+              "u": "https://elnuevodiario.com.do/canal-de-panama-inicia-dialogo-con-tres-empresas-para-construir-puertos-por-us2600-millones/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Shakira-Konzert in Panamá nach einer Stunde ausverkauft",
+          "text": "Nach dem freien Verkauf waren die Restkarten für das Konzert am 13. Februar 2027 im Estadio Rommel Fernández in rund einer Stunde vergriffen. Das Stadion fasst etwa 30.000 Besucher.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/14/panamenos-agotan-todos-los-boletos-para-el-concierto-de-shakira-en-el-rommel-fernandez/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/vida-y-cultura/farandula/sold-out-shakira-agota-todas-las-entradas-para-su-concierto-en-panama-DF27999785"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "Internetausfall legt Plattformen der Sozialversicherung CSS lahm",
+          "text": "Ein Störung beim Internetanbieter beeinträchtigt einige digitale Plattformen der CSS. Techniker arbeiten mit dem Provider an der Behebung; Umfang und Dauer nannte die CSS nicht.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/fallas-las-plataformas-la-css-personal-tecnico-trabaja-solucionar-el-problema-n6101413"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/la-css-reporta-falla-de-internet-que-afecta-algunas-plataformas-institucionales-KF27994817"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-14",
+          "today": true,
+          "title": "MiAmbiente entdeckt weiteres illegales Bergbaulager im Donoso-Gebiet",
+          "text": "Bei Einsätzen in den Schutzgebieten Donoso und Omar Torrijos wurden ein neues Camp und neun Pumpen gefunden; vier Personen wurden festgenommen. Die Behörde will die Überwachung verstärken.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/detectan-otro-campamento-de-mineria-ilegal-y-nueve-equipos-de-bombeo-en-areas-protegidas-de-donoso-AF27990909"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/mineria-ilegal-colon-ambiente-reforzara-vigilancia-donoso_1_2275359.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-13",
+          "title": "U10-Panamericano: Panamá schlägt Puerto Rico 10:0",
+          "text": "Beim Turnier in La Chorrera gelang Panamá mit 14 Hits der erste Sieg nach der knappen Auftaktniederlage gegen die Dominikanische Republik. Joel Reyes schlug einen Homerun und holte vier Punkte; nächster Gegner ist Mexiko.",
+          "src": [
+            {
+              "n": "Fedebeis",
+              "u": "https://fedebeis.com.pa/panama-saca-triunfo-10-0-sobre-puerto-rico-en-u10/"
+            },
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/deportes/panama-vence-por-blanqueada-puerto-rico-en-el-panamericano-de-beisbol-u10-1283355"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-13",
           "title": "18 Gruppen wollen bis 2029 als Partei anerkannt werden",
           "text": "Laut Tribunal Electoral sind neun davon bereits als Parteien in Gründung anerkannt, neun weitere noch im Verfahren. Für die Anerkennung braucht es mindestens 45.503 Unterschriften (2 % der gültigen Stimmen von 2024).",
           "src": [
@@ -162,7 +269,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-13",
-          "today": true,
           "title": "Journalist Tijerino soll am Montag zur Anhörung vorgeführt werden",
           "text": "Ein Garantiegericht ordnete am 11. Dezember an, dass die Polizei Félix Tijerino zur Anhörung am 14. Dezember (10:30 Uhr) bringt; Grundlage ist eine Verleumdungsklage des Anwalts Héctor Infante. Tijerinos Anwalt spricht von einer Gefahr für die Pressefreiheit.",
           "src": [
@@ -179,7 +285,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-13",
-          "today": true,
           "title": "Regierung sucht Dialog zur Donoso-Mine – Erzeuger fürchten Blockaden",
           "text": "Handelsminister Moltó traf Produzenten aus Chiriquí; sie wollen keine neuen Straßensperren wie 2023. Verhandlungen soll es erst nach der Bürgerbeteiligung geben, die im ersten Quartal 2027 erwartet wird.",
           "src": [
@@ -196,7 +301,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-13",
-          "today": true,
           "title": "Acodeco findet bei Weihnachtskontrollen 480 abgelaufene Produkte",
           "text": "Bei 906 Kontrollbesuchen (2., 3., 9. und 10. Dezember) fielen zudem Waren ohne Preisauszeichnung und Angebote mit abgelaufenem Datum auf. Die Kontrollen laufen über die Feiertage weiter.",
           "src": [
@@ -213,7 +317,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-13",
-          "today": true,
           "title": "Handelskammer fordert vom MEF klare Regeln zum Substanzgesetz",
           "text": "Das Gesetz 526 gilt ab dem Steuerjahr 2027 für Konzerngesellschaften mit passiven Auslandseinkünften. Kammerpräsident Aurelio Barría verlangt Leitfäden und Prüfkriterien; das Gesetz solle kein zusätzliches Steuerinstrument werden.",
           "src": [
@@ -230,7 +333,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-13",
-          "today": true,
           "title": "Baseballverband wählt Jaime Robinson erneut zum Präsidenten",
           "text": "Die FEDEBEIS bestimmte ihren Vorstand für 2027–2030; Robinson wurde im Amt bestätigt.",
           "src": [
@@ -243,7 +345,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-13",
-          "today": true,
           "title": "Heißer Sonntag mit extremer UV-Strahlung und Böen",
           "text": "Laut IMHPA bis 35 °C, vereinzelt Regen an der Karibikseite und Böen bis 50 km/h; die Sinaproc-Warnung vor Wind und Seegang (Wellen 1,40–2,20 m) galt bis 23:59 Uhr.",
           "src": [
@@ -260,7 +361,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-13",
-          "today": true,
           "title": "Weihnachtsparade lockt große Menschenmengen – Zahlen uneinheitlich",
           "text": "Die Stadt hatte mit 350.000 Besuchern gerechnet; die Berichte sprechen von „Tausenden“ bis „großem Andrang“, eine verifizierte Zählung liegt nicht vor.",
           "src": [
@@ -277,7 +377,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-13",
-          "today": true,
           "title": "Sonderziehung der Lotería Nacional auf den 13. Dezember vorgezogen",
           "text": "Die ursprünglich für den 20. Dezember angesetzte Sonderziehung fand laut Telemetro am Sonntag statt; die reguläre Ziehung begann um 15 Uhr.",
           "src": [
@@ -428,22 +527,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-08",
-          "title": "Mulino: Verfassunggebende Versammlung ab Januar 2027 – „das System funktioniert nicht“",
-          "text": "Der Präsident will im Januar 2027 den Weg zu einer Verfassunggebenden Versammlung einleiten und hat auch das Wahlsystem für Abgeordnete als mögliches Thema genannt. Parallel kündigte er eine nationale Konsultation zur Zukunft des Bergbaus an.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/05/presidente-panameno-anuncia-para-enero-nuevo-proceso-constituyente/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/proceso-constituyente-pone-sobre-el-tapete-la-segunda-vuelta-presidencial-LF27882955"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-12",
           "title": "Stadt erwartet 15 Mio. US-$ Wirtschaftseffekt durch Weihnachtsparade",
@@ -512,22 +595,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Prensa Latina",
               "u": "https://www.prensa-latina.cu/2026/12/06/panama-busca-recuperar-grado-de-inversion-y-contener-deuda-publica/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-08",
-          "title": "Kanal: Transits stabil – Containerschiffe und Flüssiggastanker legen zu",
-          "text": "In Oktober und November gab es 2.023 Transits großer Schiffe (−0,6 %); Massengutfrachter fielen um 27,5 %. Ab 27. Dezember sinkt der Tiefgang auf 49 Fuß.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/portacontenedores-y-gaseros-sostienen-el-trafico-por-el-canal-de-panama/"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
             }
           ]
         },
@@ -672,18 +739,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-08",
-          "title": "Erdbeben der Stärke 4,8 in Veraguas",
-          "text": "Das Geowissenschaftliche Institut der Universität Panamá meldete das Beben um 14:51 Uhr in 5 km Tiefe. Von Schäden war in den Quellen nichts zu lesen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/reportan-sismo-magnitud-preliminar-48-veraguas-este-8-diciembre-n6100824"
             }
           ]
         }
