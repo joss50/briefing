@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-15T01:10:08+01:00",
+  "updated": "2026-12-15T19:01:05+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -12,9 +12,16 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-15T20:30:00+01:00",
+      "title": "Handball-EM Frauen: Deutschland – Kroatien",
+      "note": "Hauptrunde in Kattowitz; ZDF/Dyn",
+      "allDay": false
+    },
+    {
+      "country": "de",
       "start": "2026-12-16",
-      "title": "Kabinett: Rentenreform (ursprünglicher Termin)",
-      "note": "Beschluss laut Regierungskreisen vor Weihnachten nicht mehr geplant",
+      "title": "Bundestag: Regierungsbefragung, Kabinett ohne Rentenreform",
+      "note": "Rentenreform laut Koalition auf 2027 vertagt",
       "allDay": true
     },
     {
@@ -29,6 +36,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-17",
       "title": "EZB- und BoE-Zinsentscheid",
       "note": "Donnerstag; BoJ folgt am Freitag",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-17",
+      "title": "Bundestag: Abstimmung u. a. zur TK-Gesetz-Novelle",
+      "note": "Laut Sitzungswochenvorschau; Reservestärkungsgesetz laut Quellen uneinheitlich",
       "allDay": true
     },
     {
@@ -63,7 +77,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-20",
       "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn",
+      "note": "Astronomischer Winterbeginn; am Wochenende Regen, stürmische Böen",
       "allDay": true
     },
     {
@@ -748,39 +762,173 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Bayern-Pleite in Hoffenheim, DAX über 25.000, Pflegereform vor dem Bundesrat, Tauwetter im Anmarsch",
+      "tagline": "Rentenreform auf 2027 vertagt, ZEW-Einbruch, DAX unter Druck, Tauwetter lässt Pegel steigen",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-14T19:00:52+01:00",
+      "updated": "2026-12-15T19:01:05+01:00",
       "lead": {
-        "title": "Bayern verliert in Hoffenheim, DAX hält die 25.000er Marke",
-        "text": "Die TSG Hoffenheim fügte dem FC Bayern mit 3:1 die erste Bundesliga-Niederlage der Saison zu, Dortmund führt mit 30 Punkten. An der Börse hielt der DAX am Montag mit einem Plus von 0,17 % die 25.000 Punkte, getragen von Bayer (+4,8 %) und den Autowerten. Politisch rückt die Pflegereform vor die Länderkammer, zugleich bringt Winterwetter im Nordosten Glätte, während ab Dienstag Tauwetter einsetzt."
+        "title": "Rentenreform vertagt: Koalitionsstreit überschattet den Tag",
+        "text": "Die schwarz-rote Koalition hat die Rentenreform auf 2027 verschoben; Merz, der einen Kabinettsbeschluss vor Weihnachten angekündigt hatte, geriet mit der SPD aneinander. Wirtschaftlich fielen die ZEW-Erwartungen auf 24 Punkte, der DAX schloss 0,85 % tiefer bei 25.141,77 Punkten. Dauerregen und Tauwetter ließen zudem Pegel in Sachsen und im Harz steigen."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "25.358,32",
-          "detail": "+0,17 %; EZB-Entscheid am 17.12."
+          "value": "25.141,77",
+          "detail": "−0,85 %; EZB-Entscheid am Donnerstag"
         },
         {
-          "label": "Hoffenheim – Bayern",
-          "value": "3:1",
-          "detail": "Erste Saisonniederlage der Bayern"
+          "label": "ZEW-Konjunkturerwartungen",
+          "value": "24,0",
+          "detail": "−11,6 Punkte; Lage −38,1"
         },
         {
-          "label": "Handball-EM Frauen",
-          "value": "23:22",
-          "detail": "Sieg gegen Frankreich, 6:0 Punkte"
+          "label": "ifo-Prognose 2026",
+          "value": "1,2 %",
+          "detail": "BIP-Wachstum; Inflation 2027: 3,3 %"
         }
       ],
       "items": [
         {
+          "cat": "pol",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Koalition verschiebt Rentenreform auf 2027",
+          "text": "Nach einem Krisengipfel im Kanzleramt wird die Reform nicht mehr vor Weihnachten im Kabinett beschlossen; geplant ist ein Gesamtpaket samt Kapitalrente. SPD-Fraktionschef Miersch betont, die Reform sei nicht abgesagt, die AfD spricht von einer faktischen Absage.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://t-online.de/nachrichten/deutschland/id_101565978/koalition-haelt-trotz-verschiebung-an-rentenreform-fest.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Streit in der Koalition: Merz attackiert SPD-Arbeitsminister Schweitzer",
+          "text": "In einem ZDF-Interview warf der Kanzler dem Arbeitsminister vor, die Reform nicht mehr in diesem Jahr ins Kabinett gebracht zu haben; in der SPD löste das heftige Reaktionen aus. Vizekanzler Klingbeil nannte den Rentenkompromiss dagegen klug.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101568660/koalition-nach-siegmund-wahl-und-rente-merz-zuendet-den-laden-an-.html"
+            },
+            {
+              "n": "Infranken",
+              "u": "https://www.infranken.de/ratgeber/karriere-geld/rentenreform-verschoben-weihnachten-2026-2027-merz-wunsch-koalition-kapitalrente-art-6414057"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "DAX schließt 0,85 % im Minus bei 25.141,77 Punkten",
+          "text": "Schwache ZEW-Daten und die Vorsicht vor dem Jahreswechsel drückten den Index; der MDax verlor 0,50 % auf 30.073 Punkte. Vor dem EZB-Entscheid am Donnerstag blieben Anleger zurückhaltend.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-12242401"
+            },
+            {
+              "n": "finanzen.net",
+              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "ZEW-Konjunkturerwartungen sinken auf 24 Punkte",
+          "text": "Der Index fiel im Dezember um 11,6 Punkte und damit stärker als erwartet; die Lagebeurteilung sank auf −38,1 Punkte. ZEW-Präsident Wambach nennt eine nachlassende Reformdynamik als Mitursache.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/roundup-deutschland-zew-konjunkturerwartungen-sinken-12241834"
+            },
+            {
+              "n": "finanzen.ch",
+              "u": "https://www.finanzen.ch/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841960"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Heidelberg Materials bricht ein, Rheinmetall gefragt",
+          "text": "Heidelberg Materials verlor nach einem vorsichtigen Pre-Close-Call 7,12 % auf 169,05 Euro und war DAX-Schlusslicht. Rheinmetall gewann 4,11 % auf 834,30 Euro.",
+          "src": [
+            {
+              "n": "wallstreet-online",
+              "u": "https://www.wallstreet-online.de/nachricht/21843990-boersen-tag-dax-druck-rheinmetall-steigt-heidelberg-materials-bricht"
+            },
+            {
+              "n": "boerse.de",
+              "u": "https://www.boerse.de/nachrichten/Heidelberg-Materials-Aktie-rutscht-5Prozent-ab-JPMorgan-senkt-Kursziel/38771420"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Tauwetter und Dauerregen lassen Pegel in Sachsen und im Harz steigen",
+          "text": "An der Zwönitz im Erzgebirge wurde Alarmstufe 1 ausgerufen, die Ilse im Harz erreichte sie kurzzeitig. Laut DWD zieht der Regen im Tagesverlauf nach Osten ab, am Mittwoch bleibt es trocken.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/hochwasser-sachsen-sachsen-anhalt-zwoenitz-ilse-10704010"
+            },
+            {
+              "n": "DWD",
+              "u": "https://www.dwd.de/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Handball-EM: DHB-Frauen treffen am Abend auf Kroatien",
+          "text": "Deutschland führt die Hauptrundengruppe II mit 6:0 Punkten an; Anwurf in Kattowitz ist um 20:30 Uhr, ein Sieg kann den Halbfinaleinzug nahebringen.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://sportschau.de/handball/frauen-em/dhb-frauen-mit-voller-kraft-gegen-kroatien,vorbericht-ger-cro-100.html"
+            },
+            {
+              "n": "DAZN",
+              "u": "https://www.dazn.com/de-DE/news/handball/handball-em-frauen-heute-live-tv-live-stream-uebertragung-kroatien-deutschland/1torzxjlvaafc19vflgshilovi"
+            }
+          ]
+        },
+        {
           "cat": "eco",
           "date": "2026-12-14",
-          "today": true,
+          "title": "ifo senkt Prognose: 1,2 % Wachstum 2026, Inflation steigt",
+          "text": "Das ifo erwartet für 2026 ein Plus von 1,2 % (Herbst: 1,4 %), für 2027 1,1 % und eine Inflation von 3,3 %. Hohe Energiepreise bremsen die Erholung.",
+          "src": [
+            {
+              "n": "ARIVA",
+              "u": "https://www.ariva.de/news/ifo-senkt-konjunkturprognose-und-erwartet-hoehere-inflation-12240223"
+            },
+            {
+              "n": "ifo Institut",
+              "u": "https://www.ifo.de/en/facts/2026-12-14/ifo-economic-forecast-winter-2026-recovery-of-german-economy-resting-on-slim-foundation"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-14",
           "title": "DAX schließt 0,17 % im Plus bei 25.358,32 Punkten",
           "text": "Der Leitindex hielt die 25.000-Punkte-Marke, die er am Freitag zeitweise unterschritten hatte. Die Anleger warteten auf die Zinsentscheide von EZB und Bank of England am Donnerstag; der MDax verlor 0,34 % auf 30.225,60 Punkte.",
           "src": [
@@ -793,7 +941,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-14",
-          "today": true,
           "title": "Bayer führt den DAX an, Autowerte gefragt",
           "text": "Bayer schloss 4,8 % im Plus, nachdem die Aktie nach dem Rückschlag beim Schlaganfall-Kandidaten Milvexian von Bristol Myers Squibb zeitweise über 11 % gestiegen war. Volkswagen legte 3,1 %, BMW 2,7 % und Mercedes 1,8 % zu.",
           "src": [
@@ -806,7 +953,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-14",
-          "today": true,
           "title": "Glätte im Nordosten, sonst Regen und mildere Luft",
           "text": "Der DWD warnte am Morgen in Brandenburg und Mecklenburg vor Schneeglätte und gefrierender Nässe, im übrigen Land fiel verbreitet Regen bei 3 bis 11 Grad. In der Nacht zu Dienstag ist östlich der Linie Rostock–Berlin–Dresden gefrierender Regen möglich.",
           "src": [
@@ -1257,166 +1403,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Deutscher Wetterdienst",
               "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Regierungsbefragung: Merz weist Vorwurf zu Siegmund-Wahl zurück",
-          "text": "Im Bundestag nannte Merz die Behauptung, CDU-Abgeordnete hätten für den AfD-Politiker gestimmt, „infam“; Demokratie und Rechtsstaat könnten nicht abgewählt werden. Die Sitzung wurde mehrfach unterbrochen, die Linke rief „Schämt euch, CDU!“.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/liveblog-regierungsbefragung-kanzler-merz-bundestag-100.html"
-            },
-            {
-              "n": "Tagesspiegel",
-              "u": "https://tagesspiegel.de/politik/liveblog/schamt-euch-cdu-linke-unterbricht-kanzler-merz-bei-der-regierungsbefragung-16376138.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Koalition im Streit: Merz räumt „erheblichen Zeitverzug“ bei der Rente ein",
-          "text": "Ein Kabinettsbeschluss zur Rentenreform vor Weihnachten ist vom Tisch; das Gesamtpaket samt Kapitalrente soll 2027 kommen. Laut t-online sind SPD und Union nach Siegmund-Wahl und Rentenstreit gegenseitig verärgert.",
-          "src": [
-            {
-              "n": "Tagesspiegel/dpa",
-              "u": "https://www.tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://t-online.de/nachrichten/deutschland/innenpolitik/id_101568660/koalition-nach-siegmund-wahl-und-rente-merz-zuendet-den-laden-an-.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Haushalt 2027 beschlossen – Bundesrat entscheidet am 18. Dezember",
-          "text": "Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Am 10. Dezember stehen Reservestärkungsgesetz und Baugesetzbuch-Upgrade zur Abstimmung.",
-          "src": [
-            {
-              "n": "Bundesrat",
-              "u": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
-            },
-            {
-              "n": "das-parlament.de",
-              "u": "https://www.das-parlament.de/inland/bundestag/sitzungswochenvorschau-kw50"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "title": "DAX schließt 0,84 % im Plus bei 25.975,26 Punkten",
-          "text": "Der Index sprang zeitweise über 26.000 Punkte (Tageshoch 26.072), hielt die Marke aber nicht. Im Fokus standen die Fed-Entscheidung am Abend und Broadcom-Zahlen.",
-          "src": [
-            {
-              "n": "dpa-AFX/investing.com",
-              "u": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-3803312"
-            },
-            {
-              "n": "finanzen.net",
-              "u": "https://www.finanzen.net/nachricht/aktien/wdh-roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-bei-26-000-punkten-16110612"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "title": "Exporte sinken im Oktober um 2,1 %",
-          "text": "Die Ausfuhren fielen auf gut 138 Mrd. €, vor allem nach Europa und China. Nach schwachen Aufträgen und Produktion trübt das die Aussichten fürs Schlussquartal.",
-          "src": [
-            {
-              "n": "dpa-AFX/boerse.de",
-              "u": "https://www.boerse.de/nachrichten/dpa-AFX-Ueberblick-KONJUNKTUR-vom-09122026-1700-Uhr/38762111"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "title": "Weniger neue Ausbildungsverträge: −3,5 % auf 459.459",
-          "text": "In Industrie und Handel sank die Zahl sogar um 6,6 %.",
-          "src": [
-            {
-              "n": "dpa-AFX/finanzen.net",
-              "u": "https://www.finanzen.net/nachricht/aktien/dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-16110373"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "title": "Einkommensteuerreform: Merz offen für Teilbeschluss mit Entlastung für Familien",
-          "text": "Laut dpa-AFX könnte die Entlastung zum 1. Januar 2027 vorgezogen werden.",
-          "src": [
-            {
-              "n": "dpa-AFX/ariva.de",
-              "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-09-12-2026-17-00-uhr-12236152"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "title": "Champions League: Dortmund schlägt Inter Mailand 2:1",
-          "text": "Maximilian Beier erzielte in der fünften Minute der Nachspielzeit den Siegtreffer, zuvor hatte Guirassy per Elfmeter ausgeglichen. Dortmund steht auf einem direkten Achtelfinalplatz.",
-          "src": [
-            {
-              "n": "UEFA.com",
-              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/sport/ueberblick/champions-league-dortmund-schlaegt-inter-dank-beier-mit-2-1/70661445"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "title": "Champions League: VfB Stuttgart verliert 0:1 gegen Lille",
-          "text": "Ayase Ueda traf früh nach einem Fehlpass im Aufbau, Stuttgart scheiterte nach der Pause am Pfosten. Es ist die dritte Niederlage in Folge.",
-          "src": [
-            {
-              "n": "UEFA.com",
-              "u": "https://de.uefa.com/uefachampionsleague/news/02ac-2244b37c78b9-96659a6f03c3-1000--champions-league-roundup-dortmund-feiert-last-minute-sieg-/"
-            },
-            {
-              "n": "Diebewertung",
-              "u": "https://www.diebewertung.de/champions-league-am-mittwoch-beier-erloest-dortmund-stuttgart-verliert-real-stuermt-an-die-spitze/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-09",
-          "title": "Glatteis: Warnstufe 3 in Rheinland-Pfalz und Saarland, Unfälle und Schulausfälle",
-          "text": "Auf der A9 in Oberfranken krachte es in einer Stunde sechs- bis siebenmal wegen Blitzeises, in Osthessen fiel an mehreren Schulen der Präsenzunterricht aus. Ab dem Nachmittag soll sich die Lage entspannen.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101566250/glatteis-aktuell-dwd-ruft-warnstufe-rot-aus-wetter-experten-warnen.html"
-            },
-            {
-              "n": "osthessen-news",
-              "u": "https://osthessen-news.de/n11804635/schulamt-meldet-hier-fallt-die-schule-aus-schneefall-in-osthessen.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-09",
-          "title": "Neues Produkthaftungsgesetz in Kraft",
-          "text": "Die erste umfassende Reform seit 1989 erweitert die Haftung der Hersteller auf Software und KI.",
-          "src": [
-            {
-              "n": "news.de",
-              "u": "https://www.news.de/panorama/860216221/neue-gesetze-im-dezember-2026-aktuell-buergergeld-ende-produkthaftung-diese-gesetzesaenderungen-seit-01-12-muessen-verbraucher-kennen/1/"
             }
           ]
         }
