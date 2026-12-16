@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-15T19:01:05+01:00",
+  "updated": "2026-12-16T01:10:07+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-15",
-      "title": "Baseball: Vorbereitung Liga Provincial Panamá Metro startet",
-      "note": "Estadio Rod Carew",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-15T20:30:00+01:00",
@@ -114,6 +107,13 @@ window.BRIEFING_DATA = {
       "title": "Spritpreisdeckel soll für drei Monate starten",
       "note": "Laut Koalition; Gesetzentwurf vom Kabinett am 2.12. beschlossen",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-02",
+      "title": "Neue Sitzungsperiode der Asamblea Nacional beginnt",
+      "note": "Wahlrechtsreformen als Schwerpunkt",
+      "allDay": true
     }
   ],
   "countries": [
@@ -121,39 +121,160 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Tijerino-Anhörung vertagt, Vorsitz der Demokratien-Gemeinschaft, Hafenpläne am Kanal, Shakira ausverkauft",
+      "tagline": "Vizeminister-Rücktritt, US-Erdbebenhilfe, Brandschutzkampagne, Hybrid-Schlepper für den Kanal",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-14T19:10:08-05:00",
+      "updated": "2026-12-15T19:10:07-05:00",
       "lead": {
-        "title": "Tijerino-Anhörung vertagt – Panamá als Gastgeber der Demokratien",
-        "text": "Der Fall des Journalisten Félix Tijerino bekam am Montag eine Wendung: Die Anhörung wurde nach einem Habeas-Corpus-Antrag auf den 21. Januar 2027 verschoben. Diplomatisch stand die Sitzung der Gemeinschaft der Demokratien im Zentrum, bei der Panamá den Vorsitz für 2027 behält. Wirtschaftlich meldete die Kanalbehörde den Dialog mit drei Konzernen über zwei neue Häfen für 2,6 Mrd. US-$."
+        "title": "US-Hilfe für Erdbebenopfer und Rücktritt im Wohnungsministerium",
+        "text": "Am Dienstag standen Hilfen und Personalien im Vordergrund: Die USA finanzieren 900.000 US-$ Einmalzahlungen für 1.946 Familien, die das Beben vom 9. Oktober getroffen hat. Im Wohnungsministerium trat Vizeminister Fernando Méndez Peralta zurück. Die Feuerwehr startete zudem eine Kampagne gegen Vegetationsbrände, und im Parlament zeichnen sich Wahlrechtsreformen als Schwerpunkt für 2027 ab."
       },
       "stats": [
         {
-          "label": "Hafenprojekt Corozal/Telfers",
-          "value": "2,6 Mrd. US-$",
-          "detail": "Dialog mit drei präqualifizierten Konzernen; Vergabe laut Berichten Ende 2027"
+          "label": "US-Erdbebenhilfe",
+          "value": "900.000 US-$",
+          "detail": "375 US-$ Einmalzahlung für 1.946 Familien"
         },
         {
-          "label": "Demokratien-Gemeinschaft",
-          "value": "31 Staaten",
-          "detail": "Panamá behält 2027 den Pro-tempore-Vorsitz"
+          "label": "Vegetationsbrände",
+          "value": ">3.000",
+          "detail": "Einsätze der Bomberos laut TVN, zuvor rund 2.000 im Vorjahr"
         },
         {
-          "label": "Shakira in Panamá",
-          "value": "Ausverkauft",
-          "detail": "Rommel Fernández, 13. Februar 2027, rund 30.000 Plätze"
+          "label": "Hybrid-Schlepper im Kanal",
+          "value": "10 von 10",
+          "detail": "Drei weitere am Montag getauft"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "today": true,
+          "title": "Vizeminister für Wohnungsbau Fernando Méndez Peralta tritt zurück",
+          "text": "Der 2024 von Präsident Mulino ernannte Vizeminister des Miviot legte sein Amt nieder; laut Ministerium aus persönlichen Gründen. Ein Nachfolger wurde bislang nicht genannt, Crítica sieht eine Reihe weiterer Abgänge in der Regierung.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/fernando-mendez-peralta-renuncia-al-cargo-de-viceministro-de-vivienda-JL28016359"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/renuncia-el-viceministro-de-vivienda-fernando-mendez-peralta-AL28016475"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Reformen des Wahlrechts und Kontrolle öffentlicher Gelder prägen Parlamentsagenda 2027",
+          "text": "Der unabhängige Abgeordnete Betserai Richards kündigte an, seine Fraktion stelle Wahlrechtsreformen und die Kontrolle staatlicher Mittel in den Vordergrund. Die nächste ordentliche Sitzungsperiode beginnt am 2. Januar 2027.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/15/panama-reformas-electorales-centraran-sesiones-legislativas-en-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Außenminister leitet OPANAL-Sondersitzung in Panamá",
+          "text": "Canciller Javier Martínez-Acha leitete in der Hauptstadt eine außerordentliche Sitzung der Organisation zum Verbot von Atomwaffen in Lateinamerika; laut Destino Panamá wurden 17 Resolutionen zu Abrüstung und Nichtverbreitung verabschiedet.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-15-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "USA finanzieren 900.000 US-$ Soforthilfe für Erdbebenopfer",
+          "text": "Die US-Botschaft kündigte eine Einmalzahlung von 375 US-$ für 1.946 vom Beben vom 9. Oktober betroffene Familien in Coclé, Herrera, Los Santos und Veraguas an; im Januar soll gezahlt werden. Umgesetzt wird das mit dem Welternährungsprogramm und dem Roten Kreuz.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/terremoto-en-panama-1946-familias-recibiran-un-pago-unico-de-375-en-enero-NL28018621"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/donacion-estados-unidos-permitira-entregar-bonos-afectados-terremoto_1_2275553.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "Bomberos starten Kampagne gegen Vegetationsbrände vor der Trockenzeit",
+          "text": "Die Feuerwehr warnt vor Bränden durch Brandrodung, Müllverbrennung und Lagerfeuer; laut TVN rückte sie bereits zu mehr als 3.000 Vegetationsbränden aus, gegenüber rund 2.000 im Vorjahreszeitraum.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/bomberos-lanzan-campana-frenar-incendios-herbazales-bosques_1_2275571.html"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/cuerpo-bomberos-lanza-campana-prevenir-incendios-masa-vegetal-2027-n6101508"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-15",
+          "today": true,
+          "title": "USA spenden der Sozialversicherung CSS fünf Krankenwagen",
+          "text": "Das Südkommando übergab fünf ausgestattete Ambulanzen im Wert von rund 800.000 US-$ an die CSS.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/estados-unidos-dona-cinco-ambulancias-equipadas-a-la-css-por-800000-DK28001301"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-14",
+          "title": "Kanal tauft drei Hybrid-Schlepper und eröffnet Schwimmsteg in Paraíso",
+          "text": "Isla Galeta, Isla Jicarón und Isla Otoque stoßen zur Kanalflotte; damit sind alle zehn bei Astilleros Armón bestellten Hybridschlepper im Dienst.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/canal-panama-estrenan-tres-nuevos_1_2275380.html"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/tres-remolcadores-hibridos-son-incorporados-a-la-flota-de-la-acp/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-14",
+          "title": "U10-Panamericano: Panamá gewinnt 9:3 gegen Mexiko",
+          "text": "Nach dem 10:0 gegen Puerto Rico legte Panamá in La Chorrera einen weiteren Sieg nach. Am Dienstag stand Brasilien auf dem Programm; ein Ergebnis lag bis zum Abend nicht vor.",
+          "src": [
+            {
+              "n": "RPC",
+              "u": "https://www.rpctv.com/beisbol/panamericano-beisbol-u10-partidos-hoy-martes-15-diciembre-n6101452"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/beisbol/panamericano-de-beisbol-u10-canalero-academia-mariano-rivera-resultado-line-up-brasil-vs-panama_1_2275602.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-14",
           "title": "Tijerino-Anhörung vertagt: Habeas-Corpus-Antrag, neuer Termin 21. Januar 2027",
           "text": "Der Garantierichter Edgar Naterón setzte die für Montag angeordnete Vorführung und Anhörung des Journalisten Félix Tijerino aus, nachdem die Verteidigung Habeas Corpus beantragt hatte. Der neue Termin ist der 21. Januar 2027, 8:30 Uhr, in Plaza Ágora.",
           "src": [
@@ -166,7 +287,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-14",
-          "today": true,
           "title": "Panamá behält 2027 Vorsitz der Gemeinschaft der Demokratien",
           "text": "Bei der 42. Sitzung des Leitungsgremiums in Panamá, geleitet von Außenminister Martínez-Acha, wurde Panamá einstimmig im Pro-tempore-Vorsitz für 2027 bestätigt. Delegationen aus 31 Staaten berieten über Desinformation, Korruption und transnationale Netzwerke.",
           "src": [
@@ -183,7 +303,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-14",
-          "today": true,
           "title": "Kanalbehörde verhandelt mit drei Konzernen über Häfen Corozal und Telfers",
           "text": "Die ACP hat den Dialog mit den drei präqualifizierten Bietern aufgenommen. Das Vorhaben für zwei neue Umschlagterminals umfasst rund 2,6 Mrd. US-$; die Vergabe wird laut Berichten Ende 2027 erwartet.",
           "src": [
@@ -200,7 +319,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-14",
-          "today": true,
           "title": "Shakira-Konzert in Panamá nach einer Stunde ausverkauft",
           "text": "Nach dem freien Verkauf waren die Restkarten für das Konzert am 13. Februar 2027 im Estadio Rommel Fernández in rund einer Stunde vergriffen. Das Stadion fasst etwa 30.000 Besucher.",
           "src": [
@@ -217,7 +335,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-14",
-          "today": true,
           "title": "Internetausfall legt Plattformen der Sozialversicherung CSS lahm",
           "text": "Ein Störung beim Internetanbieter beeinträchtigt einige digitale Plattformen der CSS. Techniker arbeiten mit dem Provider an der Behebung; Umfang und Dauer nannte die CSS nicht.",
           "src": [
@@ -234,7 +351,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-14",
-          "today": true,
           "title": "MiAmbiente entdeckt weiteres illegales Bergbaulager im Donoso-Gebiet",
           "text": "Bei Einsätzen in den Schutzgebieten Donoso und Omar Torrijos wurden ein neues Camp und neun Pumpen gefunden; vier Personen wurden festgenommen. Die Behörde will die Überwachung verstärken.",
           "src": [
@@ -469,78 +585,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-10",
-          "title": "Belgien beginnt Beitritt zum Neutralitätsprotokoll des Kanals",
-          "text": "Bei einem Treffen mit Mulino kündigte Belgien den Beitritt zum Neutralitätsprotokoll des Panamakanals an.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/belgica-inicia-tramite-para-adherirse-al-protocolo-de-neutralidad-del-canal-de-panama-AI27940617"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/10/belgica-inicia-adhesion-a-tratado-de-neutralidad-del-canal-de-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-10",
-          "title": "Hackerangriff auf Minsa: Staatsanwaltschaft ermittelt",
-          "text": "Das Gesundheitsministerium bestätigte einen Angriff auf Überwachungs- und Impfregister; Medien nennen bis zu 2,4 Mio. betroffene Datensätze.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/10/ataque-informatico-al-ministerio-de-salud-de-panama-compromete-datos-personales-y-registros-de-vacunacion/"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/ministerio-publico-investiga-vulneracion-datos-minsa-fernandoboydgalindo_1_2274856.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Staatsanwaltschaft zieht Korruptionsbilanz: 12,1 Mio. US-$ zurückgeholt",
-          "text": "Generalstaatsanwalt Luis Carlos Gómez Rudy meldete mehr als 7.000 Verfahren bei den Antikorruptions-Staatsanwaltschaften und 2.138 Anklagen; er will der Asamblea neue Gesetzentwürfe vorlegen. Die Zahlen weichen je nach Medium leicht ab (Telemetro nennt über 7.700 Verfahren).",
-          "src": [
-            {
-              "n": "Panamá América",
-              "u": "https://www.panamaamerica.com.pa/sociedad/ministerio-publico-recupera-121-millones-en-investigaciones-por-corrupcion-1283172"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/la-corrupcion-sigue-galopando-panama-fiscalias-tramitan-mas-7000-causas-n6100947"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Gewerkschafter werfen der Justiz politische Verfolgung vor",
-          "text": "Juristen und Gewerkschaftsführer kündigten Anzeigen gegen die Staatsanwaltschaft an. Es handelt sich um Vorwürfe einer Seite.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/09/denuncian-en-panama-persecucion-politica-contra-dirigentes-sindicales/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-09",
-          "title": "Odebrecht-Urteil lässt weiter auf sich warten",
-          "text": "Laut TVN hat die Richterin im Fall Odebrecht und Blue Apple mehr als neun Monate nach der letzten Anhörung noch kein Urteil gesprochen; im Ifarhu-Fall wird ein Schaden von 76,2 Mio. US-$ beziffert.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/corrupcion-cemis-auxilios-ifarhu-odebrecht-blue-apple-panama_1_2274654.html"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-12",
           "title": "Stadt erwartet 15 Mio. US-$ Wirtschaftseffekt durch Weihnachtsparade",
@@ -569,50 +613,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "Kabinett billigt IDB-Kredit über 300 Mio. US-$ für Energiewende",
-          "text": "Der Ministerrat genehmigte ein Darlehen zur Förderung der Energiewende.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/mef-consejo-gabinete-aprueba-prestamo-300-millones-impulsar-la-transicion-energetica-panama-n6101004"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "Metro schreibt 30,5 Mio. US-$ für Reparatur des Tunnels der Linie 1 aus",
-          "text": "Die Ausschreibung hat eine Laufzeit von 60 Monaten.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/metro-licita-305-millones-para-reparar-tunel-de-linea-1-PO27928689"
-            },
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/metro-de-panama-licita-30-5-millones-para-rehabilitar-el-tunel-de-la-linea-1/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-09",
-          "title": "MEF-Forum zu öffentlichen Investitionen; Moody’s sieht Ausblick stabil",
-          "text": "Regierung und Privatsektor berieten über Projekte wie Río Indio und Häfen. Moody’s bestätigte Baa3 mit stabilem Ausblick und erwartet 5 % Wachstum.",
-          "src": [
-            {
-              "n": "Metro Libre",
-              "u": "https://www.metrolibre.com/nacionales/el-mef-reunio-a-sectores-publico-y-privado-para-analizar-el-futuro-de-las-inversiones-publicas-en-panama-LL27795961"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/06/panama-busca-recuperar-grado-de-inversion-y-contener-deuda-publica/"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-12-11",
           "title": "U15-Basketballer holen Silber bei der Centrobásket",
@@ -621,30 +621,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Prensa",
               "u": "https://www.prensa.com/deportes/la-seleccion-panamena-u15-se-quedo-con-la-medalla-de-plata-en-el-centrobasket/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-10",
-          "title": "U16-Fußballerinnen verlieren 0:5 in El Salvador",
-          "text": "Im UNCAF-Turnier in Santa Tecla spielte Panamá nach einem Platzverweis in Unterzahl; die Torhüterin hielt einen Elfmeter.",
-          "src": [
-            {
-              "n": "elsalvador.com",
-              "u": "https://www.elsalvador.com/deportes/futbol/selecta-femenina-sub-15-uncaf/1308304/2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-09",
-          "title": "Jahresabschluss in Cusco: Panamá verliert 0:4 gegen Peru",
-          "text": "Im Länderspiel ging es laut Trainer vor allem um die Sichtung von Talenten mit Blick auf 2030.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/10/panama-se-quedo-sin-oxigeno-en-cusco-y-cerro-el-ano-con-una-goleada-de-4-0-ante-peru/"
             }
           ]
         },
@@ -741,18 +717,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Estrella",
               "u": "https://www.laestrella.com.pa/panama/informacion-util/clima-en-panama-pronostico-para-este-viernes-11-de-diciembre-CJ27954204"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-10",
-          "title": "Camino de Cruces wieder offen, Malaria-Ausbruch unter Kontrolle",
-          "text": "Meldung aus dem Tagesüberblick von Destino Panamá.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-10-de-diciembre-de-2026/"
             }
           ]
         }
