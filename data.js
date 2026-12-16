@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-16T01:10:07+01:00",
+  "updated": "2026-12-16T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-15T20:30:00+01:00",
-      "title": "Handball-EM Frauen: Deutschland – Kroatien",
-      "note": "Hauptrunde in Kattowitz; ZDF/Dyn",
-      "allDay": false
-    },
-    {
-      "country": "de",
-      "start": "2026-12-16",
-      "title": "Bundestag: Regierungsbefragung, Kabinett ohne Rentenreform",
-      "note": "Rentenreform laut Koalition auf 2027 vertagt",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-17",
@@ -35,7 +21,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-17",
       "title": "Bundestag: Abstimmung u. a. zur TK-Gesetz-Novelle",
-      "note": "Laut Sitzungswochenvorschau; Reservestärkungsgesetz laut Quellen uneinheitlich",
+      "note": "Laut Sitzungswochenvorschau",
       "allDay": true
     },
     {
@@ -68,9 +54,16 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-19T18:30:00+01:00",
+      "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
+      "note": "Gottesdienst, Reden von Steinmeier und Wegner; 20:02 Uhr Glockengeläut; Livestream",
+      "allDay": false
+    },
+    {
+      "country": "de",
       "start": "2026-12-20",
       "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn; am Wochenende Regen, stürmische Böen",
+      "note": "Astronomischer Winterbeginn; laut t-online am Wochenende stürmisch",
       "allDay": true
     },
     {
@@ -726,35 +719,137 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Rentenreform auf 2027 vertagt, ZEW-Einbruch, DAX unter Druck, Tauwetter lässt Pegel steigen",
+      "tagline": "Breitscheidplatz-Gedenken, Regierungserklärung abgesagt, DAX unter 25.000, Handball-Frauen im EM-Halbfinale",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-15T19:01:05+01:00",
+      "updated": "2026-12-16T19:05:00+01:00",
       "lead": {
-        "title": "Rentenreform vertagt: Koalitionsstreit überschattet den Tag",
-        "text": "Die schwarz-rote Koalition hat die Rentenreform auf 2027 verschoben; Merz, der einen Kabinettsbeschluss vor Weihnachten angekündigt hatte, geriet mit der SPD aneinander. Wirtschaftlich fielen die ZEW-Erwartungen auf 24 Punkte, der DAX schloss 0,85 % tiefer bei 25.141,77 Punkten. Dauerregen und Tauwetter ließen zudem Pegel in Sachsen und im Harz steigen."
+        "title": "Zehn Jahre nach Breitscheidplatz: Bundestag gedenkt, DAX fällt unter 25.000",
+        "text": "Der Bundestag befasste sich in einer Aktuellen Stunde mit dem zehnten Jahrestag des Anschlags auf dem Berliner Breitscheidplatz; das offizielle Gedenken folgt am 19. Dezember. Kanzler Merz sagte seine für Mittwoch geplante Regierungserklärung ab, sie soll im Januar nachgeholt werden. An der Börse rutschte der DAX um 1,27 % auf 24.823 Punkte und damit unter die 200-Tage-Linie."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "25.141,77",
-          "detail": "−0,85 %; EZB-Entscheid am Donnerstag"
+          "value": "24.823,37",
+          "detail": "−1,27 %; unter 25.000 und 200-Tage-Linie, EZB-Entscheid am Donnerstag"
         },
         {
-          "label": "ZEW-Konjunkturerwartungen",
-          "value": "24,0",
-          "detail": "−11,6 Punkte; Lage −38,1"
+          "label": "MDax-Schluss",
+          "value": "29.778,89",
+          "detail": "−0,98 %; 34 DAX-Werte im Minus, Rheinmetall −5,2 %"
         },
         {
-          "label": "ifo-Prognose 2026",
-          "value": "1,2 %",
-          "detail": "BIP-Wachstum; Inflation 2027: 3,3 %"
+          "label": "Handball-EM Frauen",
+          "value": "38:20",
+          "detail": "Rekordsieg gegen Kroatien (Dienstag), erstmals seit 18 Jahren im Halbfinale"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Bundestag: Aktuelle Stunde zum zehnten Jahrestag des Breitscheidplatz-Anschlags",
+          "text": "Das Parlament debattierte über Lehren und Folgen des Anschlags von 2016. Das offizielle Gedenken in Berlin mit Bundespräsident Steinmeier und Bürgermeister Wegner findet am 19. Dezember statt.",
+          "src": [
+            {
+              "n": "Deutscher Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-breitscheidplatz-1245300"
+            },
+            {
+              "n": "Tagesspiegel (dpa)",
+              "u": "https://www.tagesspiegel.de/berlin/dpa-gedenken-an-opfer-10-jahrestag-steinmeier-bei-gedenken-zum-terroranschlag-16309189.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Merz sagt Regierungserklärung ab – neuer Termin im Januar",
+          "text": "Das Kanzleramt verweist auf den verzögerten EU-Haushalt 2028–2034; die Erklärung soll vor dem Europäischen Rat im Januar folgen.",
+          "src": [
+            {
+              "n": "netz-trends.de",
+              "u": "https://www.netz-trends.de/regierungserklaerung-merz-abgesagt-dezember-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Bundestag: Regierungsbefragung mit Schweitzer und Rainer, erste Lesung zum Schutz des Gemeinwesens",
+          "text": "Arbeitsminister Schweitzer und Agrarminister Rainer standen Rede und Antwort. Auf der Tagesordnung standen zudem die erste Lesung der Strafrechtsänderung und AfD-Anträge zu Spritsteuer und Spritpreisen.",
+          "src": [
+            {
+              "n": "Deutscher Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-fragestunde-1154886"
+            },
+            {
+              "n": "mitmischen.de",
+              "u": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "DAX schließt 1,27 % im Minus bei 24.823,37 Punkten",
+          "text": "Zins- und Konjunktursorgen sowie Zweifel an der Rentabilität der KI-Investitionen drückten den Index unter die 25.000er-Marke. Der MDax verlor 0,98 % auf 29.778,89 Punkte.",
+          "src": [
+            {
+              "n": "ARIVA/dpa-AFX",
+              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-27-prozent-tiefer-wegen-zins-und-konjunktursorgen/70679416"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Rheinmetall verliert trotz neuem Flugabwehrauftrag rund 5 %",
+          "text": "Der Konzern meldete einen Skyranger-35-Auftrag, die Aktie fiel dennoch und war größter DAX-Verlierer. Infineon, adidas und Hannover Rück zählten zu den wenigen Gewinnern.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-adidas-hannover-rueck-vorn-rheinmetall-vw-siemens"
+            },
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-16-rheinmetall-faellt-trotz-neuem-flugabwehrauftrag-40338625-19-26593231"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Ungewöhnlich mild: bis 14 Grad am Oberrhein, Nebel im Süden",
+          "text": "Eine Tiefdruckzone bringt milde Meeresluft in den Nordwesten, an der Donau bleibt es im Nebel bei kaum über 3 Grad. Am Wochenende droht laut t-online Sturm mit schweren Böen an der Nordsee.",
+          "src": [
+            {
+              "n": "Proplanta",
+              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/wettervorhersage-fuer-deutschland-16-12-2026_article1797431926.html"
+            },
+            {
+              "n": "wetter.com",
+              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-mittwoch-16-dezember-2026-nebel-im-sueden-sonne-in-thueringen-und-sachsen-ungewoehnlich-milde-temperaturen_aid_6b20e2fefe6ae4d68b012825.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://t-online.de/nachrichten/panorama/wetter/id_101578286/wetter-sturm-ruettelt-an-weihnachtsmaerkten-hier-wird-es-ungemuetlich.html"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-15",
@@ -860,17 +955,16 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-15",
-          "today": true,
-          "title": "Handball-EM: DHB-Frauen treffen am Abend auf Kroatien",
-          "text": "Deutschland führt die Hauptrundengruppe II mit 6:0 Punkten an; Anwurf in Kattowitz ist um 20:30 Uhr, ein Sieg kann den Halbfinaleinzug nahebringen.",
+          "title": "Handball-EM: DHB-Frauen schlagen Kroatien 38:20 und stehen im Halbfinale",
+          "text": "Der deutsche Rekordsieg bei einer EM bringt den ersten Halbfinaleinzug seit 18 Jahren; es war der sechste Sieg im sechsten Turnierspiel. Offen ist noch das letzte Hauptrundenspiel gegen die Niederlande um den Gruppensieg.",
           "src": [
             {
               "n": "Sportschau",
-              "u": "https://sportschau.de/handball/frauen-em/dhb-frauen-mit-voller-kraft-gegen-kroatien,vorbericht-ger-cro-100.html"
+              "u": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html"
             },
             {
-              "n": "DAZN",
-              "u": "https://www.dazn.com/de-DE/news/handball/handball-em-frauen-heute-live-tv-live-stream-uebertragung-kroatien-deutschland/1torzxjlvaafc19vflgshilovi"
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/handball/em/2026/handball-em-deutschland-schlaegt-kroatien-mit-rekordergebnis-3820-dhb-frauen-erstmals-seit-18-jahren-im-halbfinale_sto23365014/story.shtml"
             }
           ]
         },
@@ -1267,106 +1361,6 @@ window.BRIEFING_DATA = {
             {
               "n": "t-online",
               "u": "https://www.t-online.de/nachrichten/deutschland/id_101572660/pflegereform-2027-bundestag-beschliesst-erste-stufe-der-neuregelung.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-10",
-          "title": "Bundestag beschließt „Baugesetzbuch-Upgrade“",
-          "text": "Mit den Stimmen von Union und SPD erklärt der Bundestag den Wohnungsbau zum überragenden öffentlichen Interesse und strafft Bauleitplanverfahren. AfD, Grüne und Linke stimmten dagegen.",
-          "src": [
-            {
-              "n": "regionalheute.de",
-              "u": "https://regionalheute.de/bundestag-beschliesst-baugesetzbuch-upgrade-1796894702/"
-            },
-            {
-              "n": "Epoch Times",
-              "u": "https://www.epochtimes.de/politik/deutschland/bundestag-beschliesst-baugesetzbuch-upgrade-a5686491.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-10",
-          "title": "Reservestärkungsgesetz von der Tagesordnung abgesetzt",
-          "text": "Der Bundestag hat die für heute geplante Abstimmung über das Reservestärkungsgesetz abgesetzt. Einen Grund oder neuen Termin nennt der Bundestag nicht.",
-          "src": [
-            {
-              "n": "Deutscher Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-reservestaerkungsgesetz-1238530"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-10",
-          "title": "Ministerpräsidentenkonferenz: Siegmund erstmals dabei",
-          "text": "Bund und Länder berieten mit Kanzler Merz am Nachmittag über Staatsmodernisierung, Energiepolitik und Verteidigungsfähigkeit. Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) nahm erstmals teil; Ergebnisse lagen bis zum Abend nicht vor.",
-          "src": [
-            {
-              "n": "Stuttgarter Zeitung",
-              "u": "https://www.stuttgarter-zeitung.de/politik/ministerpraesidentenkonferenz-in-berlin-ulrich-siegmund-trifft-heute-auf-friedrich-merz-79839764.html"
-            },
-            {
-              "n": "Bundeskanzler.de",
-              "u": "https://www.bundeskanzler.de/bk-de/friedrich-merz/terminkalender-merz"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "DAX schließt 1,43 % im Minus bei 25.605,05 Punkten",
-          "text": "Zins- und KI-Sorgen sowie schwache US-Börsen belasteten den Leitindex. Rheinmetall gewann gut 3 %, SAP, Brenntag, Fresenius, adidas und BASF verloren je knapp 3 % oder mehr.",
-          "src": [
-            {
-              "n": "finanzen.net (dpa-AFX)",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112525"
-            },
-            {
-              "n": "MarketScreener",
-              "u": "https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-autowerte-ziehen-dax-nach-unten-rheinmetall-stuetzt-ce7850d8db8bf72d"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "Inflationsrate im November bei 2,6 % bestätigt",
-          "text": "Destatis bestätigt die vorläufige Zahl; im Oktober waren es 2,8 %. Energie liegt 9,6 % über Vorjahr, die Kerninflation beträgt 2,2 %.",
-          "src": [
-            {
-              "n": "Statistisches Bundesamt",
-              "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
-            },
-            {
-              "n": "Handelsblatt",
-              "u": "https://handelsblatt.com/politik/konjunktur/verbraucherpreise-inflationsrate-im-november-sinkt-weiter/100276624.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-10",
-          "title": "RWI senkt Wachstumsprognose: 1,3 % für 2026, 0,9 % für 2027",
-          "text": "Kern der Schwäche sei, dass Unternehmen im Inland kaum investieren; für 2028 erwartet das Institut 0,4 %.",
-          "src": [
-            {
-              "n": "supertipp-online",
-              "u": "https://supertipp-online.de/nachrichten/nrw/rwi-firmen-investieren-kaum-konjunktur-fasst-keinen-tritt-id622337"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-10",
-          "title": "DWD: Glätte, Dauerregen in Mittelgebirgen und Sturmböen",
-          "text": "Der Deutsche Wetterdienst warnt anfangs gebietsweise vor Glätte; die Schneefallgrenze steigt, in einigen Mittelgebirgen gibt es bis Freitagfrüh Dauerregen und in Hochlagen Sturmböen.",
-          "src": [
-            {
-              "n": "Deutscher Wetterdienst",
-              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
             }
           ]
         }
