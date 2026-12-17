@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-17T01:10:08+01:00",
+  "updated": "2026-12-17T19:00:57+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-17",
-      "title": "EZB- und BoE-Zinsentscheid",
-      "note": "Donnerstag; BoJ folgt am Freitag",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-17",
-      "title": "Bundestag: Abstimmung u. a. zur TK-Gesetz-Novelle",
-      "note": "Laut Sitzungswochenvorschau",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-17",
@@ -35,7 +21,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-18",
       "title": "Bundesrat: Haushalt 2027, Pflege- und Wohngeldgesetz",
-      "note": "Plenarsitzung",
+      "note": "Plenarsitzung mit 66 Tagesordnungspunkten",
       "allDay": true
     },
     {
@@ -54,6 +40,20 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-18T17:45:00+01:00",
+      "title": "Handball-EM Frauen: Halbfinale Deutschland – Ungarn",
+      "note": "Live im ZDF",
+      "allDay": false
+    },
+    {
+      "country": "de",
+      "start": "2026-12-18T20:30:00+01:00",
+      "title": "Bundesliga, 14. Spieltag: Bayern München – Werder Bremen",
+      "note": "Auftakt des Spieltags",
+      "allDay": false
+    },
+    {
+      "country": "de",
       "start": "2026-12-19T18:30:00+01:00",
       "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
       "note": "Gottesdienst, Reden von Steinmeier und Wegner; 20:02 Uhr Glockengeläut; Livestream",
@@ -61,9 +61,16 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-20",
+      "start": "2026-12-21",
       "title": "Winteranfang",
       "note": "Astronomischer Winterbeginn; laut t-online am Wochenende stürmisch",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-23",
+      "title": "Höhere EZB-Leitzinsen gelten",
+      "note": "Einlagensatz 2,75 %",
       "allDay": true
     },
     {
@@ -90,8 +97,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2027-01-01",
-      "title": "Spritpreisdeckel soll für drei Monate starten",
-      "note": "Laut Koalition; Gesetzentwurf vom Kabinett am 2.12. beschlossen",
+      "title": "Spritpreisdeckel soll starten, 12-Uhr-Regel entfällt",
+      "note": "Bundestag beschloss das Gesetz am 11.12.; Bundesrat am 18.12.",
       "allDay": true
     },
     {
@@ -738,39 +745,157 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Breitscheidplatz-Gedenken, Regierungserklärung abgesagt, DAX unter 25.000, Handball-Frauen im EM-Halbfinale",
+      "tagline": "Mietrechtsreform im Bundestag, EZB erhöht auf 2,75 %, DAX-Erholung, Handball-Frauen Gruppensieger",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-16T19:05:00+01:00",
+      "updated": "2026-12-17T19:00:57+01:00",
       "lead": {
-        "title": "Zehn Jahre nach Breitscheidplatz: Bundestag gedenkt, DAX fällt unter 25.000",
-        "text": "Der Bundestag befasste sich in einer Aktuellen Stunde mit dem zehnten Jahrestag des Anschlags auf dem Berliner Breitscheidplatz; das offizielle Gedenken folgt am 19. Dezember. Kanzler Merz sagte seine für Mittwoch geplante Regierungserklärung ab, sie soll im Januar nachgeholt werden. An der Börse rutschte der DAX um 1,27 % auf 24.823 Punkte und damit unter die 200-Tage-Linie."
+        "title": "Mietrechtsreform beschlossen, EZB erhöht Zinsen, DAX erholt sich",
+        "text": "Der Bundestag beschloss die Mietrechtsreform mit gedeckelten Indexmieten und begrenztem Möblierungszuschlag und stimmte der Novelle für den Glasfaser- und Mobilfunkausbau zu. Die EZB hob den Einlagensatz zum dritten Mal in diesem Jahr auf 2,75 % an; der DAX erholte sich dennoch um 1,42 % auf 25.175,51 Punkte. Die Handball-Frauen gewannen ihre Hauptrunde mit 31:29 gegen die Niederlande."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "24.823,37",
-          "detail": "−1,27 %; unter 25.000 und 200-Tage-Linie, EZB-Entscheid am Donnerstag"
+          "value": "25.175,51",
+          "detail": "+1,42 %; zurück über der 200-Tage-Linie, MDax 29.932,34 (+0,52 %)"
         },
         {
-          "label": "MDax-Schluss",
-          "value": "29.778,89",
-          "detail": "−0,98 %; 34 DAX-Werte im Minus, Rheinmetall −5,2 %"
+          "label": "EZB-Einlagensatz",
+          "value": "2,75 %",
+          "detail": "+0,25 Punkte, dritte Erhöhung 2026; gilt ab 23. Dezember"
         },
         {
           "label": "Handball-EM Frauen",
-          "value": "38:20",
-          "detail": "Rekordsieg gegen Kroatien (Dienstag), erstmals seit 18 Jahren im Halbfinale"
+          "value": "31:29",
+          "detail": "Sieg gegen die Niederlande, Gruppensieg; Halbfinale am Freitag gegen Ungarn"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "today": true,
+          "title": "Bundestag beschließt Mietrechtsreform: Indexmieten gedeckelt, Möblierungszuschlag begrenzt",
+          "text": "Union und SPD stimmten dem Gesetz zu, Grüne und AfD dagegen, die Linke enthielt sich. In angespannten Märkten wirken Indexmieterhöhungen über 3 % jährlich nur zur Hälfte; im vereinfachten Modernisierungsverfahren steigt die Grenze von 10.000 auf 20.000 Euro. Der Bundesrat muss sich noch damit befassen.",
+          "src": [
+            {
+              "n": "Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
+            },
+            {
+              "n": "beck-aktuell",
+              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/mietrechtsreform-bundestag-mietpreisbremse-mieterschuttz-2026-12-17"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Bundestag stimmt für schnelleren Glasfaser- und Mobilfunkausbau (TKG-Novelle)",
+          "text": "Die Novelle des Telekommunikationsgesetzes passt das deutsche Recht an die EU-Gigabit-Verordnung an; strittig blieben zuletzt die Kosten für Mieter und Vermieter. Das Reservestärkungsgesetz stand ebenfalls zur Abstimmung, ein Ergebnis lag nicht vor.",
+          "src": [
+            {
+              "n": "Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-telekommunikationsgesetz-1244626"
+            },
+            {
+              "n": "netz-trends.de",
+              "u": "https://www.netz-trends.de/glasfaserausbau-bundestag-abstimmung-dezember-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "EZB hebt Leitzinsen um 0,25 Punkte an – Einlagensatz 2,75 %",
+          "text": "Es ist die dritte Erhöhung 2026; die EZB begründet sie mit einem hartnäckigeren Energieschock. Hauptrefinanzierungssatz 2,90 %, Spitzenrefinanzierungssatz 3,15 %, gültig ab 23. Dezember.",
+          "src": [
+            {
+              "n": "EZB",
+              "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
+            },
+            {
+              "n": "cash-online",
+              "u": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "DAX erholt sich um 1,42 % auf 25.175,51 Punkte",
+          "text": "Trotz der Zinserhöhung stützte die Erholung der US-Techwerte, besonders KI-Titel; der Index stieg wieder über die 200-Tage-Linie. Der MDax legte 0,52 % auf 29.932,34 Punkte zu.",
+          "src": [
+            {
+              "n": "dpa-AFX (finanzen.at)",
+              "u": "https://www.finanzen.at/nachrichten/aktien/optimismus-in-frankfurt-dax-schlussendlich-in-gruen-1036846252"
+            },
+            {
+              "n": "investing.com (dpa-AFX)",
+              "u": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-ezbzinserhohung-3816715"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Infineon und Siemens Energy führen die DAX-Gewinner an, Deutsche Börse hinten",
+          "text": "Zur Mittagszeit lagen Infineon rund 5,7 % und Siemens Energy rund 5,3 % vorn; Schlusslichter waren Bayer und Deutsche Börse. Zum Handelsschluss verlor die Deutsche Börse 1,9 %.",
+          "src": [
+            {
+              "n": "wallstreet-online",
+              "u": "https://www.wallstreet-online.de/nachricht/21855390-top-flop-dax-17-12-2026-aktien-bewegen-staerksten"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-check-am-mittag-infineon-und-siemens-energy-heben-ab-bayer-und-deutsche"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Handball-EM: DHB-Frauen schlagen Niederlande 31:29 und werden Hauptrundensieger",
+          "text": "Im letzten Hauptrundenspiel sicherte sich das Team den Gruppensieg und umgeht damit Norwegen bis zu einem möglichen Finale. Im Halbfinale wartet am Freitag (17:45 Uhr, live im ZDF) Ungarn.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-niederlande-deutschland-hauptrunde-100.html"
+            },
+            {
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/handball/em/2026/dank-filter-show-dhb-frauen-holen-hauptrundensieg_sto23365322/story.shtml"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Ungewöhnlich mild: bis 14 Grad im Breisgau, im Südosten Frost und Nebel",
+          "text": "Der DWD warnt im Südosten vor nächtlichem Frost und Nebel mit regionaler Glätte, auf den Bergen wird es windig bis stürmisch. Weiße Weihnachten sind in den meisten Regionen unwahrscheinlich, am Wochenende bleibt es wolkig mit zeitweise Regen.",
+          "src": [
+            {
+              "n": "Tagesspiegel (dpa)",
+              "u": "https://tagesspiegel.de/gesellschaft/panorama/dpa-wettervorhersage-wetter-sehr-mild-bis-14-grad-moglich-16421301.html"
+            },
+            {
+              "n": "wetteronline",
+              "u": "https://wetteronline.de/wetterticker/wetter-in-deutschland-wetter-am-donnerstag-zweigeteilt--0148daac-aa1e-4444-834f-e8a768799444"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
           "title": "Bundestag: Aktuelle Stunde zum zehnten Jahrestag des Breitscheidplatz-Anschlags",
           "text": "Das Parlament debattierte über Lehren und Folgen des Anschlags von 2016. Das offizielle Gedenken in Berlin mit Bundespräsident Steinmeier und Bürgermeister Wegner findet am 19. Dezember statt.",
           "src": [
@@ -787,7 +912,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-16",
-          "today": true,
           "title": "Merz sagt Regierungserklärung ab – neuer Termin im Januar",
           "text": "Das Kanzleramt verweist auf den verzögerten EU-Haushalt 2028–2034; die Erklärung soll vor dem Europäischen Rat im Januar folgen.",
           "src": [
@@ -800,7 +924,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-16",
-          "today": true,
           "title": "Bundestag: Regierungsbefragung mit Schweitzer und Rainer, erste Lesung zum Schutz des Gemeinwesens",
           "text": "Arbeitsminister Schweitzer und Agrarminister Rainer standen Rede und Antwort. Auf der Tagesordnung standen zudem die erste Lesung der Strafrechtsänderung und AfD-Anträge zu Spritsteuer und Spritpreisen.",
           "src": [
@@ -817,7 +940,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-16",
-          "today": true,
           "title": "DAX schließt 1,27 % im Minus bei 24.823,37 Punkten",
           "text": "Zins- und Konjunktursorgen sowie Zweifel an der Rentabilität der KI-Investitionen drückten den Index unter die 25.000er-Marke. Der MDax verlor 0,98 % auf 29.778,89 Punkte.",
           "src": [
@@ -834,7 +956,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-16",
-          "today": true,
           "title": "Rheinmetall verliert trotz neuem Flugabwehrauftrag rund 5 %",
           "text": "Der Konzern meldete einen Skyranger-35-Auftrag, die Aktie fiel dennoch und war größter DAX-Verlierer. Infineon, adidas und Hannover Rück zählten zu den wenigen Gewinnern.",
           "src": [
@@ -851,7 +972,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-16",
-          "today": true,
           "title": "Ungewöhnlich mild: bis 14 Grad am Oberrhein, Nebel im Süden",
           "text": "Eine Tiefdruckzone bringt milde Meeresluft in den Nordwesten, an der Donau bleibt es im Nebel bei kaum über 3 Grad. Am Wochenende droht laut t-online Sturm mit schweren Böen an der Nordsee.",
           "src": [
@@ -871,8 +991,19 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "pol",
+          "date": "2026-12-16",
+          "title": "AfD und BSW wollen in Sachsen-Anhalt den Medienstaatsvertrag kündigen",
+          "text": "Nach langen Übergangsfristen könnte der Schritt weitreichende Folgen für den öffentlich-rechtlichen Rundfunk haben.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/video/heute-in-deutschland"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
           "date": "2026-12-15",
-          "today": true,
           "title": "Koalition verschiebt Rentenreform auf 2027",
           "text": "Nach einem Krisengipfel im Kanzleramt wird die Reform nicht mehr vor Weihnachten im Kabinett beschlossen; geplant ist ein Gesamtpaket samt Kapitalrente. SPD-Fraktionschef Miersch betont, die Reform sei nicht abgesagt, die AfD spricht von einer faktischen Absage.",
           "src": [
@@ -889,7 +1020,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-15",
-          "today": true,
           "title": "Streit in der Koalition: Merz attackiert SPD-Arbeitsminister Schweitzer",
           "text": "In einem ZDF-Interview warf der Kanzler dem Arbeitsminister vor, die Reform nicht mehr in diesem Jahr ins Kabinett gebracht zu haben; in der SPD löste das heftige Reaktionen aus. Vizekanzler Klingbeil nannte den Rentenkompromiss dagegen klug.",
           "src": [
@@ -906,7 +1036,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-15",
-          "today": true,
           "title": "DAX schließt 0,85 % im Minus bei 25.141,77 Punkten",
           "text": "Schwache ZEW-Daten und die Vorsicht vor dem Jahreswechsel drückten den Index; der MDax verlor 0,50 % auf 30.073 Punkte. Vor dem EZB-Entscheid am Donnerstag blieben Anleger zurückhaltend.",
           "src": [
@@ -923,7 +1052,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-15",
-          "today": true,
           "title": "ZEW-Konjunkturerwartungen sinken auf 24 Punkte",
           "text": "Der Index fiel im Dezember um 11,6 Punkte und damit stärker als erwartet; die Lagebeurteilung sank auf −38,1 Punkte. ZEW-Präsident Wambach nennt eine nachlassende Reformdynamik als Mitursache.",
           "src": [
@@ -940,7 +1068,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-15",
-          "today": true,
           "title": "Heidelberg Materials bricht ein, Rheinmetall gefragt",
           "text": "Heidelberg Materials verlor nach einem vorsichtigen Pre-Close-Call 7,12 % auf 169,05 Euro und war DAX-Schlusslicht. Rheinmetall gewann 4,11 % auf 834,30 Euro.",
           "src": [
@@ -957,7 +1084,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-15",
-          "today": true,
           "title": "Tauwetter und Dauerregen lassen Pegel in Sachsen und im Harz steigen",
           "text": "An der Zwönitz im Erzgebirge wurde Alarmstufe 1 ausgerufen, die Ilse im Harz erreichte sie kurzzeitig. Laut DWD zieht der Regen im Tagesverlauf nach Osten ab, am Mittwoch bleibt es trocken.",
           "src": [
@@ -984,6 +1110,18 @@ window.BRIEFING_DATA = {
             {
               "n": "Eurosport",
               "u": "https://www.eurosport.de/handball/em/2026/handball-em-deutschland-schlaegt-kroatien-mit-rekordergebnis-3820-dhb-frauen-erstmals-seit-18-jahren-im-halbfinale_sto23365014/story.shtml"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-15",
+          "title": "Polizei räumt mehrere Wohnungen im Haus Rigaer Straße 94 in Berlin",
+          "text": "Die Polizei war mit einem Großaufgebot im seit Jahren teils von Linksautonomen besetzten Haus im Einsatz.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/video/heute-in-deutschland"
             }
           ]
         },
@@ -1272,114 +1410,6 @@ window.BRIEFING_DATA = {
             {
               "n": "ZDFheute",
               "u": "https://www.zdfheute.de/panorama/wetter-adventswochenende-regen-schnee-glaette-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "Bundestag beschließt Pflegeneuordnungsgesetz",
-          "text": "In namentlicher Abstimmung stimmten 305 Abgeordnete von Union und SPD dafür, 269 dagegen, einer enthielt sich. Das Gesetz soll am 1. Januar 2027 in Kraft treten; der Bundesrat muss noch zustimmen.",
-          "src": [
-            {
-              "n": "Ärzteblatt",
-              "u": "https://www.aerzteblatt.de/news/bundestag-beschliesst-pflegeneuordnungsgesetz-e51ad40f-4f1d-4cc1-9440-ff355a984734"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/politik/pflegereform-bundestag-beschliesst-gesetz-mit-305-stimmen/70665327"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "Wohngeld-Reform beschlossen: keine Erhöhung 2027",
-          "text": "Mit den Stimmen von Union und SPD setzt der Bundestag die reguläre Wohngeldanpassung zum 1. Januar 2027 aus; die Opposition stimmte dagegen. Das Verfahren wird vereinfacht, die Zustimmung des Bundesrats steht noch aus.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html"
-            },
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-11-bundestag-beschliesst-reform-des-wohngeldes-keine-erhoehung-naechstes-jahr-0-20-26590800"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-11",
-          "title": "DAX schließt 1,13 % im Minus bei 25.315,60 Punkten",
-          "text": "Zins- und KI-Finanzierungssorgen drückten den Index zeitweise unter 25.000 Punkte (Tief 24.891); auf Wochensicht ergibt sich ein Minus von rund 2,3 %. BMW, Symrise und MTU legten zu, Deutsche Börse, DHL und BASF verloren deutlich.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-12238981"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-13-prozent-tiefer-wegen-ki-und-zinssorgen/70666456"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-11",
-          "title": "Handball-EM Frauen: Deutschland schlägt Polen 36:24",
-          "text": "Nach 23:12 zur Pause gewann das DHB-Team die Hauptrunden-Partie in Kattowitz ohne die erkrankten Wachter und Leuchter; Antje Döll warf neun Tore. Am Sonntag (18 Uhr) wartet Frankreich.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/mehr-sport/handball/id_101573476/handball-em-dhb-frauen-feiern-kantersieg-gegen-co-gastgeber-polen.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-11",
-          "title": "Schalke gewinnt 3:1 beim Hamburger SV",
-          "text": "Karaman und Sylla trafen früh, Hwang erhöhte kurz vor der Pause; Bornauw verkürzte per Kopf für den HSV.",
-          "src": [
-            {
-              "n": "Bundesliga.com",
-              "u": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378"
-            },
-            {
-              "n": "fussballnationalmannschaft.net",
-              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hsv-schalke-1-3-2-123353626.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-11",
-          "title": "Wetter: Zum Wochenende wird es bis ins Flachland glatt",
-          "text": "Laut Berliner Kurier bringt kältere Luft Schnee und Glätte bis in tiefere Lagen; der DWD erwartet am Samstag Sturmböen in exponierten Mittelgebirgslagen. In den Alpen fallen oberhalb von 1.200 bis 1.500 Metern 40 bis 70 cm Neuschnee.",
-          "src": [
-            {
-              "n": "Berliner Kurier",
-              "u": "https://www.berliner-kurier.de/article/schnee-sturm-und-gewitter-dwd-warnt-vor-winterwetter-10690014"
-            },
-            {
-              "n": "news.de",
-              "u": "https://www.news.de/panorama/859457587/wettervorhersage-dezember-gibt-es-am-wochenende-unwetter-in-deutschland/1/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "Pflegereform: Bundesrat entscheidet am 18. Dezember",
-          "text": "Das Pflegeneuordnungsgesetz passierte den Bundestag mit 305 zu 269 Stimmen und soll ein Defizit von rund 8 Mrd. Euro 2027 ausgleichen. CDU-Generalsekretär Linnemann kündigte eine größere Reform nach dem Bericht der Strukturkommission im Januar an.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/deutschland/id_101572660/pflegereform-2027-bundestag-beschliesst-erste-stufe-der-neuregelung.html"
             }
           ]
         }
