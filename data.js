@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-16T19:05:00+01:00",
+  "updated": "2026-12-17T01:10:08+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-17",
@@ -26,9 +19,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
-      "start": "2026-12-18",
-      "title": "Baseball: Panamericano U10 endet",
-      "note": "Turnier in La Chorrera",
+      "start": "2026-12-17",
+      "title": "Konzert Greeicy in den Islas de Atlapa",
+      "note": "Laut Telemetro",
       "allDay": true
     },
     {
@@ -50,6 +43,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-18",
       "title": "Großer Verfallstag an den Terminbörsen",
       "note": "Letzter großer Optionsverfall des Jahres",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-18",
+      "title": "Baseball: Panamericano U10 endet",
+      "note": "Turnier in La Chorrera",
       "allDay": true
     },
     {
@@ -88,17 +88,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2027-01-01",
-      "title": "Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
-      "note": "Handelskammer fordert Leitfäden",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2027-01-01",
       "title": "Spritpreisdeckel soll für drei Monate starten",
       "note": "Laut Koalition; Gesetzentwurf vom Kabinett am 2.12. beschlossen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-01",
+      "title": "Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
+      "note": "Handelskammer fordert Leitfäden",
       "allDay": true
     },
     {
@@ -114,39 +114,179 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Vizeminister-Rücktritt, US-Erdbebenhilfe, Brandschutzkampagne, Hybrid-Schlepper für den Kanal",
+      "tagline": "Notstand bis Juni 2027 mit 500 Mio. US-$, Tote beim Weihnachtstüten-Verkauf, Google-Kabel Alisios",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-15T19:10:07-05:00",
+      "updated": "2026-12-16T19:10:08-05:00",
       "lead": {
-        "title": "US-Hilfe für Erdbebenopfer und Rücktritt im Wohnungsministerium",
-        "text": "Am Dienstag standen Hilfen und Personalien im Vordergrund: Die USA finanzieren 900.000 US-$ Einmalzahlungen für 1.946 Familien, die das Beben vom 9. Oktober getroffen hat. Im Wohnungsministerium trat Vizeminister Fernando Méndez Peralta zurück. Die Feuerwehr startete zudem eine Kampagne gegen Vegetationsbrände, und im Parlament zeichnen sich Wahlrechtsreformen als Schwerpunkt für 2027 ab."
+        "title": "Erdbeben-Notstand verlängert, Tragödie bei der Naviferia",
+        "text": "Das Kabinett verlängerte den Notstand nach dem Beben vom 9. Oktober bis Juni 2027 und hob den Beschaffungsdeckel auf 500 Mio. US-$ an. Überschattet wurde der Tag vom Tod zweier Frauen beim Ansturm auf die 15-US-$-Weihnachtstüten in Pan de Azúcar; der IMA kündigte Änderungen an. Außerdem trieb Mulino im Logistikkabinett das Google-Kabel Alisios voran."
       },
       "stats": [
         {
-          "label": "US-Erdbebenhilfe",
-          "value": "900.000 US-$",
-          "detail": "375 US-$ Einmalzahlung für 1.946 Familien"
+          "label": "Beben-Beschaffungsdeckel",
+          "value": "500 Mio. US-$",
+          "detail": "Anhebung von 100 Mio.; Notstand bis Juni 2027"
         },
         {
-          "label": "Vegetationsbrände",
-          "value": ">3.000",
-          "detail": "Einsätze der Bomberos laut TVN, zuvor rund 2.000 im Vorjahr"
+          "label": "Wachstum 2026 (APEDE)",
+          "value": "5,7 %",
+          "detail": "Prognose 2027: 5 %"
         },
         {
-          "label": "Hybrid-Schlepper im Kanal",
-          "value": "10 von 10",
-          "detail": "Drei weitere am Montag getauft"
+          "label": "U10-Panamericano",
+          "value": "2:3",
+          "detail": "Niederlage gegen Venezuela in La Chorrera"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "today": true,
+          "title": "Kabinett verlängert Erdbeben-Notstand bis Juni 2027 und hebt Beschaffungsdeckel auf 500 Mio. US-$",
+          "text": "Der Kabinettsrat änderte die Resolution zum Beben vom 9. Oktober: Der Notstand gilt bis Juni 2027, die Obergrenze für Sonderbeschaffungen steigt von 100 auf 500 Mio. US-$. Mehr als 28.900 Gebäudeprüfungen liegen vor, 1.125 Menschen sind noch in Notunterkünften.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/terremoto-panama-amplian-emergencia-junio_1_2275630.html"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/gobierno-eleva-de-100-millones-a-500-millones-el-tope-para-emergencia-sismica-KI28029377"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/panama-extiende-estado-emergencia-terremoto-junio-2027-n6101602"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Mulino leitet Logistikkabinett: Google-Kabel Alisios, Flughafenausschreibungen",
+          "text": "In der siebten ordentlichen Sitzung ging es u. a. um die Verlegung des Google-Seekabels Alisios, die Ausschreibung der Flughäfen David und Río Hato sowie Hafenabkommen mit Antwerpen. In María Chiquita soll eine Anlandestation für bis zu vier Kabel entstehen.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/presidente-mulino-destaca-avances-proyectos-fortalecer-panama-como-centro-logistico-mundial-n6101656"
+            },
+            {
+              "n": "Forbes Centroamérica",
+              "u": "https://forbescentroamerica.com/2026/12/16/google-refuerza-su-apuesta-por-panama-y-abre-la-puerta-a-nuevas-inversiones-tecnologicas"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "APEDE: Panamá wächst 2026 um 5,7 %, 2027 um 5 %",
+          "text": "Der Unternehmerverband erwartet, dass Infrastrukturinvestitionen 2027 das Wachstum tragen. Der Wirtschaftsindikator IMAE legte von Januar bis September um 6,27 % zu; die Kanalfracht stieg laut Bericht um 16,4 %.",
+          "src": [
+            {
+              "n": "Infobae Panamá",
+              "u": "https://www.infobae.com/panama/2026/12/16/la-inversion-en-infraestructura-impulsara-el-crecimiento-economico-de-panama-en-2027-segun-la-apede/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Kabinett genehmigt 32-Mio.-US-$-Kredit für die Stadtverwaltung Panamá",
+          "text": "Mit dem Darlehen sollen übernommene Altschulden der Gemeinde beglichen werden.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-16-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "U10-Panamericano: Panamá unterliegt Venezuela 2:3",
+          "text": "Venezuela gewann in La Chorrera knapp und hat vier Siege in Folge. Panamá schloss die Eröffnungsrunde mit 3-2 auf Platz drei ab und trifft nun in der Halbfinalrunde auf den nächsten Gegner.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/tvmax/beisbol/venezuela-vs-panama-campeonato-panamericano-de-beisbol-u10-semifinales-resultado_1_2275766.html"
+            },
+            {
+              "n": "RPC",
+              "u": "https://www.rpctv.com/beisbol/panamericano-beisbol-u10-panama-cae-venezuela-y-ya-conoce-rival-las-semis-n6101657"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Zwei Frauen sterben bei Weihnachtstüten-Verkauf in Pan de Azúcar",
+          "text": "Nahe der Naviferia des IMA in San Miguelito starben in der Nacht zwei Frauen; Ursache offen, Autopsien stehen aus. Die 18.000 Tüten à 15 US-$ waren schnell vergriffen, Käufer blockierten die Transístmica. Der IMA will die Logistik 2027 ändern.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/naviferia-pan-de-azucar-san-miguelito-mujeres-fallecen-director-del-ima_1_2275682.html"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/judiciales/reportan-la-muerte-de-dos-mujeres-que-estaban-en-la-naviferia-de-pan-de-azucar/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/ima-anuncia-cambios-la-logistica-venta-y-entrega-las-bolsas-navidenas-2027-n6101650"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Dengue und Grippe: 15.364 Fälle, 69 Grippetote im Jahr 2026",
+          "text": "Laut Gesundheitsdaten belasten Dengue und Atemwegsinfekte die Kliniken; fünf Krankenhäuser liegen über 85 % Auslastung.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-16-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Polizei meldet 160 Festnahmen und 56 Durchsuchungen",
+          "text": "Beschlagnahmt wurden 13 Päckchen mutmaßlicher Drogen und zwei Schusswaffen, drei Fahrzeuge wurden sichergestellt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-16-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-16",
+          "today": true,
+          "title": "Heißer Mittwoch: bis 35 °C und hohe UV-Strahlung",
+          "text": "Der IMHPA erwartet Hitze; für Dezember bis März wird es 2–3 °C wärmer als üblich.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/informacion-util/clima-en-panama-pronostico-para-este-miercoles-16-de-diciembre-OJ28032369"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-15",
           "title": "Vizeminister für Wohnungsbau Fernando Méndez Peralta tritt zurück",
           "text": "Der 2024 von Präsident Mulino ernannte Vizeminister des Miviot legte sein Amt nieder; laut Ministerium aus persönlichen Gründen. Ein Nachfolger wurde bislang nicht genannt, Crítica sieht eine Reihe weiterer Abgänge in der Regierung.",
           "src": [
@@ -163,7 +303,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-15",
-          "today": true,
           "title": "Reformen des Wahlrechts und Kontrolle öffentlicher Gelder prägen Parlamentsagenda 2027",
           "text": "Der unabhängige Abgeordnete Betserai Richards kündigte an, seine Fraktion stelle Wahlrechtsreformen und die Kontrolle staatlicher Mittel in den Vordergrund. Die nächste ordentliche Sitzungsperiode beginnt am 2. Januar 2027.",
           "src": [
@@ -176,7 +315,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-15",
-          "today": true,
           "title": "Außenminister leitet OPANAL-Sondersitzung in Panamá",
           "text": "Canciller Javier Martínez-Acha leitete in der Hauptstadt eine außerordentliche Sitzung der Organisation zum Verbot von Atomwaffen in Lateinamerika; laut Destino Panamá wurden 17 Resolutionen zu Abrüstung und Nichtverbreitung verabschiedet.",
           "src": [
@@ -189,7 +327,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-15",
-          "today": true,
           "title": "USA finanzieren 900.000 US-$ Soforthilfe für Erdbebenopfer",
           "text": "Die US-Botschaft kündigte eine Einmalzahlung von 375 US-$ für 1.946 vom Beben vom 9. Oktober betroffene Familien in Coclé, Herrera, Los Santos und Veraguas an; im Januar soll gezahlt werden. Umgesetzt wird das mit dem Welternährungsprogramm und dem Roten Kreuz.",
           "src": [
@@ -206,7 +343,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-15",
-          "today": true,
           "title": "Bomberos starten Kampagne gegen Vegetationsbrände vor der Trockenzeit",
           "text": "Die Feuerwehr warnt vor Bränden durch Brandrodung, Müllverbrennung und Lagerfeuer; laut TVN rückte sie bereits zu mehr als 3.000 Vegetationsbränden aus, gegenüber rund 2.000 im Vorjahreszeitraum.",
           "src": [
@@ -223,7 +359,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-15",
-          "today": true,
           "title": "USA spenden der Sozialversicherung CSS fünf Krankenwagen",
           "text": "Das Südkommando übergab fünf ausgestattete Ambulanzen im Wert von rund 800.000 US-$ an die CSS.",
           "src": [
@@ -538,46 +673,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "OEA-Ministertreffen gegen organisierte Kriminalität in Panamá eröffnet",
-          "text": "Mulino eröffnete in Atlapa die erste interministerielle Konferenz zur transnationalen organisierten Kriminalität: „Kein Land kann diesen Kampf allein gewinnen.“ Das Treffen mit Außen- und Sicherheitsministern der Amerikas dauert bis Samstag und soll mit einer Ministererklärung enden.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-ningun-pais-puede-ganar-esta-batalla-contra-el-crimen-organizado-actuando-solo-HK27963073"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://prensa-latina.cu/2026/12/11/llaman-en-panama-a-estrategia-comun-contra-el-crimen-organizado"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "Mulino unterzeichnet Gesetz 567 zur Dezentralisierung",
-          "text": "Das Gesetz vom 10. Dezember ändert das Gesetz 37 von 2009 zur Dezentralisierung der öffentlichen Verwaltung.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-11",
-          "title": "Rechnungshof und Stadtverwaltung streiten über Weihnachtsparade",
-          "text": "Die Contraloría prüft rechtliche Schritte und mögliche Sanktionen wegen der von der Stadt angeordneten Sperrung der Parkplätze an der Cinta Costera.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/11/panamas-comptroller-office-and-the-mayors-office-are-in-conflict-over-the-christmas-parade/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-12",
           "title": "Stadt erwartet 15 Mio. US-$ Wirtschaftseffekt durch Weihnachtsparade",
@@ -590,30 +685,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-11",
-          "title": "Neue Spritpreise gelten bis 25. Dezember: Super 95 steigt, Diesel sinkt",
-          "text": "Super 95 kostet 4,28 US-$ je Gallone, Super 91 bleibt bei 3,83 US-$, Diesel fällt auf 4,45 US-$.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-11",
-          "title": "U15-Basketballer holen Silber bei der Centrobásket",
-          "text": "Die Auswahl verlor das letzte Spiel 61:66 gegen Mexiko und belegte den zweiten Platz.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/la-seleccion-panamena-u15-se-quedo-con-la-medalla-de-plata-en-el-centrobasket/"
             }
           ]
         },
@@ -658,58 +729,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-12-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-11",
-          "title": "Weihnachtsparade: Straßensperrungen an Cinta Costera und Avenida Balboa",
-          "text": "Wegen der Parade „City of Stars“ am Samstag werden Teile gesperrt, erwartet werden über 350.000 Besucher.",
-          "src": [
-            {
-              "n": "La Estrella",
-              "u": "https://laestrella.com.pa/panama/nacional/que-calles-estaran-cerradas-por-el-desfile-de-navidad-city-of-stars-esto-debe-saber-PI27948722"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-11",
-          "title": "Frau stirbt auf Weihnachtsmesse in La Chorrera",
-          "text": "Die Behörde IMA empfiehlt, dass Angehörige für ältere und chronisch kranke Menschen einkaufen.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/11/ima-recommends-that-family-members-do-the-shopping-for-vulnerable-people-as-a-woman-dies-at-a-christmas-fair/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-11",
-          "title": "Rund 90 Tonnen Drogen in zehn Monaten beschlagnahmt",
-          "text": "Die Zahl wurde am Rande des OEA-Treffens genannt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-11-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-11",
-          "title": "Regenwarnung gilt bis Samstag, Schauer und Böen",
-          "text": "Sinaproc warnt vor starkem Regen in Ngäbe-Buglé, Colón, Veraguas, Bocas del Toro und Chiriquí; landesweit 32–34 °C und Böen bis 50 km/h.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-prevencion-lluvias-significativas-panama-el-12-diciembre-n6100936"
-            },
-            {
-              "n": "La Estrella",
-              "u": "https://www.laestrella.com.pa/panama/informacion-util/clima-en-panama-pronostico-para-este-viernes-11-de-diciembre-CJ27954204"
             }
           ]
         }
