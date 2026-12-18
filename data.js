@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-17T19:00:57+01:00",
+  "updated": "2026-12-18T01:10:15+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-17",
-      "title": "Konzert Greeicy in den Islas de Atlapa",
-      "note": "Laut Telemetro",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-18",
@@ -39,6 +32,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-18",
+      "title": "IMA-Naviferias: Verkaufspunkte für Freitag",
+      "note": "Bolsa navideña zu 15 US-$",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-18T17:45:00+01:00",
       "title": "Handball-EM Frauen: Halbfinale Deutschland – Ungarn",
@@ -58,6 +58,13 @@ window.BRIEFING_DATA = {
       "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
       "note": "Gottesdienst, Reden von Steinmeier und Wegner; 20:02 Uhr Glockengeläut; Livestream",
       "allDay": false
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-20",
+      "title": "Jahrestag der US-Invasion von 1989",
+      "note": "Gedenken; Telemetro berichtete über die Opfer",
+      "allDay": true
     },
     {
       "country": "de",
@@ -121,39 +128,165 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Notstand bis Juni 2027 mit 500 Mio. US-$, Tote beim Weihnachtstüten-Verkauf, Google-Kabel Alisios",
+      "tagline": "Rekord-Dividende des Kanals, Veto gegen Biocomercio-Gesetz, Nachbeben der Naviferia-Tragödie",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-16T19:10:08-05:00",
+      "updated": "2026-12-17T19:10:15-05:00",
       "lead": {
-        "title": "Erdbeben-Notstand verlängert, Tragödie bei der Naviferia",
-        "text": "Das Kabinett verlängerte den Notstand nach dem Beben vom 9. Oktober bis Juni 2027 und hob den Beschaffungsdeckel auf 500 Mio. US-$ an. Überschattet wurde der Tag vom Tod zweier Frauen beim Ansturm auf die 15-US-$-Weihnachtstüten in Pan de Azúcar; der IMA kündigte Änderungen an. Außerdem trieb Mulino im Logistikkabinett das Google-Kabel Alisios voran."
+        "title": "Kanal zahlt Rekord-Dividende – Geld soll in den Wiederaufbau fließen",
+        "text": "Die Kanalbehörde übergab dem Staat 3,726 Mrd. US-$ für das Geschäftsjahr 2026, so viel wie nie zuvor. Mulino will die außerordentlichen Überschüsse – genannt wurden 500 Mio. US-$ – für die Erdbebengebiete verwenden, sobald der Nachtragskredit genehmigt ist. Daneben legte er ein Teilveto gegen zwei Gesetze ein und Moltó kündigte die anonyme Online-Konsultation zur Kupfermine an."
       },
       "stats": [
         {
-          "label": "Beben-Beschaffungsdeckel",
-          "value": "500 Mio. US-$",
-          "detail": "Anhebung von 100 Mio.; Notstand bis Juni 2027"
+          "label": "Kanal-Dividende",
+          "value": "3,726 Mrd. US-$",
+          "detail": "Höchster Betrag der Geschichte, Geschäftsjahr 2026"
         },
         {
-          "label": "Wachstum 2026 (APEDE)",
-          "value": "5,7 %",
-          "detail": "Prognose 2027: 5 %"
+          "label": "Müll Cerro Patacón",
+          "value": "84.000 t",
+          "detail": "Dezember, statt üblicher 72.000 t"
         },
         {
-          "label": "U10-Panamericano",
+          "label": "U10-Halbfinale",
           "value": "2:3",
-          "detail": "Niederlage gegen Venezuela in La Chorrera"
+          "detail": "Niederlage gegen die Dominikanische Republik"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "today": true,
+          "title": "Mulino legt Teilveto gegen Biocomercio- und Pflanzenschutzgesetz ein",
+          "text": "Der Präsident sandte die Projekte 430 (nachhaltiger Biohandel) und 541 (phyto- und zoosanitäre Maßnahmen) an die Asamblea zurück; bei 430 beanstandet er Steuervorteile und den Fonds als verfassungswidrig und unzweckmäßig. Adressiert ist das Schreiben an Parlamentspräsidentin Shirley Castañedas.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/mulino-veta-parcialmente-proyectos-ley-biocomercio-sanidad-agropecuaria_1_2275916.html"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-veta-exoneraciones-fiscales-y-fondo-del-proyecto-de-biocomercio-CM28063212"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Moltó: anonyme Online-Konsultation zur Zukunft der Kupfermine",
+          "text": "Handelsminister Julio Moltó kündigte eine digitale Plattform an, auf der Bürger anonym Meinungen zur Mine in Donoso abgeben können; geprüft wird nur die Nationalität. Der Prozess soll laut Regierung dem Escazú-Abkommen folgen.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/mina-donoso-consulta-digital-sera-anonima-verificaran-nacionalidad-julio-molto_1_2275867.html"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/mici-negociacion-con-cobre-panama-incluira-participacion-ciudadana-mediante-plataforma-digital-FD27535606"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Kanal überweist Rekord-Dividende von 3,726 Mrd. US-$ an den Staat",
+          "text": "Die ACP übergab den Betrag für das Geschäftsjahr 2026 an Präsident Mulino; die außerordentlichen Überschüsse sollen in den Wiederaufbau nach dem Beben fließen, sobald der Nachtragskredit genehmigt ist. Mulino nannte 500 Mio. US-$ für die Erdbebengebiete.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-de-panama-entrega-3726-millone-millones-en-dividendos-la-cifra-mas-alta-en-la-historia/"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/canal-panama-entrega-tres-mil-millones-estado-excedentes-terremoto-jose-raul-mulino_1_2275871.html"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/canal-panama-entrega-b3726-millones-al-estado-excedentes-seran-destinados-la-reconstruccion-n6101708"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "title": "Kanal: Tiefgang bleibt, Kürzung auf 32 Transits erst 2027",
+          "text": "Laut ACP-Chefin Ilya Espino de Marotta bleibt die Zahl der Transits im Dezember unverändert; nach dem trockensten November der Kanalgeschichte sinkt sie im Januar/Februar 2027 auf 32 pro Tag. Oktober und November brachten 2.023 Transits, 0,6 % weniger als im Vorjahr.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "U10-Panamericano: Panamá scheidet im Halbfinale gegen Dominikanische Republik aus",
+          "text": "In La Chorrera verlor Panamá 2:3 über sieben Innings; Marvin Rodríguez erhielt die Niederlage als Reliever. Das Finale ist damit ohne Gastgeber.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/deportes/beisbol/eliminados-panama-cae-3-2-ante-republica-dominicana-en-semifinales-del-panamericano-u10-OM28068512"
+            },
+            {
+              "n": "RPC",
+              "u": "https://www.rpctv.com/beisbol/panamericano-beisbol-u10-panama-sufre-dolorosa-derrota-semifinales-n6101762"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Nach Naviferia-Tragödie: Kritik am IMA, Verkauf geht weiter",
+          "text": "Zwei Frauen waren in Pan de Azúcar gestorben, vier Personen wurden festgenommen; die Transístmica war etwa zwei Stunden blockiert. Bürgermeisterin Irma Hernández kritisierte fehlende Abstimmung, IMA-Direktor Nilo Murillo nannte 18.000 Bediente. Der IMA nennt weiter täglich Verkaufspunkte.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/sociedad/naviferia-en-pan-de-azucardos-muertes-protestas-y-cuatro-detenidos/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/director-del-ima-responde-protestas-y-cierres-san-miguelito-agotamiento-jamones-naviferia-n6101608"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Cerro Patacón: bis zu 84.000 Tonnen Müll im Dezember",
+          "text": "Die Deponie nimmt im Dezember deutlich mehr auf als die üblichen 72.000 Tonnen.",
+          "src": [
+            {
+              "n": "La Prensa (Titelseite)",
+              "u": "https://multimedia.corprensa.com/multimedia/ediciones/la_prensa/2026-12-17/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-17",
+          "today": true,
+          "title": "Sinaproc: Warnung vor hohen Wellen in der Karibik bis 17. Dezember",
+          "text": "Der Hinweis wegen starken Winds und Wellen von bis zu 2,40 m an der Karibikküste galt seit dem 14. Dezember bis 23:59 Uhr am Donnerstag.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-advierte-olas-240-metros-el-caribe-panameno-el-17-diciembre-n6101410"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-16",
           "title": "Kabinett verlängert Erdbeben-Notstand bis Juni 2027 und hebt Beschaffungsdeckel auf 500 Mio. US-$",
           "text": "Der Kabinettsrat änderte die Resolution zum Beben vom 9. Oktober: Der Notstand gilt bis Juni 2027, die Obergrenze für Sonderbeschaffungen steigt von 100 auf 500 Mio. US-$. Mehr als 28.900 Gebäudeprüfungen liegen vor, 1.125 Menschen sind noch in Notunterkünften.",
           "src": [
@@ -174,7 +307,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-16",
-          "today": true,
           "title": "Mulino leitet Logistikkabinett: Google-Kabel Alisios, Flughafenausschreibungen",
           "text": "In der siebten ordentlichen Sitzung ging es u. a. um die Verlegung des Google-Seekabels Alisios, die Ausschreibung der Flughäfen David und Río Hato sowie Hafenabkommen mit Antwerpen. In María Chiquita soll eine Anlandestation für bis zu vier Kabel entstehen.",
           "src": [
@@ -191,7 +323,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-16",
-          "today": true,
           "title": "APEDE: Panamá wächst 2026 um 5,7 %, 2027 um 5 %",
           "text": "Der Unternehmerverband erwartet, dass Infrastrukturinvestitionen 2027 das Wachstum tragen. Der Wirtschaftsindikator IMAE legte von Januar bis September um 6,27 % zu; die Kanalfracht stieg laut Bericht um 16,4 %.",
           "src": [
@@ -204,7 +335,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-16",
-          "today": true,
           "title": "Kabinett genehmigt 32-Mio.-US-$-Kredit für die Stadtverwaltung Panamá",
           "text": "Mit dem Darlehen sollen übernommene Altschulden der Gemeinde beglichen werden.",
           "src": [
@@ -217,7 +347,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-16",
-          "today": true,
           "title": "U10-Panamericano: Panamá unterliegt Venezuela 2:3",
           "text": "Venezuela gewann in La Chorrera knapp und hat vier Siege in Folge. Panamá schloss die Eröffnungsrunde mit 3-2 auf Platz drei ab und trifft nun in der Halbfinalrunde auf den nächsten Gegner.",
           "src": [
@@ -234,7 +363,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-16",
-          "today": true,
           "title": "Zwei Frauen sterben bei Weihnachtstüten-Verkauf in Pan de Azúcar",
           "text": "Nahe der Naviferia des IMA in San Miguelito starben in der Nacht zwei Frauen; Ursache offen, Autopsien stehen aus. Die 18.000 Tüten à 15 US-$ waren schnell vergriffen, Käufer blockierten die Transístmica. Der IMA will die Logistik 2027 ändern.",
           "src": [
@@ -255,7 +383,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-16",
-          "today": true,
           "title": "Dengue und Grippe: 15.364 Fälle, 69 Grippetote im Jahr 2026",
           "text": "Laut Gesundheitsdaten belasten Dengue und Atemwegsinfekte die Kliniken; fünf Krankenhäuser liegen über 85 % Auslastung.",
           "src": [
@@ -268,7 +395,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-16",
-          "today": true,
           "title": "Polizei meldet 160 Festnahmen und 56 Durchsuchungen",
           "text": "Beschlagnahmt wurden 13 Päckchen mutmaßlicher Drogen und zwei Schusswaffen, drei Fahrzeuge wurden sichergestellt.",
           "src": [
@@ -281,7 +407,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-16",
-          "today": true,
           "title": "Heißer Mittwoch: bis 35 °C und hohe UV-Strahlung",
           "text": "Der IMHPA erwartet Hitze; für Dezember bis März wird es 2–3 °C wärmer als üblich.",
           "src": [
