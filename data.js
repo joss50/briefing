@@ -1,29 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-18T01:10:15+01:00",
+  "updated": "2026-12-18T19:00:56+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-18",
-      "title": "Bundestag: letzte reguläre Sitzung des Jahres",
-      "note": "Laut Bundestag-Bericht",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-18",
-      "title": "Bundesrat: Haushalt 2027, Pflege- und Wohngeldgesetz",
-      "note": "Plenarsitzung mit 66 Tagesordnungspunkten",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-18",
-      "title": "Großer Verfallstag an den Terminbörsen",
-      "note": "Letzter großer Optionsverfall des Jahres",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-18",
@@ -40,17 +19,24 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-18T17:45:00+01:00",
-      "title": "Handball-EM Frauen: Halbfinale Deutschland – Ungarn",
-      "note": "Live im ZDF",
-      "allDay": false
-    },
-    {
-      "country": "de",
       "start": "2026-12-18T20:30:00+01:00",
       "title": "Bundesliga, 14. Spieltag: Bayern München – Werder Bremen",
       "note": "Auftakt des Spieltags",
       "allDay": false
+    },
+    {
+      "country": "de",
+      "start": "2026-12-19",
+      "title": "Bundesliga, 14. Spieltag: Samstag und Sonntag",
+      "note": "Weitere Partien am 19. und 20. Dezember",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-19",
+      "title": "Bahn: Baustellenpause beginnt",
+      "note": "InfraGO stoppt Bauarbeiten über Weihnachten weitgehend",
+      "allDay": true
     },
     {
       "country": "de",
@@ -70,7 +56,14 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-21",
       "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn; laut t-online am Wochenende stürmisch",
+      "note": "Astronomischer Winterbeginn; Wochenende mild und windig",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-22",
+      "title": "Bahn: Spitzenreisetage 22. und 23. Dezember",
+      "note": "Meiste Fahrgäste laut Deutscher Bahn auch am 27.12.",
       "allDay": true
     },
     {
@@ -78,6 +71,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-23",
       "title": "Höhere EZB-Leitzinsen gelten",
       "note": "Einlagensatz 2,75 %",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-24",
+      "title": "Heiligabend",
+      "note": "Bundesweit mildes Wetter erwartet, Schnee nur in Höhenlagen",
       "allDay": true
     },
     {
@@ -104,8 +104,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2027-01-01",
-      "title": "Spritpreisdeckel soll starten, 12-Uhr-Regel entfällt",
-      "note": "Bundestag beschloss das Gesetz am 11.12.; Bundesrat am 18.12.",
+      "title": "Stromsteuersenkung gilt; Spritpreisdeckel soll starten",
+      "note": "Bundesrat billigte beides am 18.12.; Deckel zunächst vier Monate, Berichte nennen auch 6. Januar als Start",
       "allDay": true
     },
     {
@@ -870,39 +870,231 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Mietrechtsreform im Bundestag, EZB erhöht auf 2,75 %, DAX-Erholung, Handball-Frauen Gruppensieger",
+      "tagline": "Bundesrat billigt Haushalt 2027, Stromsteuersenkung und Spritpreisdeckel; DAX +1,15 %; Reisewelle startet",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-17T19:00:57+01:00",
+      "updated": "2026-12-18T19:00:56+01:00",
       "lead": {
-        "title": "Mietrechtsreform beschlossen, EZB erhöht Zinsen, DAX erholt sich",
-        "text": "Der Bundestag beschloss die Mietrechtsreform mit gedeckelten Indexmieten und begrenztem Möblierungszuschlag und stimmte der Novelle für den Glasfaser- und Mobilfunkausbau zu. Die EZB hob den Einlagensatz zum dritten Mal in diesem Jahr auf 2,75 % an; der DAX erholte sich dennoch um 1,42 % auf 25.175,51 Punkte. Die Handball-Frauen gewannen ihre Hauptrunde mit 31:29 gegen die Niederlande."
+        "title": "Bundesrat räumt vor Weihnachten ab: Haushalt 2027, Stromsteuer, Spritpreisdeckel",
+        "text": "Am letzten Sitzungstag des Jahres billigte der Bundesrat den Bundeshaushalt 2027 mit rund 556 Mrd. Euro Ausgaben, die Stromsteuersenkung ab Januar, den befristeten Spritpreisdeckel sowie Pflege- und Wohngeldreform. Zwölf Länder sprachen sich zudem für eine ergebnisoffene Prüfung des Umgangs mit der AfD aus, der Bundestag beschloss eine dreimonatige IP-Speicherpflicht. Der DAX schloss 1,15 % höher bei 25.464,88 Punkten, und die Weihnachtsreisewelle begann."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "25.175,51",
-          "detail": "+1,42 %; zurück über der 200-Tage-Linie, MDax 29.932,34 (+0,52 %)"
+          "value": "25.464,88",
+          "detail": "+1,15 %, Wochenplus rund 0,4 %; MDax 30.217,33 (+0,95 %)"
         },
         {
-          "label": "EZB-Einlagensatz",
-          "value": "2,75 %",
-          "detail": "+0,25 Punkte, dritte Erhöhung 2026; gilt ab 23. Dezember"
+          "label": "Bundeshaushalt 2027",
+          "value": "ca. 556 Mrd. €",
+          "detail": "Bundesrat billigt; rund 123 Mrd. € neue Kredite im Kernhaushalt"
         },
         {
-          "label": "Handball-EM Frauen",
-          "value": "31:29",
-          "detail": "Sieg gegen die Niederlande, Gruppensieg; Halbfinale am Freitag gegen Ungarn"
+          "label": "Stromsteuer ab 1.1.2027",
+          "value": "1 € / MWh",
+          "detail": "Senkung von 20,50 € für alle Verbraucher; rund 34,50 € Ersparnis für Singles"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "today": true,
+          "title": "Bundesrat billigt Bundeshaushalt 2027: rund 556 Mrd. Euro Ausgaben",
+          "text": "Die Länderkammer gab den Haushalt endgültig frei; der Kernhaushalt sieht laut Berichten rund 123 Mrd. Euro neue Kredite vor, etwa 25 Mrd. mehr als im Vorjahr.",
+          "src": [
+            {
+              "n": "beck-aktuell",
+              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/wirtschaft/bundesrat-am-18-dezember-66-punkte-darunter-spritpreisbremse-und-steuergesetze/70676912"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Bundesrat gibt Spritpreisdeckel frei – zunächst auf vier Monate befristet",
+          "text": "Der Deckel soll Preisspitzen verhindern, der bisherige Tankrabatt läuft zum Jahresende aus. Das RWI erwartet laut Bericht eine deutlich geringere Wirkung als beim früheren Rabatt.",
+          "src": [
+            {
+              "n": "beck-aktuell",
+              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/wirtschaft/bundesrat-am-18-dezember-66-punkte-darunter-spritpreisbremse-und-steuergesetze/70676912"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Bundesrat: Pflegereform passiert, Wohngeld-Erhöhung zum Januar ausgesetzt",
+          "text": "Die erste Stufe der Pflegereform ist beschlossen; ab 2027 werden die Schwellen für neue Pflegegrade angehoben. Die Wohngeld-Reform wurde gebilligt, die geplante Erhöhung zum 1. Januar 2027 entfällt.",
+          "src": [
+            {
+              "n": "buerger-geld.org",
+              "u": "https://www.buerger-geld.org/news/wohnen/wohngeld-2027-bundesrat-stimmt-reform-zu-keine-erhoehung-im-januar"
+            },
+            {
+              "n": "buerger-geld.org",
+              "u": "https://www.buerger-geld.org/news/pflege/pflegereform-bundesrat-entscheidet-heute-ueber-pflegegeld-wohngeld-und-gdb/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Bundesrat: Zwölf Länder für ergebnisoffene Prüfung des Umgangs mit der AfD",
+          "text": "Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. Vorgesehen ist eine Bund-Länder-Arbeitsgruppe, kein formeller Verbotsantrag.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/afd-verbotsverfahren-cdu-ministerin-warnt-vor-historischen-assoziationen-zum-unrechtsregime-der-sed-diktatur-10714909"
+            },
+            {
+              "n": "Verbraucherschutzforum",
+              "u": "https://verbraucherschutzforum.berlin/2026-12-18/deutschland-am-18-dezember-2026-neue-speicherpflicht-fuer-internetdaten-beschlossen-bundesrat-laesst-pruefung-moeglicher-afd-verbotsverfahren-vorbereiten-455282/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+          "text": "Union und SPD stimmten zu, AfD, Grüne und Linke lehnten ab. Auf der Tagesordnung der letzten Sitzungswoche standen außerdem Rentenanträge der Linken und das Bundesopferbeauftragtengesetz.",
+          "src": [
+            {
+              "n": "Verbraucherschutzforum",
+              "u": "https://verbraucherschutzforum.berlin/2026-12-18/deutschland-am-18-dezember-2026-neue-speicherpflicht-fuer-internetdaten-beschlossen-bundesrat-laesst-pruefung-moeglicher-afd-verbotsverfahren-vorbereiten-455282/"
+            },
+            {
+              "n": "Deutscher Bundestag",
+              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-17",
+          "title": "Bundestag beschließt Reservestärkungsgesetz",
+          "text": "Reservisten können in begrenztem Umfang auch außerhalb von Spannungs- und Verteidigungsfall herangezogen werden, die „doppelte Freiwilligkeit“ entfällt. Union und SPD stimmten zu, AfD und Linke dagegen, die Grünen enthielten sich; der Bundesrat muss noch zustimmen.",
+          "src": [
+            {
+              "n": "Behörden Spiegel",
+              "u": "https://www.behoerden-spiegel.de/2026/12/18/reservestaerkungsgesetz-beschlossen/"
+            },
+            {
+              "n": "Augen geradeaus!",
+              "u": "https://augengeradeaus.net/2026/12/bundestag-billigt-reservestaerkungsgesetz-ende-der-doppelten-freiwilligkeit/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Bundesrat billigt Stromsteuersenkung und EEG-Reform",
+          "text": "Ab 1. Januar 2027 sinkt die Stromsteuer für alle von 20,50 auf 1 Euro je MWh; ein Einpersonenhaushalt spart rund 34,50 Euro im Jahr. Auch die Zuckersteuer (ab 2028) und die EEG-Reform passierten die Länderkammer, die Länder kritisierten das EEG in einer Entschließung.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/afd-verbotsverfahren-cdu-ministerin-warnt-vor-historischen-assoziationen-zum-unrechtsregime-der-sed-diktatur-10714909"
+            },
+            {
+              "n": "Lomazoma",
+              "u": "https://lomazoma.com/von-der-pflegereform-bis-zur-zuckersteuer-was-der-bundesrat-sonst-noch-genehmigt-hat/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "DAX schließt 1,15 % höher bei 25.464,88 Punkten – kleines Wochenplus",
+          "text": "Der Index knüpfte an die Vortageserholung an und lag zum Wochenschluss rund 0,4 % im Plus; Infineon führte die Gewinner mit gut 4 % an. Der MDax stieg 0,95 % auf 30.217,33 Punkte, der große Verfall am Terminmarkt belastete nicht.",
+          "src": [
+            {
+              "n": "finanzen.net (dpa-AFX)",
+              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-16125457"
+            },
+            {
+              "n": "ARIVA (dpa-AFX)",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-knuepft-an-12246788"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "title": "DIW erwartet für 2027 nur 0,9 % Wachstum – Konjunktur „fast nur vom Staat getragen“",
+          "text": "Der Staat dürfte 2027 laut DIW rund 229,6 Mrd. Euro mehr ausgeben als einnehmen. Konjunkturchefin Dany-Knedlik sieht kaum private Wachstumsimpulse.",
+          "src": [
+            {
+              "n": "Telepolis",
+              "u": "https://www.telepolis.de/article/Staatsverschuldung-in-Deutschland-230-Milliarden-Defizit-und-kaum-Wachstum-11564879.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-16",
+          "title": "Einkaufsmanagerindex fällt im Dezember auf 53,1 – Viermonatstief",
+          "text": "Der Gesamtindex von S&P Global sank von 55,9 im November und liegt weiter über der Wachstumsschwelle von 50; der Industrieindex betrug 52,1.",
+          "src": [
+            {
+              "n": "Handelsblatt",
+              "u": "https://handelsblatt.com/finanzen/konjunktur-deutsche-wirtschaft-sinkt-auf-viermonatstief/100278221.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "Weihnachtsreisewelle rollt an: Staugefahr am Freitag und Samstag",
+          "text": "In mehreren Ländern beginnen die Ferien; die Bahn erwartet die meisten Fahrgäste am 22., 23. und 27. Dezember. Der Start verlief weitgehend ruhig, InfraGO pausiert die Bauarbeiten ab 19. Dezember weitgehend.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/panorama/weihnachten-verkehr-stau-ferien-100.html"
+            },
+            {
+              "n": "dagens.de",
+              "u": "https://dagens.de/deutschland/baustellenpause-ueber-weihnachten-bei-der-bahn-reisende-sollten-sich-trotzdem-auf-reiseverkehr-und-wetter-vorbereiten"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-18",
+          "today": true,
+          "title": "DWD: Mildes, nasses Wochenende mit stürmischen Böen im Westen",
+          "text": "Höchstwerte von 4 bis 12 Grad, gebietsweise Regen; Schnee gibt es nur in höheren Lagen. Weiße Weihnachten sind laut Prognose in den meisten Regionen unwahrscheinlich.",
+          "src": [
+            {
+              "n": "Stuttgarter Zeitung",
+              "u": "https://www.stuttgarter-zeitung.de/panorama/weisse-weihnachten-2026-dwd-gibt-erste-schneeprognose-ab-79865596.html"
+            },
+            {
+              "n": "DWD",
+              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-17",
           "title": "Bundestag beschließt Mietrechtsreform: Indexmieten gedeckelt, Möblierungszuschlag begrenzt",
           "text": "Union und SPD stimmten dem Gesetz zu, Grüne und AfD dagegen, die Linke enthielt sich. In angespannten Märkten wirken Indexmieterhöhungen über 3 % jährlich nur zur Hälfte; im vereinfachten Modernisierungsverfahren steigt die Grenze von 10.000 auf 20.000 Euro. Der Bundesrat muss sich noch damit befassen.",
           "src": [
@@ -919,9 +1111,8 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-17",
-          "today": true,
           "title": "Bundestag stimmt für schnelleren Glasfaser- und Mobilfunkausbau (TKG-Novelle)",
-          "text": "Die Novelle des Telekommunikationsgesetzes passt das deutsche Recht an die EU-Gigabit-Verordnung an; strittig blieben zuletzt die Kosten für Mieter und Vermieter. Das Reservestärkungsgesetz stand ebenfalls zur Abstimmung, ein Ergebnis lag nicht vor.",
+          "text": "Die Novelle des Telekommunikationsgesetzes passt das deutsche Recht an die EU-Gigabit-Verordnung an; strittig blieben zuletzt die Kosten für Mieter und Vermieter.",
           "src": [
             {
               "n": "Bundestag",
@@ -936,7 +1127,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-17",
-          "today": true,
           "title": "EZB hebt Leitzinsen um 0,25 Punkte an – Einlagensatz 2,75 %",
           "text": "Es ist die dritte Erhöhung 2026; die EZB begründet sie mit einem hartnäckigeren Energieschock. Hauptrefinanzierungssatz 2,90 %, Spitzenrefinanzierungssatz 3,15 %, gültig ab 23. Dezember.",
           "src": [
@@ -953,7 +1143,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-17",
-          "today": true,
           "title": "DAX erholt sich um 1,42 % auf 25.175,51 Punkte",
           "text": "Trotz der Zinserhöhung stützte die Erholung der US-Techwerte, besonders KI-Titel; der Index stieg wieder über die 200-Tage-Linie. Der MDax legte 0,52 % auf 29.932,34 Punkte zu.",
           "src": [
@@ -970,7 +1159,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-17",
-          "today": true,
           "title": "Infineon und Siemens Energy führen die DAX-Gewinner an, Deutsche Börse hinten",
           "text": "Zur Mittagszeit lagen Infineon rund 5,7 % und Siemens Energy rund 5,3 % vorn; Schlusslichter waren Bayer und Deutsche Börse. Zum Handelsschluss verlor die Deutsche Börse 1,9 %.",
           "src": [
@@ -987,7 +1175,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-17",
-          "today": true,
           "title": "Handball-EM: DHB-Frauen schlagen Niederlande 31:29 und werden Hauptrundensieger",
           "text": "Im letzten Hauptrundenspiel sicherte sich das Team den Gruppensieg und umgeht damit Norwegen bis zu einem möglichen Finale. Im Halbfinale wartet am Freitag (17:45 Uhr, live im ZDF) Ungarn.",
           "src": [
@@ -1004,7 +1191,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-17",
-          "today": true,
           "title": "Ungewöhnlich mild: bis 14 Grad im Breisgau, im Südosten Frost und Nebel",
           "text": "Der DWD warnt im Südosten vor nächtlichem Frost und Nebel mit regionaler Glätte, auf den Bergen wird es windig bis stürmisch. Weiße Weihnachten sind in den meisten Regionen unwahrscheinlich, am Wochenende bleibt es wolkig mit zeitweise Regen.",
           "src": [
@@ -1431,110 +1617,6 @@ window.BRIEFING_DATA = {
             {
               "n": "The Weather Channel",
               "u": "https://weather.com/de-DE/wetter/deutschland/news/2026-12-13-bis-zu-12-grad-weihnachtstauwetter-erreicht-deutschland"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-12",
-          "title": "Proteste gegen AfD-Regierung in Sachsen-Anhalt",
-          "text": "Laut ZDFheute-Newsticker gibt es nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten bundesweit Proteste.",
-          "src": [
-            {
-              "n": "ZDFheute Newsticker",
-              "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-12",
-          "title": "Warken übt Selbstkritik am Bild der Bundesregierung",
-          "text": "Kanzleramtsministerin Nina Warken sorgt sich um die öffentliche Wahrnehmung der Koalition und räumt Selbstkritik ein. Gute Regierungsleistungen würden oft nicht gewürdigt.",
-          "src": [
-            {
-              "n": "nachrichten-heute.net",
-              "u": "https://nachrichten-heute.net/1806277-warken-sorgt-sich-um-oeffentliche-wahrnehmung-der-bundesregierung.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-12",
-          "title": "Börse nach Wochenminus: KI-Finanzierungsangst belastet den DAX",
-          "text": "Der Samstag brachte keinen Handel; der DAX hatte die Woche mit 25.315,60 Punkten und 2,3 % Minus beendet. Zuvor war er zeitweise unter die 25.000er-Marke gefallen.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche"
-            },
-            {
-              "n": "Börsenmorgen",
-              "u": "https://www.severint.net/2026/12/12/boersenmorgen-12-dezember-2026-ipos-ascend-smartnews-ausblick/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-12",
-          "title": "Dortmund schlägt Augsburg 4:2 und baut Tabellenführung aus",
-          "text": "Der BVB führte zur Pause 4:0; Augsburg verkürzte nach dem Seitenwechsel durch Anton Kade und Fabian Rieder.",
-          "src": [
-            {
-              "n": "fussballnationalmannschaft.net",
-              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-bvb-augsburg-4-2-123354092.html"
-            },
-            {
-              "n": "SRF",
-              "u": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-13-spieltag-verrueckter-bundesliga-samstag-rieder-trifft-gegen-dortmund"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-12",
-          "title": "Köln überrascht Leipzig mit 4:1, Union verliert in Stuttgart 1:2",
-          "text": "Mikey Moore erzielte beide Kölner Tore der ersten Halbzeit. Union kassierte die fünfte Pleite in Folge; Elversberg gewann bei Aufsteiger Paderborn 4:1.",
-          "src": [
-            {
-              "n": "fussballnationalmannschaft.net",
-              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-tabelle-bundesliga-samstag-123354011.html"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-12",
-          "title": "Biathlon-Weltcup: Fichtner und Hettich-Walz in der Verfolgung auf den Plätzen 15 und 21",
-          "text": "Maren Kirkeeide (Norwegen) gewann in Le Grand-Bornand fehlerfrei vor Elvira Öberg und Océane Michelon. Das Podium verpassten die deutschen Frauen deutlich.",
-          "src": [
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/biathlon/le-grand-bornand/2026/10-km-verfolgungsrennen-der-frauen_mtc22029841/live-commentary.shtml"
-            },
-            {
-              "n": "Wikipedia",
-              "u": "https://de.wikipedia.org/wiki/Biathlon-Weltcup_in_Le_Grand-Bornand_2026/27"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-12",
-          "title": "Schnee und Glätte zum dritten Advent: Dutzende Unfälle",
-          "text": "In Chemnitz zählte die Polizei binnen eines Tages 127 witterungsbedingte Unfälle mit 18 Verletzten. Der DWD erwartet am Sonntag im Nordosten bis zu zehn Zentimeter Schnee, in höheren Lagen Glätte und Sturmböen.",
-          "src": [
-            {
-              "n": "news.de",
-              "u": "https://www.news.de/panorama/860266258/deutscher-wetterdienst-warnt-vor-glatteis-schnee-und-sturmboeen-turbulentes-wetter-am-dritten-advent-in-deutschland/1/"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/panorama/wetter-adventswochenende-regen-schnee-glaette-100.html"
             }
           ]
         }
