@@ -1,41 +1,27 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-19T01:10:16+01:00",
+  "updated": "2026-12-19T19:00:54+01:00",
   "agenda": [
     {
-      "country": "de",
-      "start": "2026-12-18T20:30:00+01:00",
-      "title": "Bundesliga, 14. Spieltag: Bayern München – Werder Bremen",
-      "note": "Auftakt des Spieltags",
-      "allDay": false
-    },
-    {
-      "country": "de",
+      "country": "pa",
       "start": "2026-12-19",
-      "title": "Bundesliga, 14. Spieltag: Samstag und Sonntag",
-      "note": "Weitere Partien am 19. und 20. Dezember",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-19",
-      "title": "Bahn: Baustellenpause beginnt",
-      "note": "InfraGO stoppt Bauarbeiten über Weihnachten weitgehend",
+      "title": "IMA-Naviferia in Penonomé",
+      "note": "Letzte Verkaufsrunde, Bolsa navideña zu 15 US-$",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-19T18:30:00+01:00",
       "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
-      "note": "Gottesdienst, Reden von Steinmeier und Wegner; 20:02 Uhr Glockengeläut; Livestream",
+      "note": "20:02 Uhr Glockengeläut; Livestream",
       "allDay": false
     },
     {
-      "country": "pa",
-      "start": "2026-12-19",
-      "title": "IMA-Naviferia in Penonomé",
-      "note": "Letzte Verkaufsrunde, Bolsa navideña zu 15 US-$",
+      "country": "de",
+      "start": "2026-12-20",
+      "title": "Bundesliga, 14. Spieltag: Sonntagsspiele",
+      "note": "Abschluss des Spieltags",
       "allDay": true
     },
     {
@@ -49,14 +35,14 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-21",
       "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn; Wochenende mild und windig",
+      "note": "Astronomischer Winterbeginn",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-22",
       "title": "Bahn: Spitzenreisetage 22. und 23. Dezember",
-      "note": "Meiste Fahrgäste laut Deutscher Bahn auch am 27.12.",
+      "note": "Auch der 27.12. gilt als stark nachgefragt",
       "allDay": true
     },
     {
@@ -70,7 +56,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-24",
       "title": "Heiligabend",
-      "note": "Bundesweit mildes Wetter erwartet, Schnee nur in Höhenlagen",
+      "note": "Meist Regen, Schnee nur in Höhenlagen",
       "allDay": true
     },
     {
@@ -98,7 +84,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2027-01-01",
       "title": "Stromsteuersenkung gilt; Spritpreisdeckel soll starten",
-      "note": "Bundesrat billigte beides am 18.12.; Deckel zunächst vier Monate, Berichte nennen auch 6. Januar als Start",
+      "note": "Bundesrat billigte beides am 18.12.",
       "allDay": true
     },
     {
@@ -381,39 +367,233 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Bundesrat billigt Haushalt 2027, Stromsteuersenkung und Spritpreisdeckel; DAX +1,15 %; Reisewelle startet",
+      "tagline": "Aigner als Bundespräsidentin nominiert, Streit um AfD-Arbeitsgruppe, Gedenken am Breitscheidplatz, ICE-Unglück bei Potsdam",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-18T19:00:56+01:00",
+      "updated": "2026-12-19T19:00:54+01:00",
       "lead": {
-        "title": "Bundesrat räumt vor Weihnachten ab: Haushalt 2027, Stromsteuer, Spritpreisdeckel",
-        "text": "Am letzten Sitzungstag des Jahres billigte der Bundesrat den Bundeshaushalt 2027 mit rund 556 Mrd. Euro Ausgaben, die Stromsteuersenkung ab Januar, den befristeten Spritpreisdeckel sowie Pflege- und Wohngeldreform. Zwölf Länder sprachen sich zudem für eine ergebnisoffene Prüfung des Umgangs mit der AfD aus, der Bundestag beschloss eine dreimonatige IP-Speicherpflicht. Der DAX schloss 1,15 % höher bei 25.464,88 Punkten, und die Weihnachtsreisewelle begann."
+        "title": "Zehn Jahre Breitscheidplatz: Deutschland gedenkt – und politisch wird die Nachfolge Steinmeiers klar",
+        "text": "Berlin gedachte am Samstagabend der Opfer des Anschlags von 2016; Bundespräsident Steinmeier und Regierungschef Wegner sprachen, um 20:02 Uhr läuteten 13 Glockenschläge. Politisch rückte die Wahl von Ilse Aigner am 30. Januar in den Blick, während Dobrindt die vom Bundesrat geforderte AfD-Arbeitsgruppe offenbar ablehnt. Dazu kamen ein tödlicher ICE-Unfall bei Potsdam und sportliche Erfolge von Lindvik in Engelberg und Fratzscher im Biathlon."
       },
       "stats": [
         {
-          "label": "DAX-Schluss",
+          "label": "DAX-Schluss (Freitag)",
           "value": "25.464,88",
-          "detail": "+1,15 %, Wochenplus rund 0,4 %; MDax 30.217,33 (+0,95 %)"
+          "detail": "+1,15 %, Wochenschluss; Infineon +4,25 %"
         },
         {
-          "label": "Bundeshaushalt 2027",
-          "value": "ca. 556 Mrd. €",
-          "detail": "Bundesrat billigt; rund 123 Mrd. € neue Kredite im Kernhaushalt"
+          "label": "Bundespräsidentenwahl",
+          "value": "30.1.2027",
+          "detail": "Aigner (CSU) nominiert von Union, SPD, Grünen"
         },
         {
-          "label": "Stromsteuer ab 1.1.2027",
-          "value": "1 € / MWh",
-          "detail": "Senkung von 20,50 € für alle Verbraucher; rund 34,50 € Ersparnis für Singles"
+          "label": "Skispringen Engelberg",
+          "value": "329,5 Pkt.",
+          "detail": "Lindvik siegt; Raimund bester Deutscher"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "today": true,
+          "title": "Bundesrat-Votum zur AfD: Dobrindt will Arbeitsgruppe offenbar nicht einberufen",
+          "text": "Zwölf Länder hatten am Freitag für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Laut Medienberichten hält Innenminister Dobrindt sie für wenig sinnvoll, die Grünen werfen ihm Verantwortungslosigkeit vor.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html"
+            },
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bericht-dobrindt-will-keine-arbeitsgruppe-zu-afd-verbot/100278815.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Union, SPD und Grüne schlagen Ilse Aigner offiziell als Bundespräsidentin vor",
+          "text": "Die Parteispitzen haben die CSU-Politikerin und bayerische Landtagspräsidentin Ilse Aigner an Bundestagspräsidentin Klöckner gemeldet; die Bundesversammlung wählt am 30. Januar 2027. Die Linke nominiert die Anwältin Seda Basay-Yildiz.",
+          "src": [
+            {
+              "n": "Pfalz-Express",
+              "u": "https://www.pfalz-express.de/ilse-aigner-offiziell-als-bundespraesidentin-vorgeschlagen/"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/politik/ilse-aigner-offiziell-fuer-bundespraesidentenwahl-am-30-januar-nominiert/70686738"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz",
+          "text": "Andacht in der Gedächtniskirche und Gedenken am Mahnmal mit Bundespräsident Steinmeier und Berlins Regierendem Bürgermeister Wegner; die 13 Namen der Todesopfer werden verlesen, um 20:02 Uhr läuten 13 Glockenschläge.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://berlin.t-online.de/region/berlin/id_101584260/zehn-jahre-nach-dem-attentat-andacht-fuer-opfer-vom-breitscheidplatz.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/10-Jahre-Breitscheidplatz/!6239068/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Bundesbank hebt Prognose an: Aufschwung getragen von Infrastruktur, Verteidigung und Exporten",
+          "text": "Die Bundesbank erwartet für 2026 ein BIP-Wachstum von 1,0 % und für 2027 von rund 1,1 %. Eine Entspannung bei der Inflation sieht sie vorerst nicht (November: 2,6 %).",
+          "src": [
+            {
+              "n": "WirtschaftsWoche",
+              "u": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html"
+            },
+            {
+              "n": "wallstreet-online",
+              "u": "https://wallstreet-online.de/nachricht/21859932-deutsche-inflation-3-duestere-langfrist-prognose-bundesbank"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Börsen am Wochenende geschlossen: DAX-Schlussstand vom Freitag bei 25.464,88 Punkten",
+          "text": "Der DAX schloss am Hexensabbat 1,15 % höher; Infineon (+4,25 % auf 50,00 €) führte die Gewinner an. Nächster Handelstag ist Montag.",
+          "src": [
+            {
+              "n": "finanzen.at (dpa-AFX)",
+              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847875"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-check-am-abend-fmc-infineon-und-brenntag-vorn-mtu-rheinmetall-und-fresenius"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Skispringen Engelberg: Lindvik gewinnt, Raimund bester Deutscher",
+          "text": "Marius Lindvik siegte auf der Großschanze mit 329,5 Punkten vor Ren Nikaido und Kacper Tomasiak. Philipp Raimund landete im Mittelfeld (Rang 12–14, Quellen uneinig), Wellinger wurde 34., Geiger 37.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html"
+            },
+            {
+              "n": "derStandard",
+              "u": "https://www.derstandard.de/story/3000000355161/skispringen-tschofenig-in-engelberg-vierter-sieg-an-lindvik"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Biathlon IBU-Cup: Lucas Fratzscher gewinnt Massenstart in Obertilliach",
+          "text": "Der Oberhofer siegte nach 38:55,2 Minuten bei nur einem Schießfehler, sein erster IBU-Cup-Erfolg seit fünf Jahren. David Zobel wurde Neunter.",
+          "src": [
+            {
+              "n": "Sport1",
+              "u": "https://wp.sport1.de/news/wintersport/biathlon/2026/12/biathlon-fratzscher-gewinnt-massenstart-in-obertilliach"
+            },
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/news/ne17552874/deutscher-biathlon-coup-im-ibu-cup/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Bundesliga, 14. Spieltag: Leverkusen schlägt Frankfurt 4:1, Mainz und Köln 2:2",
+          "text": "Weitere Ergebnisse vom Nachmittag: Elversberg – HSV 1:1. Das Abendspiel Leipzig – Dortmund (Leipzig führte zwischenzeitlich 1:0) war zum Redaktionsschluss noch nicht beendet.",
+          "src": [
+            {
+              "n": "hessenschau",
+              "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html"
+            },
+            {
+              "n": "kicker",
+              "u": "https://www.kicker.de/bundesliga/spieltag"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Tödlicher Unfall: ICE rammt bei Potsdam Auto am Bahnübergang und entgleist",
+          "text": "In der Nacht zum Samstag starben beide Autoinsassen am Bahnübergang bei Golm; der Triebkopf des ICE 655 (Bonn–Berlin) entgleiste. Die Strecke Potsdam–Werder ist gesperrt, die Ursache wird ermittelt.",
+          "src": [
+            {
+              "n": "Berliner Kurier",
+              "u": "https://www.berliner-kurier.de/article/ice-unfall-potsdam-werder-zwei-tote-brandenburg-10718319"
+            },
+            {
+              "n": "Ostdeutsche Allgemeine",
+              "u": "https://ostdeutscheallgemeine.com/article/ice-unfall-potsdam-werder-bahnstrecke-gesperrt-10718363"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Wetter: Sturmböen an den Küsten, an Heiligabend Regen statt Schnee",
+          "text": "Ein Atlantik-Tief bringt am Wochenende Böen bis 85 km/h an die Küsten. Weiße Weihnachten gibt es laut DWD nur in den höchsten Lagen, im Flachland meist Regen.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/sechs-tage-vor-heiligabend-der-dwd-beerdigt-den-traum-von-weissen-weihnachten-10716651"
+            },
+            {
+              "n": "Stuttgarter Zeitung",
+              "u": "https://www.stuttgarter-zeitung.de/panorama/weisse-weihnachten-2026-dwd-gibt-erste-schneeprognose-ab-79865596.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Bahn: Baustellenpause über Weihnachten beginnt",
+          "text": "Die InfraGO stellt ab heute die Bauarbeiten weitgehend ein. Reisende sollten sich dennoch auf volle Züge und Wetter einstellen.",
+          "src": [
+            {
+              "n": "dagens.de",
+              "u": "https://dagens.de/deutschland/baustellenpause-ueber-weihnachten-bei-der-bahn-reisende-sollten-sich-trotzdem-auf-reiseverkehr-und-wetter-vorbereiten"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-18",
+          "title": "Bayern schlägt Bremen 2:0 zum Auftakt des 14. Spieltags",
+          "text": "Der FC Bayern gewann das Freitagsspiel gegen Werder Bremen mit 2:0.",
+          "src": [
+            {
+              "n": "Suchergebnis Bundesliga",
+              "u": "https://www.kicker.de/bundesliga/spieltag"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
           "title": "Bundesrat billigt Bundeshaushalt 2027: rund 556 Mrd. Euro Ausgaben",
           "text": "Die Länderkammer gab den Haushalt endgültig frei; der Kernhaushalt sieht laut Berichten rund 123 Mrd. Euro neue Kredite vor, etwa 25 Mrd. mehr als im Vorjahr.",
           "src": [
@@ -430,7 +610,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-18",
-          "today": true,
           "title": "Bundesrat gibt Spritpreisdeckel frei – zunächst auf vier Monate befristet",
           "text": "Der Deckel soll Preisspitzen verhindern, der bisherige Tankrabatt läuft zum Jahresende aus. Das RWI erwartet laut Bericht eine deutlich geringere Wirkung als beim früheren Rabatt.",
           "src": [
@@ -447,7 +626,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-18",
-          "today": true,
           "title": "Bundesrat: Pflegereform passiert, Wohngeld-Erhöhung zum Januar ausgesetzt",
           "text": "Die erste Stufe der Pflegereform ist beschlossen; ab 2027 werden die Schwellen für neue Pflegegrade angehoben. Die Wohngeld-Reform wurde gebilligt, die geplante Erhöhung zum 1. Januar 2027 entfällt.",
           "src": [
@@ -464,7 +642,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-18",
-          "today": true,
           "title": "Bundesrat: Zwölf Länder für ergebnisoffene Prüfung des Umgangs mit der AfD",
           "text": "Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. Vorgesehen ist eine Bund-Länder-Arbeitsgruppe, kein formeller Verbotsantrag.",
           "src": [
@@ -481,7 +658,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-18",
-          "today": true,
           "title": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
           "text": "Union und SPD stimmten zu, AfD, Grüne und Linke lehnten ab. Auf der Tagesordnung der letzten Sitzungswoche standen außerdem Rentenanträge der Linken und das Bundesopferbeauftragtengesetz.",
           "src": [
@@ -514,7 +690,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-18",
-          "today": true,
           "title": "Bundesrat billigt Stromsteuersenkung und EEG-Reform",
           "text": "Ab 1. Januar 2027 sinkt die Stromsteuer für alle von 20,50 auf 1 Euro je MWh; ein Einpersonenhaushalt spart rund 34,50 Euro im Jahr. Auch die Zuckersteuer (ab 2028) und die EEG-Reform passierten die Länderkammer, die Länder kritisierten das EEG in einer Entschließung.",
           "src": [
@@ -531,7 +706,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-18",
-          "today": true,
           "title": "DAX schließt 1,15 % höher bei 25.464,88 Punkten – kleines Wochenplus",
           "text": "Der Index knüpfte an die Vortageserholung an und lag zum Wochenschluss rund 0,4 % im Plus; Infineon führte die Gewinner mit gut 4 % an. Der MDax stieg 0,95 % auf 30.217,33 Punkte, der große Verfall am Terminmarkt belastete nicht.",
           "src": [
@@ -572,7 +746,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-18",
-          "today": true,
           "title": "Weihnachtsreisewelle rollt an: Staugefahr am Freitag und Samstag",
           "text": "In mehreren Ländern beginnen die Ferien; die Bahn erwartet die meisten Fahrgäste am 22., 23. und 27. Dezember. Der Start verlief weitgehend ruhig, InfraGO pausiert die Bauarbeiten ab 19. Dezember weitgehend.",
           "src": [
@@ -589,7 +762,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-18",
-          "today": true,
           "title": "DWD: Mildes, nasses Wochenende mit stürmischen Böen im Westen",
           "text": "Höchstwerte von 4 bis 12 Grad, gebietsweise Regen; Schnee gibt es nur in höheren Lagen. Weiße Weihnachten sind laut Prognose in den meisten Regionen unwahrscheinlich.",
           "src": [
@@ -1000,134 +1172,6 @@ window.BRIEFING_DATA = {
             {
               "n": "wetter.com",
               "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-dienstag-15-dezember-2026-temperaturen-auf-dem-weg-nach-oben_aid_6b1fa41184b71275c00c2c61.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-13",
-          "title": "Wochenausblick: EZB-Entscheid, ZEW und ifo nach DAX-Wochenminus",
-          "text": "Der DAX schloss die Woche bei 25.315,60 Punkten (−2,3 %), belastet von der KI-Finanzierungsangst. In der neuen Woche stehen EZB (17.12.), ZEW, ifo und der Verfallstag (18.12.) an.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
-            },
-            {
-              "n": "XTB",
-              "u": "https://www.xtb.com/de/Marktanalysen/Trading-News/dax-tendenz-leicht-aufwaerts-chartanalyse-prognose-wochenausblick"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "title": "Freiburg gewinnt 4:1 in Mainz",
-          "text": "Igor Matanović traf doppelt, Mainz ging durch Königsdörffer zunächst in Führung; Freiburg lag zur Pause 2:1 vorn und rückte vorübergehend auf Rang zwei.",
-          "src": [
-            {
-              "n": "news.de",
-              "u": "https://www.news.de/sport/860268190/fsv-mainz-05-vs-sc-freiburg-am-13-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
-            },
-            {
-              "n": "t-online",
-              "u": "https://t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/1-4-freiburg-gewinnt-gegen-mainz-bundesliga-liveticker.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "title": "Biathlon-Massenstarts in Annecy: Horn bester Deutscher als Zwölfter",
-          "text": "Bei den Männern siegte Martin Uldal vor Botn und Claude, Horn blieb knapp außerhalb der Top Ten. Bei den Frauen gewann Lou Jeanmonnot; Hettich-Walz wurde 13., Kink 22., Fichtner 28.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2592/annecy/ma11978435/ergebnisse"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978444/ergebnisse"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-13",
-          "title": "Fahrplanwechsel: Neue ICE-Sprinter und Halbstundentakt Berlin–Hamburg",
-          "text": "Seit heute gilt der Fahrplan 2027: Der Hamburg–München-Sprinter hält nur in Hannover und Nürnberg, Berlin–Stuttgart bekommt drei Sprinter je Richtung. Fernverkehrspreise bleiben laut DB stabil.",
-          "src": [
-            {
-              "n": "netz-trends.de",
-              "u": "https://www.netz-trends.de/bahn-fahrplanwechsel-13-dezember-neue-ice-sprinter-hamburg-muenchen-berlin-stuttgart/"
-            },
-            {
-              "n": "bahndampf.de",
-              "u": "https://www.bahndampf.de/deutsche-bahn/db-fahrplanwechsel"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-13",
-          "title": "DWD: Schnee und Glätte im Nordosten, ab Montag deutlich milder",
-          "text": "Östlich der Elbe fielen 1 bis 5 cm Schnee, stellenweise bis 10 cm von Nordfriesland bis in die Prignitz. Am Montag zieht von Westen Regen auf, die Temperaturen steigen.",
-          "src": [
-            {
-              "n": "Deutscher Wetterdienst",
-              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "title": "Hoffenheim schlägt Bayern 3:1 – erste Saisonniederlage",
-          "text": "Hložek traf per Elfmeter und erneut in der 65. Minute, Asllani machte in der 85. Minute alles klar; Brown hatte für Bayern ausgeglichen. Bayerns Serie von 32 Auswärtsspielen ohne Niederlage endete, Dortmund führt mit 30 Punkten vor Leverkusen (28), Freiburg (27) und Bayern (26).",
-          "src": [
-            {
-              "n": "Presse Augsburg",
-              "u": "https://presse-augsburg.de/1-bundesliga-hoffenheim-fuegt-bayern-erste-saisonniederlage-zu/"
-            },
-            {
-              "n": "DFB-Datencenter",
-              "u": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/current"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "title": "Leverkusen gewinnt 3:0 in Bremen",
-          "text": "Bayer 04 siegte am 13. Spieltag bei Werder, die damit erstmals in dieser Saison zu Hause verloren.",
-          "src": [
-            {
-              "n": "fussballnationalmannschaft.net",
-              "u": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-werder-leverkusen-0-3-2-123355158.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-13",
-          "title": "Handball-EM der Frauen: Deutschland schlägt Frankreich 23:22",
-          "text": "Das DHB-Team gewann ohne die erkrankte Kapitänin Antje Döll einen Krimi und führt die Hauptrundengruppe mit 6:0 Punkten an.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-13",
-          "title": "Weihnachtstauwetter: Bis zu 12 Grad zum Wochenstart",
-          "text": "Ab Dienstag wird es im Westen und Südwesten deutlich milder, im Nordosten bleibt örtlich Frost mit Glättegefahr.",
-          "src": [
-            {
-              "n": "The Weather Channel",
-              "u": "https://weather.com/de-DE/wetter/deutschland/news/2026-12-13-bis-zu-12-grad-weihnachtstauwetter-erreicht-deutschland"
             }
           ]
         }
