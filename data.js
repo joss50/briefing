@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-19T19:00:54+01:00",
+  "updated": "2026-12-20T01:10:11+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-19",
-      "title": "IMA-Naviferia in Penonomé",
-      "note": "Letzte Verkaufsrunde, Bolsa navideña zu 15 US-$",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-19T18:30:00+01:00",
@@ -28,7 +21,7 @@ window.BRIEFING_DATA = {
       "country": "pa",
       "start": "2026-12-20",
       "title": "Jahrestag der US-Invasion von 1989",
-      "note": "Gedenken; Telemetro berichtete über die Opfer",
+      "note": "Gedenken",
       "allDay": true
     },
     {
@@ -46,10 +39,24 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-22",
+      "title": "Meduca startet Förderprogramm PRAE",
+      "note": "Für Schüler mit bis zu drei nicht bestandenen Fächern",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-23",
       "title": "Höhere EZB-Leitzinsen gelten",
       "note": "Einlagensatz 2,75 %",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-23",
+      "title": "Asamblea: Haushaltskommission (vorgemerkt)",
+      "note": "Mittelumschichtung für die Dieselsubvention",
       "allDay": true
     },
     {
@@ -96,6 +103,13 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2027-01-01",
+      "title": "Dieselsubvention: Frist für Umschichtung",
+      "note": "Ohne Asamblea-Beschluss in Gefahr",
+      "allDay": true
+    },
+    {
+      "country": "pa",
       "start": "2027-01-02",
       "title": "Neue Sitzungsperiode der Asamblea Nacional beginnt",
       "note": "Wahlrechtsreformen als Schwerpunkt",
@@ -107,49 +121,78 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino warnt vor Ende der Dieselsubvention, 7,1 % Wachstum bei schwachem Arbeitsmarkt, Bronze bei der U10-WM",
+      "tagline": "Streit um Naviferias nach vier Toten, IWF rät zu höherer Mehrwertsteuer, Dieselsubvention in der Schwebe",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-18T19:10:16-05:00",
+      "updated": "2026-12-19T19:10:11-05:00",
       "lead": {
-        "title": "Mulino droht mit Ende der Dieselsubvention – Asamblea soll Umschichtung freigeben",
-        "text": "Der Präsident forderte die Asamblea auf, die festhängenden Mittelumschichtungen vor dem 1. Januar zu genehmigen, sonst sei die Dieselsubvention gefährdet. Er verwies auf die Kanal-Dividenden, die auch Programme wie „120 a los 65“ und PASE-U mittragen. Daneben blieben die Naviferias mit Streit und dem vierten Todesfall das Gesprächsthema."
+        "title": "Vier Tote bei den Naviferias: Anzeigen, Streit und Mulinos Rückendeckung",
+        "text": "Nach vier Todesfällen rund um die IMA-Naviferias gingen Strafanzeigen gegen Direktor Nilo Murillo bei der Staatsanwaltschaft ein. Präsident Mulino nannte die Kritik „Politiquería“, stellte sich hinter Murillo und räumte zugleich ein, dass das alte Verkaufsmodell geändert werden muss. Daneben bleiben die Dieselsubvention und die IWF-Empfehlung zur Mehrwertsteuer Themen."
       },
       "stats": [
         {
-          "label": "BIP 3. Quartal",
-          "value": "+7,1 %",
-          "detail": "Januar–September: +6,1 %, aber weniger Vollzeitstellen"
+          "label": "Naviferia-Tote",
+          "value": "4",
+          "detail": "La Chorrera, Pan de Azúcar, Tambo; Anzeigen gegen IMA-Direktor"
         },
         {
-          "label": "Dengue",
-          "value": "1.500 Fälle",
-          "detail": "25 aktiv in Panamá Este"
+          "label": "Kanal-Tiefgang ab 27.12.",
+          "value": "49 Fuß",
+          "detail": "Neopanamax, zuvor 50 Fuß; trockenster November"
         },
         {
-          "label": "U10-Panamericano",
-          "value": "5:4",
-          "detail": "Bronze gegen Mexiko"
+          "label": "ITBMS heute",
+          "value": "7 %",
+          "detail": "IWF empfiehlt, eine Anhebung zu erwägen"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "today": true,
-          "title": "Mulino: Dieselsubvention in Gefahr, wenn die Asamblea Mittelumschichtung blockiert",
-          "text": "Der Präsident forderte die Asamblea auf, die in der Haushaltskommission festhängenden Umschichtungen vor dem 1. Januar zu genehmigen, sonst sei die Dieselsubvention gefährdet. Ein Teil der Mittel stammt aus den Kanal-Abführungen; ohne diese Dividenden wären laut Mulino auch Programme wie „120 a los 65“ und PASE-U betroffen.",
+          "title": "Mulino nennt Kritik nach vier Naviferia-Toten „Politiquería“",
+          "text": "Der Präsident stellte sich hinter IMA-Direktor Nilo Murillo und sagte, die Vorfälle seien niemandes Schuld. Er räumte aber ein, dass das Verkaufsmodell aus den 1960er-Jahren überholt sei und die Ausgabe neu gedacht werden müsse.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/mulino-califica-de-politiqueria-las-criticas-por-las-muertes-en-las-naviferias/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/presidente-mulino-lamenta-fallecimientos-naviferias-y-anuncia-que-se-replanteara-la-entrega-n6101826"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Mulino bestätigt neues Krankenhaus in San Félix und Kabinett in Tolé",
+          "text": "Laut Destino Panamá ist ein neues Krankenhaus in San Félix genehmigt. Eine erweiterte Kabinettssitzung in Tolé kündigte der Präsident für Ende Januar 2027 an.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-18",
+          "title": "Mulino: Dieselsubvention in Gefahr, wenn die Asamblea die Mittelumschichtung blockiert",
+          "text": "Ohne Genehmigung der Umschichtung könnte die Subvention ab 1. Januar wackeln. Die Haushaltskommission tagte mangels Quorums nicht; ein Termin am 23. Dezember ist vorgemerkt.",
           "src": [
             {
               "n": "La Estrella de Panamá",
               "u": "https://www.laestrella.com.pa/panama/nacional/subsidio-al-diesel-en-riesgo-mulino-pide-a-la-asamblea-aprobar-el-traslado-de-partida-FC28081657"
             },
             {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-advierte-que-dividendos-del-canal-se-afectarian-120-los-65-y-el-pase-u-n6101824"
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/panama/nacionales/mulino-alerta-que-subsidio-al-diesel-podria-peligrar-desde-el-1-de-enero-BC28082223"
             }
           ]
         },
@@ -180,18 +223,26 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
+          "cat": "eco",
           "date": "2026-12-17",
-          "title": "Mulino legt Teilveto gegen Biocomercio- und Pflanzenschutzgesetz ein",
-          "text": "Der Präsident sandte die Projekte 430 (nachhaltiger Biohandel) und 541 (phyto- und zoosanitäre Maßnahmen) an die Asamblea zurück; bei 430 beanstandet er Steuervorteile und den Fonds als verfassungswidrig und unzweckmäßig. Adressiert ist das Schreiben an Parlamentspräsidentin Shirley Castañedas.",
+          "title": "IWF rät Panamá, eine höhere Mehrwertsteuer (ITBMS) zu erwägen",
+          "text": "Der Artikel-IV-Bericht empfiehlt, die Bemessungsgrundlage zu erweitern, Ausnahmen zu prüfen und eine Anhebung des Satzes von 7 % zu erwägen. Der IWF erwartet für 2026 rund 5 % Wachstum.",
           "src": [
             {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/mulino-veta-parcialmente-proyectos-ley-biocomercio-sanidad-agropecuaria_1_2275916.html"
-            },
+              "n": "Infobae Panamá",
+              "u": "https://www.infobae.com/panama/2026/12/19/el-fmi-recomienda-a-panama-considerar-un-aumento-del-impuesto-al-consumo/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-18",
+          "title": "500 Mio. US-$ Kanalüberschüsse sollen Erdbebenschäden an Wohnungen decken",
+          "text": "Laut Mulino muss die Regierung im Januar einen Nachtragskredit in der Asamblea beantragen, um Kanalüberschüsse für vom Beben vom 9. Oktober betroffene Häuser zu nutzen.",
+          "src": [
             {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/mulino-veta-exoneraciones-fiscales-y-fondo-del-proyecto-de-biocomercio-CM28063212"
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/panama/nacionales/mulino-alerta-que-subsidio-al-diesel-podria-peligrar-desde-el-1-de-enero-BC28082223"
             }
           ]
         },
@@ -213,6 +264,22 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
+          "date": "2026-12-17",
+          "title": "Kanal: Tiefgang sinkt ab 27. Dezember auf 49 Fuß, Kürzung auf 32 Transits folgt 2027",
+          "text": "Wegen des trockensten Novembers seit Jahrzehnten reduziert die ACP den Neopanamax-Tiefgang von 50 auf 49 Fuß. Die Zahl der Transits sinkt voraussichtlich erst im Januar oder Februar.",
+          "src": [
+            {
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
           "date": "2026-12-18",
           "today": true,
           "title": "AbonoPaTi: 3.000 US-$ Zuschuss für Anzahlung bei Neubauwohnungen",
@@ -225,34 +292,15 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Kanal überweist Rekord-Dividende von 3,726 Mrd. US-$ an den Staat",
-          "text": "Die ACP übergab den Betrag für das Geschäftsjahr 2026 an Präsident Mulino; die außerordentlichen Überschüsse sollen in den Wiederaufbau nach dem Beben fließen, sobald der Nachtragskredit genehmigt ist. Mulino nannte 500 Mio. US-$ für die Erdbebengebiete.",
+          "cat": "spo",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Sportjahr 2026: Didier Rodríguez gewinnt Gold über 3.000 m Hindernis",
+          "text": "Infobae zieht Bilanz eines „historischen“ Sportjahres mit Blick auf Los Angeles 2028. Der Läufer holte bei den Südamerikaspielen Gold über 3.000 m Hindernis.",
           "src": [
             {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/canal-de-panama-entrega-3726-millone-millones-en-dividendos-la-cifra-mas-alta-en-la-historia/"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/canal-panama-entrega-tres-mil-millones-estado-excedentes-terremoto-jose-raul-mulino_1_2275871.html"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/canal-panama-entrega-b3726-millones-al-estado-excedentes-seran-destinados-la-reconstruccion-n6101708"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Kanal: Tiefgang bleibt, Kürzung auf 32 Transits erst 2027",
-          "text": "Laut ACP-Chefin Ilya Espino de Marotta bleibt die Zahl der Transits im Dezember unverändert; nach dem trockensten November der Kanalgeschichte sinkt sie im Januar/Februar 2027 auf 32 pro Tag. Oktober und November brachten 2.023 Transits, 0,6 % weniger als im Vorjahr.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/19/panama-tuvo-un-2026-historico-con-la-mira-puesta-en-los-angeles-2028/"
             }
           ]
         },
@@ -291,18 +339,60 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "today": true,
-          "title": "Naviferia: Beschwerden über Vordrängler und Streit, letzte Verkaufsrunde angekündigt",
-          "text": "Bei der Naviferia in der Gobernación gab es Vorwürfe wegen „juega vivo“ und eine Schlägerei; der IMA kündigte die letzte Verkaufsrunde an, am Samstag in Penonomé. Zuvor hatte der IMA einen vierten Todesfall in Tambo, Coclé, bestätigt.",
+          "title": "Naviferias: Strafanzeigen gegen IMA-Direktor nach vier Todesfällen",
+          "text": "Zwei Anzeigen bei der Staatsanwaltschaft nennen Nilo Murillo; es geht um Amtsmissbrauch und fahrlässige Tötung. Die Toten gab es in La Chorrera, Pan de Azúcar und Tambo (Penonomé). Eine Schuld ist nicht festgestellt.",
           "src": [
             {
               "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/denuncias-juega-vivo-y-pelea-naviferia-del-ima-la-gobernacion-panama-n6101833"
+              "u": "https://www.telemetro.com/nacionales/presentan-denuncia-penal-contra-director-del-ima-cuatro-muertes-las-naviferias-n6101759"
             },
             {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/muertes-en-las-naviferias-del-ima-llegan-al-ministerio-publico/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-18",
+          "title": "Zwei gefesselte Leichen am Corredor de los Pobres gefunden",
+          "text": "Ein Motorradfahrer entdeckte die Männer im Gras bei Ernesto Córdoba; die Hände waren auf dem Rücken gebunden, die Körper in Plastik gehüllt. Identität und Täter sind offiziell noch offen.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/hallan-hombres-vida-corredor-pobres_1_2276089.html"
+            },
+            {
+              "n": "Infobae Panamá",
+              "u": "https://www.infobae.com/panama/2026/12/19/el-hallazgo-de-dos-cadaveres-en-el-corredor-de-los-pobres-agrava-la-preocupacion-por-la-violencia-en-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Wetter: Windböen von 50–70 km/h und bis 37 °C",
+          "text": "Laut IMHPA-Prognose bei TVN gab es starke Böen vor allem in Panamá Oeste, den Zentralprovinzen und Chiriquí, vereinzelt Regen und sehr hohe UV-Strahlung.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/clima-panama-rafagas-vientos-altas-temperaturas-pronostico-de-este-sabado-19-de-diciembre-de-2026-extrema-radiacion_1_2276121.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "today": true,
+          "title": "Meduca startet am 22. Dezember das Förderprogramm PRAE",
+          "text": "Das Aufholprogramm richtet sich an Schüler, die bis zu drei Fächer nicht bestanden haben.",
+          "src": [
+            {
               "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-17-de-diciembre-de-2026/"
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
             }
           ]
         },
@@ -316,48 +406,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales/minsa-reporta-1500-casos-dengue-panama-este-pacora-y-union-azuero-las-areas-mas-afectadas-n6101818"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "today": true,
-          "title": "Hitzewarnung: Minsa rät zu Vorsicht, bis 36 °C erwartet",
-          "text": "Das Minsa warnt vor langem Aufenthalt in der Sonne und in Menschenansammlungen; der Imhpa erwartet teils bewölkt, vereinzelte Schauer und bis zu 36 °C.",
-          "src": [
-            {
-              "n": "Eco TV",
-              "u": "https://www.ecotvpanama.com/nacionales/minsa-advierte-riesgos-del-calor-panama-y-recomienda-evitar-aglomeraciones-n6101802"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/imhpa-como-estaran-las-condiciones-del-tiempo-este-viernes-18-diciembre-n6101786"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "today": true,
-          "title": "CSS zahlt Renten und Pensionen aus",
-          "text": "Die Sozialversicherung begann am Freitag mit der Auszahlung an Rentner und Pensionäre.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-17",
-          "title": "Cerro Patacón: bis zu 84.000 Tonnen Müll im Dezember",
-          "text": "Die Deponie nimmt im Dezember deutlich mehr auf als die üblichen 72.000 Tonnen.",
-          "src": [
-            {
-              "n": "La Prensa (Titelseite)",
-              "u": "https://multimedia.corprensa.com/multimedia/ediciones/la_prensa/2026-12-17/"
             }
           ]
         }
