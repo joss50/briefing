@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-20T01:10:11+01:00",
+  "updated": "2026-12-20T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-19T18:30:00+01:00",
-      "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
-      "note": "20:02 Uhr Glockengeläut; Livestream",
-      "allDay": false
-    },
-    {
-      "country": "de",
-      "start": "2026-12-20",
-      "title": "Bundesliga, 14. Spieltag: Sonntagsspiele",
-      "note": "Abschluss des Spieltags",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-20",
@@ -74,6 +60,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2026-12-25",
+      "title": "Erster Weihnachtstag",
+      "note": "Gesetzlicher Feiertag",
+      "allDay": true
+    },
+    {
       "country": "pa",
       "start": "2026-12-27",
       "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
@@ -85,6 +78,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-31",
       "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
       "note": "Bis Jahresende erwartet",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-31",
+      "title": "Silvester",
+      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
       "allDay": true
     },
     {
@@ -415,39 +415,93 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Aigner als Bundespräsidentin nominiert, Streit um AfD-Arbeitsgruppe, Gedenken am Breitscheidplatz, ICE-Unglück bei Potsdam",
+      "tagline": "Gefährder-Festnahme zum Breitscheidplatz-Gedenken, Freiburg auf Rang zwei, mildes Weihnachtswetter",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-19T19:00:54+01:00",
+      "updated": "2026-12-20T19:05:00+01:00",
       "lead": {
-        "title": "Zehn Jahre Breitscheidplatz: Deutschland gedenkt – und politisch wird die Nachfolge Steinmeiers klar",
-        "text": "Berlin gedachte am Samstagabend der Opfer des Anschlags von 2016; Bundespräsident Steinmeier und Regierungschef Wegner sprachen, um 20:02 Uhr läuteten 13 Glockenschläge. Politisch rückte die Wahl von Ilse Aigner am 30. Januar in den Blick, während Dobrindt die vom Bundesrat geforderte AfD-Arbeitsgruppe offenbar ablehnt. Dazu kamen ein tödlicher ICE-Unfall bei Potsdam und sportliche Erfolge von Lindvik in Engelberg und Fratzscher im Biathlon."
+        "title": "Zehn Jahre Breitscheidplatz: Sicherheit auf den Weihnachtsmärkten im Blick",
+        "text": "Nach dem Gedenken an den Anschlag vom 19. Dezember 2016 rückte die Sicherheit der Weihnachtsmärkte in den Fokus: Die Berliner Polizei nahm in der Nacht zum Samstag einen 23-jährigen islamistischen Gefährder in Unterbindungsgewahrsam, dessen Handy nun ausgewertet wird. Politisch blieb der Sonntag ruhig; die Wahl von Ilse Aigner zur Bundespräsidentin am 30. Januar und der Streit um die AfD-Arbeitsgruppe bleiben die Themen der kommenden Wochen. Sportlich setzte sich Freiburg mit einem späten 2:1 gegen Stuttgart auf Rang zwei."
       },
       "stats": [
         {
           "label": "DAX-Schluss (Freitag)",
           "value": "25.464,88",
-          "detail": "+1,15 %, Wochenschluss; Infineon +4,25 %"
+          "detail": "+1,15 %, Wochenschluss; Infineon +4,3 %, MTU −8,8 %"
         },
         {
           "label": "Bundespräsidentenwahl",
           "value": "30.1.2027",
-          "detail": "Aigner (CSU) nominiert von Union, SPD, Grünen"
+          "detail": "Aigner (CSU) von Union, SPD und Grünen nominiert"
         },
         {
-          "label": "Skispringen Engelberg",
-          "value": "329,5 Pkt.",
-          "detail": "Lindvik siegt; Raimund bester Deutscher"
+          "label": "SC Freiburg – VfB Stuttgart",
+          "value": "2:1",
+          "detail": "Goto in der 94. Minute; Freiburg auf Rang zwei"
         }
       ],
       "items": [
         {
+          "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Weihnachtswetter: mild und nass, Schnee nur in Höhenlagen",
+          "text": "Laut DWD-Prognosen bleibt es bis Heiligabend wechselhaft und mild, teils mit Regen; Neuschnee gibt es zunächst nur oberhalb von etwa 800 bis 1.000 Metern. Weiße Weihnachten sind für den Großteil des Landes damit unwahrscheinlich.",
+          "src": [
+            {
+              "n": "Berliner Zeitung (DWD)",
+              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-19",
+          "title": "Berlin: Islamistischer Gefährder vor Weihnachtsmärkten in Gewahrsam genommen",
+          "text": "Die Polizei nahm in der Nacht zum Samstag einen 23-jährigen Gefährder fest, der trotz Verbots Weihnachtsmärkte besucht haben soll. Er bleibt bis zu sieben Tage in Unterbindungsgewahrsam; sein Handy wird ausgewertet, ob ein Anschlag geplant war.",
+          "src": [
+            {
+              "n": "Tagesspiegel (dpa)",
+              "u": "https://www.tagesspiegel.de/politik/dpa-anschlag-geplant-terroranschlag-vor-zehn-jahren-gefahrder-festgenommen-16431255.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Bundesliga: Freiburg schlägt Stuttgart spät mit 2:1 und ist Zweiter",
+          "text": "Suzuki brachte Freiburg früh in Führung, Mittelstädt glich aus, und Goto traf in der Nachspielzeit zum Sieg. Stuttgart war nach Gelb-Rot für Stiller in Unterzahl.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-14-spieltag-sc-freiburg-vfb-stuttgart-spielbericht-100.html"
+            },
+            {
+              "n": "bundesliga.com",
+              "u": "https://www.bundesliga.com/de/bundesliga/news/sport-club-freiburg-vfb-stuttgart-spieltag-14-spielbericht-highlights-40508"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Jahresendrallye: Sechs Handelstage für den DAX-Schlussspurt",
+          "text": "Nach dem Wochenplus von 0,6 % und der zurückeroberten 200-Tage-Linie liegt der DAX seit Jahresbeginn rund 4 % im Plus. Offen ist, ob die Weihnachtsrally noch kommt.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/jahresendrallye-2026-weihnachtsrally-kommt-sie-noch-20-12-2026"
+            }
+          ]
+        },
+        {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
           "title": "Bundesrat-Votum zur AfD: Dobrindt will Arbeitsgruppe offenbar nicht einberufen",
           "text": "Zwölf Länder hatten am Freitag für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Laut Medienberichten hält Innenminister Dobrindt sie für wenig sinnvoll, die Grünen werfen ihm Verantwortungslosigkeit vor.",
           "src": [
@@ -464,7 +518,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
           "title": "Union, SPD und Grüne schlagen Ilse Aigner offiziell als Bundespräsidentin vor",
           "text": "Die Parteispitzen haben die CSU-Politikerin und bayerische Landtagspräsidentin Ilse Aigner an Bundestagspräsidentin Klöckner gemeldet; die Bundesversammlung wählt am 30. Januar 2027. Die Linke nominiert die Anwältin Seda Basay-Yildiz.",
           "src": [
@@ -481,7 +534,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
           "title": "Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz",
           "text": "Andacht in der Gedächtniskirche und Gedenken am Mahnmal mit Bundespräsident Steinmeier und Berlins Regierendem Bürgermeister Wegner; die 13 Namen der Todesopfer werden verlesen, um 20:02 Uhr läuten 13 Glockenschläge.",
           "src": [
@@ -498,7 +550,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-19",
-          "today": true,
           "title": "Bundesbank hebt Prognose an: Aufschwung getragen von Infrastruktur, Verteidigung und Exporten",
           "text": "Die Bundesbank erwartet für 2026 ein BIP-Wachstum von 1,0 % und für 2027 von rund 1,1 %. Eine Entspannung bei der Inflation sieht sie vorerst nicht (November: 2,6 %).",
           "src": [
@@ -515,7 +566,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-19",
-          "today": true,
           "title": "Börsen am Wochenende geschlossen: DAX-Schlussstand vom Freitag bei 25.464,88 Punkten",
           "text": "Der DAX schloss am Hexensabbat 1,15 % höher; Infineon (+4,25 % auf 50,00 €) führte die Gewinner an. Nächster Handelstag ist Montag.",
           "src": [
@@ -532,7 +582,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-19",
-          "today": true,
           "title": "Skispringen Engelberg: Lindvik gewinnt, Raimund bester Deutscher",
           "text": "Marius Lindvik siegte auf der Großschanze mit 329,5 Punkten vor Ren Nikaido und Kacper Tomasiak. Philipp Raimund landete im Mittelfeld (Rang 12–14, Quellen uneinig), Wellinger wurde 34., Geiger 37.",
           "src": [
@@ -549,7 +598,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-19",
-          "today": true,
           "title": "Biathlon IBU-Cup: Lucas Fratzscher gewinnt Massenstart in Obertilliach",
           "text": "Der Oberhofer siegte nach 38:55,2 Minuten bei nur einem Schießfehler, sein erster IBU-Cup-Erfolg seit fünf Jahren. David Zobel wurde Neunter.",
           "src": [
@@ -566,7 +614,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-19",
-          "today": true,
           "title": "Bundesliga, 14. Spieltag: Leverkusen schlägt Frankfurt 4:1, Mainz und Köln 2:2",
           "text": "Weitere Ergebnisse vom Nachmittag: Elversberg – HSV 1:1. Das Abendspiel Leipzig – Dortmund (Leipzig führte zwischenzeitlich 1:0) war zum Redaktionsschluss noch nicht beendet.",
           "src": [
@@ -583,7 +630,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-19",
-          "today": true,
           "title": "Tödlicher Unfall: ICE rammt bei Potsdam Auto am Bahnübergang und entgleist",
           "text": "In der Nacht zum Samstag starben beide Autoinsassen am Bahnübergang bei Golm; der Triebkopf des ICE 655 (Bonn–Berlin) entgleiste. Die Strecke Potsdam–Werder ist gesperrt, die Ursache wird ermittelt.",
           "src": [
@@ -600,7 +646,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-19",
-          "today": true,
           "title": "Wetter: Sturmböen an den Küsten, an Heiligabend Regen statt Schnee",
           "text": "Ein Atlantik-Tief bringt am Wochenende Böen bis 85 km/h an die Küsten. Weiße Weihnachten gibt es laut DWD nur in den höchsten Lagen, im Flachland meist Regen.",
           "src": [
@@ -617,7 +662,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-19",
-          "today": true,
           "title": "Bahn: Baustellenpause über Weihnachten beginnt",
           "text": "Die InfraGO stellt ab heute die Bauarbeiten weitgehend ein. Reisende sollten sich dennoch auf volle Züge und Wetter einstellen.",
           "src": [
@@ -1164,62 +1208,6 @@ window.BRIEFING_DATA = {
             {
               "n": "ZDFheute",
               "u": "https://www.zdfheute.de/video/heute-in-deutschland"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-14",
-          "title": "ifo senkt Prognose: 1,2 % Wachstum 2026, Inflation steigt",
-          "text": "Das ifo erwartet für 2026 ein Plus von 1,2 % (Herbst: 1,4 %), für 2027 1,1 % und eine Inflation von 3,3 %. Hohe Energiepreise bremsen die Erholung.",
-          "src": [
-            {
-              "n": "ARIVA",
-              "u": "https://www.ariva.de/news/ifo-senkt-konjunkturprognose-und-erwartet-hoehere-inflation-12240223"
-            },
-            {
-              "n": "ifo Institut",
-              "u": "https://www.ifo.de/en/facts/2026-12-14/ifo-economic-forecast-winter-2026-recovery-of-german-economy-resting-on-slim-foundation"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-14",
-          "title": "DAX schließt 0,17 % im Plus bei 25.358,32 Punkten",
-          "text": "Der Leitindex hielt die 25.000-Punkte-Marke, die er am Freitag zeitweise unterschritten hatte. Die Anleger warteten auf die Zinsentscheide von EZB und Bank of England am Donnerstag; der MDax verlor 0,34 % auf 30.225,60 Punkte.",
-          "src": [
-            {
-              "n": "finanzen.net (dpa-AFX)",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-16117056"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-14",
-          "title": "Bayer führt den DAX an, Autowerte gefragt",
-          "text": "Bayer schloss 4,8 % im Plus, nachdem die Aktie nach dem Rückschlag beim Schlaganfall-Kandidaten Milvexian von Bristol Myers Squibb zeitweise über 11 % gestiegen war. Volkswagen legte 3,1 %, BMW 2,7 % und Mercedes 1,8 % zu.",
-          "src": [
-            {
-              "n": "ARIVA.DE (dpa-AFX)",
-              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-14",
-          "title": "Glätte im Nordosten, sonst Regen und mildere Luft",
-          "text": "Der DWD warnte am Morgen in Brandenburg und Mecklenburg vor Schneeglätte und gefrierender Nässe, im übrigen Land fiel verbreitet Regen bei 3 bis 11 Grad. In der Nacht zu Dienstag ist östlich der Linie Rostock–Berlin–Dresden gefrierender Regen möglich.",
-          "src": [
-            {
-              "n": "proplanta.de (DWD)",
-              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/dwd-wetterwarnungen-fuer-deutschland-14-12-2026_article1797231741.html"
-            },
-            {
-              "n": "wetter.com",
-              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-dienstag-15-dezember-2026-temperaturen-auf-dem-weg-nach-oben_aid_6b1fa41184b71275c00c2c61.html"
             }
           ]
         }
