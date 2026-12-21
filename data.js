@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-21T01:10:09+01:00",
+  "updated": "2026-12-21T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-21",
-      "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-21",
@@ -19,9 +12,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-22",
-      "title": "Bahn: Spitzenreisetage 22. und 23. Dezember",
-      "note": "Auch der 27.12. gilt als stark nachgefragt",
+      "start": "2026-12-21",
+      "title": "Winteranfang",
+      "note": "Astronomischer Winterbeginn",
       "allDay": true
     },
     {
@@ -33,9 +26,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-23",
-      "title": "Höhere EZB-Leitzinsen gelten",
-      "note": "Einlagensatz 2,75 %",
+      "start": "2026-12-22",
+      "title": "Bahn: Spitzenreisetage 22. und 23. Dezember",
+      "note": "Auch der 27.12. gilt als stark nachgefragt",
       "allDay": true
     },
     {
@@ -47,9 +40,23 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-23",
+      "title": "Höhere EZB-Leitzinsen gelten",
+      "note": "Einlagensatz 2,75 %",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-24",
       "title": "Heiligabend",
       "note": "Meist Regen, Schnee nur in Höhenlagen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-25",
+      "title": "Spritpreise gelten bis heute",
+      "note": "Neue Preise danach",
       "allDay": true
     },
     {
@@ -60,10 +67,10 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Spritpreise gelten bis heute",
-      "note": "Neue Preise danach",
+      "country": "de",
+      "start": "2026-12-26",
+      "title": "Zweiter Weihnachtstag",
+      "note": "Örtlich bis 14 Grad erwartet",
       "allDay": true
     },
     {
@@ -75,10 +82,16 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-31",
-      "title": "Silvester",
-      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
+      "start": "2026-12-28",
+      "title": "Vierschanzentournee startet in Oberstdorf",
+      "note": "Frauen-Premiere; Männer-Qualifikation 17:45 Uhr",
       "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-29T16:30:00+01:00",
+      "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
+      "note": "Zeit laut skispringen.com"
     },
     {
       "country": "pa",
@@ -89,9 +102,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2027-01-01",
-      "title": "Stromsteuersenkung gilt; Spritpreisdeckel soll starten",
-      "note": "Bundesrat billigte beides am 18.12.",
+      "start": "2026-12-31",
+      "title": "Silvester",
+      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
       "allDay": true
     },
     {
@@ -106,6 +119,13 @@ window.BRIEFING_DATA = {
       "start": "2027-01-01",
       "title": "Dieselsubvention: Frist für Umschichtung",
       "note": "Ohne Asamblea-Beschluss in Gefahr",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-01",
+      "title": "Stromsteuersenkung gilt; Spritpreisdeckel soll starten",
+      "note": "Bundesrat billigte beides am 18.12.",
       "allDay": true
     },
     {
@@ -487,45 +507,108 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Gefährder-Festnahme zum Breitscheidplatz-Gedenken, Freiburg auf Rang zwei, mildes Weihnachtswetter",
+      "tagline": "DAX-Weihnachtsrally, Streit um AfD-Arbeitsgruppe, Leverkusen führt zur Winterpause, mildes Weihnachtswetter",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-20T19:05:00+01:00",
+      "updated": "2026-12-21T19:05:00+01:00",
       "lead": {
-        "title": "Zehn Jahre Breitscheidplatz: Sicherheit auf den Weihnachtsmärkten im Blick",
-        "text": "Nach dem Gedenken an den Anschlag vom 19. Dezember 2016 rückte die Sicherheit der Weihnachtsmärkte in den Fokus: Die Berliner Polizei nahm in der Nacht zum Samstag einen 23-jährigen islamistischen Gefährder in Unterbindungsgewahrsam, dessen Handy nun ausgewertet wird. Politisch blieb der Sonntag ruhig; die Wahl von Ilse Aigner zur Bundespräsidentin am 30. Januar und der Streit um die AfD-Arbeitsgruppe bleiben die Themen der kommenden Wochen. Sportlich setzte sich Freiburg mit einem späten 2:1 gegen Stuttgart auf Rang zwei."
+        "title": "DAX-Weihnachtsrally und Streit um die AfD-Arbeitsgruppe",
+        "text": "Der DAX legte am Montag um 1,26 % auf 25.786,97 Punkte zu, getragen von Auto- und Industriewerten. Politisch blieb es nach dem Ende der Sitzungswoche beim Streit um die vom Bundesrat geforderte AfD-Arbeitsgruppe, die Innenminister Dobrindt durch ein Richtergremium ersetzen will; die Linke nominierte zudem Seda Basay-Yildiz als Bundespräsidentin. Zum Winteranfang zeichnet sich ein mildes, grünes Weihnachtsfest ab."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Freitag)",
-          "value": "25.464,88",
-          "detail": "+1,15 %, Wochenschluss; Infineon +4,3 %, MTU −8,8 %"
+          "label": "DAX-Schluss (Montag)",
+          "value": "25.786,97",
+          "detail": "+1,26 %; MDax 30.603,63 (+1,28 %), MTU rund +7 %"
         },
         {
-          "label": "Bundespräsidentenwahl",
-          "value": "30.1.2027",
-          "detail": "Aigner (CSU) von Union, SPD und Grünen nominiert"
+          "label": "Bundesliga-Tabellenführer",
+          "value": "Leverkusen 31 Pkt.",
+          "detail": "Freiburg und Dortmund je 30, Bayern 29"
         },
         {
-          "label": "SC Freiburg – VfB Stuttgart",
-          "value": "2:1",
-          "detail": "Goto in der 94. Minute; Freiburg auf Rang zwei"
+          "label": "ifo-Wachstumsprognose 2026",
+          "value": "1,2 %",
+          "detail": "Inflation 2027: 3,3 %; zuvor 1,4 % Wachstum"
         }
       ],
       "items": [
         {
-          "cat": "soc",
-          "date": "2026-12-20",
+          "cat": "eco",
+          "date": "2026-12-21",
           "today": true,
-          "title": "Weihnachtswetter: mild und nass, Schnee nur in Höhenlagen",
-          "text": "Laut DWD-Prognosen bleibt es bis Heiligabend wechselhaft und mild, teils mit Regen; Neuschnee gibt es zunächst nur oberhalb von etwa 800 bis 1.000 Metern. Weiße Weihnachten sind für den Großteil des Landes damit unwahrscheinlich.",
+          "title": "DAX springt um 1,26 % auf 25.786,97 Punkte – Weihnachtsrally läuft",
+          "text": "Autowerte und Industrieaktien trieben den Index; MTU legte rund 7 % zu, Daimler Truck und Traton gewannen 5,3 % und 3,5 %. MDax +1,28 % auf 30.603,63, EuroStoxx 50 +0,65 %.",
           "src": [
             {
-              "n": "Berliner Zeitung (DWD)",
-              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
+              "n": "finanzen.net (dpa-AFX)",
+              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-16127906"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "AfD-Arbeitsgruppe: Dobrindt setzt auf Expertengremium aus sechs Richtern",
+          "text": "Der Innenminister lehnt die vom Bundesrat geforderte Bund-Länder-Gruppe ab, weil darin auch das AfD-regierte Sachsen-Anhalt säße. Zwölf von 16 Ländern hatten am Freitag dafür gestimmt.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101585022/afd-verbot-dobrindt-will-arbeitsgruppe-nicht-einberufen.html"
+            },
+            {
+              "n": "LTO-Presseschau",
+              "u": "https://lto.de/recht/presseschau/p/2026-12-21-bundesrat-arbeitsgruppe-afd-vorratsdatenspeicherung-bundestag-bundespraesidentin-basay-yildiz"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Linke nominiert Seda Basay-Yildiz als Bundespräsidentin",
+          "text": "Die Linke schickt die Rechtsanwältin ins Rennen um das Staatsoberhaupt, neben der Kandidatin Ilse Aigner von Union, SPD und Grünen. Die Wahl findet am 30. Januar 2027 statt.",
+          "src": [
+            {
+              "n": "LTO-Presseschau",
+              "u": "https://lto.de/recht/presseschau/p/2026-12-21-bundesrat-arbeitsgruppe-afd-vorratsdatenspeicherung-bundestag-bundespraesidentin-basay-yildiz"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Winteranfang: Weihnachtswetter bleibt mild, bis 14 Grad am zweiten Feiertag",
+          "text": "Am Heiligabend sind windiger Regen und 5 bis 10 Grad zu erwarten; weiße Weihnachten gibt es nach Meteorologen-Einschätzung nur in Höhenlagen. In München liegt die Chance bei höchstens 5 %.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101581902/schnee-zu-weihnachten-2026-wetter-kippt-laut-prognose-temperatursturz.html"
+            },
+            {
+              "n": "Abendzeitung München",
+              "u": "https://www.abendzeitung-muenchen.de/bayern/koennen-wir-uns-auf-weisse-weihnachten-freuen-wetter-experte-gibt-update-art-1180956"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-20",
+          "title": "Bundesliga-Winterpause: Leverkusen führt vor Freiburg und Dortmund",
+          "text": "Nach dem 14. Spieltag liegt Leverkusen mit 31 Punkten vorn, Freiburg und Dortmund haben je 30, Bayern 29. Dortmund verlor 0:2 in Leipzig, Hoffenheim siegte 5:1 bei Union Berlin.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
+            },
+            {
+              "n": "bundesliga.com",
+              "u": "https://www.bundesliga.com/de/bundesliga/news/1-fc-union-berlin-tsg-hoffenheim-spieltag-14-spielbericht-highlights-40512"
             }
           ]
         },
@@ -544,7 +627,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-20",
-          "today": true,
           "title": "Bundesliga: Freiburg schlägt Stuttgart spät mit 2:1 und ist Zweiter",
           "text": "Suzuki brachte Freiburg früh in Führung, Mittelstädt glich aus, und Goto traf in der Nachspielzeit zum Sieg. Stuttgart war nach Gelb-Rot für Stiller in Unterzahl.",
           "src": [
@@ -555,35 +637,6 @@ window.BRIEFING_DATA = {
             {
               "n": "bundesliga.com",
               "u": "https://www.bundesliga.com/de/bundesliga/news/sport-club-freiburg-vfb-stuttgart-spieltag-14-spielbericht-highlights-40508"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-20",
-          "today": true,
-          "title": "Jahresendrallye: Sechs Handelstage für den DAX-Schlussspurt",
-          "text": "Nach dem Wochenplus von 0,6 % und der zurückeroberten 200-Tage-Linie liegt der DAX seit Jahresbeginn rund 4 % im Plus. Offen ist, ob die Weihnachtsrally noch kommt.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/jahresendrallye-2026-weihnachtsrally-kommt-sie-noch-20-12-2026"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Bundesrat-Votum zur AfD: Dobrindt will Arbeitsgruppe offenbar nicht einberufen",
-          "text": "Zwölf Länder hatten am Freitag für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Laut Medienberichten hält Innenminister Dobrindt sie für wenig sinnvoll, die Grünen werfen ihm Verantwortungslosigkeit vor.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html"
-            },
-            {
-              "n": "Handelsblatt",
-              "u": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bericht-dobrindt-will-keine-arbeitsgruppe-zu-afd-verbot/100278815.html"
             }
           ]
         },
@@ -632,22 +685,6 @@ window.BRIEFING_DATA = {
             {
               "n": "wallstreet-online",
               "u": "https://wallstreet-online.de/nachricht/21859932-deutsche-inflation-3-duestere-langfrist-prognose-bundesbank"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-19",
-          "title": "Börsen am Wochenende geschlossen: DAX-Schlussstand vom Freitag bei 25.464,88 Punkten",
-          "text": "Der DAX schloss am Hexensabbat 1,15 % höher; Infineon (+4,25 % auf 50,00 €) führte die Gewinner an. Nächster Handelstag ist Montag.",
-          "src": [
-            {
-              "n": "finanzen.at (dpa-AFX)",
-              "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847875"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-check-am-abend-fmc-infineon-und-brenntag-vorn-mtu-rheinmetall-und-fresenius"
             }
           ]
         },
@@ -1152,130 +1189,6 @@ window.BRIEFING_DATA = {
           "date": "2026-12-16",
           "title": "AfD und BSW wollen in Sachsen-Anhalt den Medienstaatsvertrag kündigen",
           "text": "Nach langen Übergangsfristen könnte der Schritt weitreichende Folgen für den öffentlich-rechtlichen Rundfunk haben.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/video/heute-in-deutschland"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-15",
-          "title": "Koalition verschiebt Rentenreform auf 2027",
-          "text": "Nach einem Krisengipfel im Kanzleramt wird die Reform nicht mehr vor Weihnachten im Kabinett beschlossen; geplant ist ein Gesamtpaket samt Kapitalrente. SPD-Fraktionschef Miersch betont, die Reform sei nicht abgesagt, die AfD spricht von einer faktischen Absage.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://t-online.de/nachrichten/deutschland/id_101565978/koalition-haelt-trotz-verschiebung-an-rentenreform-fest.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-15",
-          "title": "Streit in der Koalition: Merz attackiert SPD-Arbeitsminister Schweitzer",
-          "text": "In einem ZDF-Interview warf der Kanzler dem Arbeitsminister vor, die Reform nicht mehr in diesem Jahr ins Kabinett gebracht zu haben; in der SPD löste das heftige Reaktionen aus. Vizekanzler Klingbeil nannte den Rentenkompromiss dagegen klug.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101568660/koalition-nach-siegmund-wahl-und-rente-merz-zuendet-den-laden-an-.html"
-            },
-            {
-              "n": "Infranken",
-              "u": "https://www.infranken.de/ratgeber/karriere-geld/rentenreform-verschoben-weihnachten-2026-2027-merz-wunsch-koalition-kapitalrente-art-6414057"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-15",
-          "title": "DAX schließt 0,85 % im Minus bei 25.141,77 Punkten",
-          "text": "Schwache ZEW-Daten und die Vorsicht vor dem Jahreswechsel drückten den Index; der MDax verlor 0,50 % auf 30.073 Punkte. Vor dem EZB-Entscheid am Donnerstag blieben Anleger zurückhaltend.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-12242401"
-            },
-            {
-              "n": "finanzen.net",
-              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-16119206"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-15",
-          "title": "ZEW-Konjunkturerwartungen sinken auf 24 Punkte",
-          "text": "Der Index fiel im Dezember um 11,6 Punkte und damit stärker als erwartet; die Lagebeurteilung sank auf −38,1 Punkte. ZEW-Präsident Wambach nennt eine nachlassende Reformdynamik als Mitursache.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/roundup-deutschland-zew-konjunkturerwartungen-sinken-12241834"
-            },
-            {
-              "n": "finanzen.ch",
-              "u": "https://www.finanzen.ch/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841960"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-15",
-          "title": "Heidelberg Materials bricht ein, Rheinmetall gefragt",
-          "text": "Heidelberg Materials verlor nach einem vorsichtigen Pre-Close-Call 7,12 % auf 169,05 Euro und war DAX-Schlusslicht. Rheinmetall gewann 4,11 % auf 834,30 Euro.",
-          "src": [
-            {
-              "n": "wallstreet-online",
-              "u": "https://www.wallstreet-online.de/nachricht/21843990-boersen-tag-dax-druck-rheinmetall-steigt-heidelberg-materials-bricht"
-            },
-            {
-              "n": "boerse.de",
-              "u": "https://www.boerse.de/nachrichten/Heidelberg-Materials-Aktie-rutscht-5Prozent-ab-JPMorgan-senkt-Kursziel/38771420"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-15",
-          "title": "Tauwetter und Dauerregen lassen Pegel in Sachsen und im Harz steigen",
-          "text": "An der Zwönitz im Erzgebirge wurde Alarmstufe 1 ausgerufen, die Ilse im Harz erreichte sie kurzzeitig. Laut DWD zieht der Regen im Tagesverlauf nach Osten ab, am Mittwoch bleibt es trocken.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/hochwasser-sachsen-sachsen-anhalt-zwoenitz-ilse-10704010"
-            },
-            {
-              "n": "DWD",
-              "u": "https://www.dwd.de/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-15",
-          "title": "Handball-EM: DHB-Frauen schlagen Kroatien 38:20 und stehen im Halbfinale",
-          "text": "Der deutsche Rekordsieg bei einer EM bringt den ersten Halbfinaleinzug seit 18 Jahren; es war der sechste Sieg im sechsten Turnierspiel. Offen ist noch das letzte Hauptrundenspiel gegen die Niederlande um den Gruppensieg.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html"
-            },
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/handball/em/2026/handball-em-deutschland-schlaegt-kroatien-mit-rekordergebnis-3820-dhb-frauen-erstmals-seit-18-jahren-im-halbfinale_sto23365014/story.shtml"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-15",
-          "title": "Polizei räumt mehrere Wohnungen im Haus Rigaer Straße 94 in Berlin",
-          "text": "Die Polizei war mit einem Großaufgebot im seit Jahren teils von Linksautonomen besetzten Haus im Einsatz.",
           "src": [
             {
               "n": "ZDFheute",
