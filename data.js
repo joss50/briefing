@@ -1,20 +1,20 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-20T19:05:00+01:00",
+  "updated": "2026-12-21T01:10:09+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-20",
-      "title": "Jahrestag der US-Invasion von 1989",
-      "note": "Gedenken",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-21",
       "title": "Winteranfang",
       "note": "Astronomischer Winterbeginn",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-21",
+      "title": "Ruhetag (Nationaler Trauertag verlegt); Naviferias in Pueblo Nuevo",
+      "note": "IMA-Verkauf ab 7 Uhr",
       "allDay": true
     },
     {
@@ -27,7 +27,7 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2026-12-22",
-      "title": "Meduca startet Förderprogramm PRAE",
+      "title": "Meduca startet Förderprogramm PRAE; Naviferias",
       "note": "Für Schüler mit bis zu drei nicht bestandenen Fächern",
       "allDay": true
     },
@@ -53,17 +53,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Spritpreise gelten bis heute",
-      "note": "Neue Preise danach",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-25",
       "title": "Erster Weihnachtstag",
       "note": "Gesetzlicher Feiertag",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-25",
+      "title": "Spritpreise gelten bis heute",
+      "note": "Neue Preise danach",
       "allDay": true
     },
     {
@@ -74,17 +74,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
-      "note": "Bis Jahresende erwartet",
-      "allDay": true
-    },
-    {
       "country": "de",
       "start": "2026-12-31",
       "title": "Silvester",
       "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
+      "note": "Bis Jahresende erwartet",
       "allDay": true
     },
     {
@@ -121,35 +121,65 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Streit um Naviferias nach vier Toten, IWF rät zu höherer Mehrwertsteuer, Dieselsubvention in der Schwebe",
+      "tagline": "37 Jahre nach der Invasion, Naviferias gehen weiter, Teletón übertrifft Ziel",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-19T19:10:11-05:00",
+      "updated": "2026-12-20T19:10:09-05:00",
       "lead": {
-        "title": "Vier Tote bei den Naviferias: Anzeigen, Streit und Mulinos Rückendeckung",
-        "text": "Nach vier Todesfällen rund um die IMA-Naviferias gingen Strafanzeigen gegen Direktor Nilo Murillo bei der Staatsanwaltschaft ein. Präsident Mulino nannte die Kritik „Politiquería“, stellte sich hinter Murillo und räumte zugleich ein, dass das alte Verkaufsmodell geändert werden muss. Daneben bleiben die Dieselsubvention und die IWF-Empfehlung zur Mehrwertsteuer Themen."
+        "title": "37 Jahre nach der US-Invasion: Gedenken und offene Opferzahl",
+        "text": "Panamá gedachte am Sonntag der Opfer der US-Invasion vom 20. Dezember 1989, mit einem Akt auf dem Jardín de Paz und einer Botschaft von Erzbischof Ulloa. Die Kommission hat 239 Tote identifiziert, rund 205 Fälle sind offen, und ihr Mandat läuft im Januar aus. Daneben übertraf die Teletón ihr Spendenziel, und der IMA kündigte weitere Naviferias an."
       },
       "stats": [
         {
-          "label": "Naviferia-Tote",
-          "value": "4",
-          "detail": "La Chorrera, Pan de Azúcar, Tambo; Anzeigen gegen IMA-Direktor"
+          "label": "Identifizierte Invasionsopfer",
+          "value": "239",
+          "detail": "Rund 205 Fälle offen; Mandat endet 20.1.2027"
         },
         {
-          "label": "Kanal-Tiefgang ab 27.12.",
-          "value": "49 Fuß",
-          "detail": "Neopanamax, zuvor 50 Fuß; trockenster November"
+          "label": "Teletón 20-30",
+          "value": "4,72 Mio. US-$",
+          "detail": "Ziel von 4.723.020 US-$ knapp übertroffen"
         },
         {
-          "label": "ITBMS heute",
-          "value": "7 %",
-          "detail": "IWF empfiehlt, eine Anhebung zu erwägen"
+          "label": "Kanalbeitrag 2026",
+          "value": "3,726 Mrd. US-$",
+          "detail": "Rekord; für Erdbebenschäden vorgesehen"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Panamá gedenkt der US-Invasion vor 37 Jahren",
+          "text": "Mit einem Akt auf dem Friedhof Jardín de Paz wurde der Opfer vom 20. Dezember 1989 gedacht. Erzbischof José Domingo Ulloa rief zu Aufklärung und Versöhnung auf; eine endgültige Opferzahl gibt es weiterhin nicht.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/panama-conmemora-37-anos-la-invasion-estados-unidos-este-20-diciembre-n6101926"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/20/a-37-anos-de-la-invasion-de-estados-unidos-a-panama-el-20-de-diciembre-de-1989-aun-se-desconoce-la-cantidad-exacta-de-victimas/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Kommission 20. Dezember: 239 Invasionsopfer identifiziert, Mandat endet im Januar",
+          "text": "Laut Destino Panamá sind 239 Tote zweifelsfrei identifiziert, rund 205 Fälle noch offen. Das Mandat der Kommission läuft am 20. Januar 2027 aus, wenn die Regierung es nicht verlängert.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/comision-20-de-diciembre-registra-239-muertes-de-la-invasion-plenamente-identificadas/"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-19",
@@ -170,13 +200,12 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
-          "title": "Mulino bestätigt neues Krankenhaus in San Félix und Kabinett in Tolé",
-          "text": "Laut Destino Panamá ist ein neues Krankenhaus in San Félix genehmigt. Eine erweiterte Kabinettssitzung in Tolé kündigte der Präsident für Ende Januar 2027 an.",
+          "title": "Parlatino-Vollversammlung tagte in Panamá",
+          "text": "Die Woche im Parlament stand im Zeichen der XL. ordentlichen Versammlung des Lateinamerikanischen Parlaments (Parlatino), die in Panamá stattfand.",
           "src": [
             {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
+              "n": "Prensa Latina",
+              "u": "https://www.prensa-latina.cu/2026/12/19/paz-e-integracion-marcan-semana-parlamentaria-en-panama/"
             }
           ]
         },
@@ -198,27 +227,14 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "pol",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "today": true,
-          "title": "Mulino hält an Isolation der Bandenchefs auf Coiba fest",
-          "text": "Der Präsident verteidigte die Unterbringung krimineller Anführer auf Coiba; ein neues Gesetz oder eine konkrete Verlegung kündigte er nicht an.",
-          "src": [
-            {
-              "n": "TuPolítica",
-              "u": "https://tupolitica.com/noticias-nacionales-panama/mulino-mantiene-aislamiento-coiba.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "today": true,
-          "title": "Guyana tritt dem Protokoll zum Kanal-Neutralitätsvertrag bei",
-          "text": "Die Regierung Guyanas teilte Panamá offiziell ihren Beitritt zum Protokoll des Neutralitätsvertrags mit.",
+          "title": "Mulino bestätigt neues Krankenhaus in San Félix und Kabinett in Tolé",
+          "text": "Laut Destino Panamá ist ein neues Krankenhaus in San Félix genehmigt. Eine erweiterte Kabinettssitzung in Tolé kündigte der Präsident für Ende Januar 2027 an.",
           "src": [
             {
               "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-18-de-diciembre-de-2026/"
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
             }
           ]
         },
@@ -275,6 +291,18 @@ window.BRIEFING_DATA = {
             {
               "n": "La Prensa",
               "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-17",
+          "title": "Kanalbeitrag von 3,726 Mrd. US-$ geht an Erdbebenschäden",
+          "text": "Die Regierung verwendet den Kanalbeitrag des Haushaltsjahres 2026, den höchsten der Geschichte, für die vom Beben beschädigte Infrastruktur.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/17/panama-destina-los-aportes-financieros-del-canal-a-infraestructura-danada-por-el-terremoto/"
             }
           ]
         },
@@ -339,6 +367,79 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Naviferias gehen am 21. und 22. Dezember weiter",
+          "text": "Der IMA verkauft am Montag in Pueblo Nuevo (Comarca Ngäbe-Buglé) und am Dienstag an weiteren Orten in Panamá Oeste und den Comarcas. Verlangt werden Ausweis und 15 US-$ in bar.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/naviferias-2026-ima-anuncia-puntos-venta-el-lunes-21-diciembre-n6101932"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/naviferias-ima-llegan-21-22-diciembre_1_2275793.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Teletón 20-30 übertrifft Spendenziel",
+          "text": "Die Teletón sammelte 4.724.123,20 US-$ und lag damit knapp über dem Ziel von 4.723.020,30 US-$. Kontrolleur Anel Flores spendete 17.152 US-$.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-20-de-diciembre-de-2026-2/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Sinaproc sucht Badegast in Playa Gorgona",
+          "text": "Ein etwa 30-jähriger Mann wurde am Morgen von der Strömung mitgerissen und gilt als vermisst; Boote suchen das Gebiet ab.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-busca-hombre-30-anos-desaparecido-ser-arrastrado-la-corriente-playa-gorgona-n6101940"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/sinaproc-reporta-a-un-hombre-desaparecido-en-playa-gorgona-tras-ser-arrastrado-por-el-mar-LL28109507"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Wetter: heißer, windiger Sonntag mit bis zu 36 °C",
+          "text": "Der Imhpa meldete hohe UV-Strahlung und Böen von 50 bis 70 km/h in Panamá Oeste, den zentralen Provinzen und am Golf von Panamá.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/clima-panama-domingo-caluroso-ventoso-pronostico-del-tiempo-hoy-domingo-20-de-diciembre-de-2026_1_2276185.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-20",
+          "today": true,
+          "title": "Montag 21. Dezember ist Ruhetag wegen Trauertag",
+          "text": "Da der Nationale Trauertag auf einen Sonntag fiel, wird der Pflichtruhetag auf Montag verlegt.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/feriados-panama-diciembre-2026-dias-descanso-obligatorio-y-fines-semana-largos-n6099903"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
           "date": "2026-12-19",
           "today": true,
           "title": "Naviferias: Strafanzeigen gegen IMA-Direktor nach vier Todesfällen",
@@ -351,35 +452,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Prensa",
               "u": "https://www.prensa.com/politica/muertes-en-las-naviferias-del-ima-llegan-al-ministerio-publico/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "title": "Zwei gefesselte Leichen am Corredor de los Pobres gefunden",
-          "text": "Ein Motorradfahrer entdeckte die Männer im Gras bei Ernesto Córdoba; die Hände waren auf dem Rücken gebunden, die Körper in Plastik gehüllt. Identität und Täter sind offiziell noch offen.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/hallan-hombres-vida-corredor-pobres_1_2276089.html"
-            },
-            {
-              "n": "Infobae Panamá",
-              "u": "https://www.infobae.com/panama/2026/12/19/el-hallazgo-de-dos-cadaveres-en-el-corredor-de-los-pobres-agrava-la-preocupacion-por-la-violencia-en-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "today": true,
-          "title": "Wetter: Windböen von 50–70 km/h und bis 37 °C",
-          "text": "Laut IMHPA-Prognose bei TVN gab es starke Böen vor allem in Panamá Oeste, den Zentralprovinzen und Chiriquí, vereinzelt Regen und sehr hohe UV-Strahlung.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/clima-panama-rafagas-vientos-altas-temperaturas-pronostico-de-este-sabado-19-de-diciembre-de-2026-extrema-radiacion_1_2276121.html"
             }
           ]
         },
