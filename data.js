@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-22T01:10:08+01:00",
+  "updated": "2026-12-22T19:02:21+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-21",
-      "title": "Winteranfang",
-      "note": "Astronomischer Winterbeginn",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-22",
@@ -570,39 +563,135 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "DAX-Weihnachtsrally, Streit um AfD-Arbeitsgruppe, Leverkusen führt zur Winterpause, mildes Weihnachtswetter",
+      "tagline": "DAX-Rally auf 25.940, Merz stoppt AfD-Arbeitsgruppe, Handballerinnen holen EM-Silber, mildes Weihnachtswetter",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-21T19:05:00+01:00",
+      "updated": "2026-12-22T19:02:21+01:00",
       "lead": {
-        "title": "DAX-Weihnachtsrally und Streit um die AfD-Arbeitsgruppe",
-        "text": "Der DAX legte am Montag um 1,26 % auf 25.786,97 Punkte zu, getragen von Auto- und Industriewerten. Politisch blieb es nach dem Ende der Sitzungswoche beim Streit um die vom Bundesrat geforderte AfD-Arbeitsgruppe, die Innenminister Dobrindt durch ein Richtergremium ersetzen will; die Linke nominierte zudem Seda Basay-Yildiz als Bundespräsidentin. Zum Winteranfang zeichnet sich ein mildes, grünes Weihnachtsfest ab."
+        "title": "Merz lehnt AfD-Arbeitsgruppe ab, DAX setzt Weihnachtsrally fort",
+        "text": "Kanzler Merz erteilte der vom Bundesrat geforderten Bund-Länder-Gruppe zur AfD-Prüfung eine Absage; SPD-geführte Länder protestierten, Gespräche mit den Ländern sind angekündigt. An der Börse stieg der DAX zum vierten Mal in Folge auf 25.939,93 Punkte, belastet nur durch Chipwerte nach dem US-Chipgesetz. Zum Spitzenreisetag der Bahn bleibt das Weihnachtswetter mild und nass."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Montag)",
-          "value": "25.786,97",
-          "detail": "+1,26 %; MDax 30.603,63 (+1,28 %), MTU rund +7 %"
+          "label": "DAX-Schluss (Dienstag)",
+          "value": "25.939,93",
+          "detail": "+0,59 %; vierter Gewinntag in Folge, Bayer +1,5 %"
         },
         {
-          "label": "Bundesliga-Tabellenführer",
-          "value": "Leverkusen 31 Pkt.",
-          "detail": "Freiburg und Dortmund je 30, Bayern 29"
+          "label": "Infineon (DAX-Schlusslicht)",
+          "value": "−2,3 %",
+          "detail": "Nach US-Chipgesetz (331:0 im Repräsentantenhaus)"
         },
         {
-          "label": "ifo-Wachstumsprognose 2026",
-          "value": "1,2 %",
-          "detail": "Inflation 2027: 3,3 %; zuvor 1,4 % Wachstum"
+          "label": "Handball-EM-Finale (Sonntag)",
+          "value": "18:28",
+          "detail": "DHB-Frauen holen Silber gegen Frankreich"
         }
       ],
       "items": [
         {
           "cat": "eco",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "today": true,
+          "title": "DAX schließt 0,59 % höher bei 25.939,93 Punkten – vierter Gewinntag in Folge",
+          "text": "Der Index stieg mittags bis auf 26.069 Punkte, gab danach etwas ab und verfehlte das höchste Niveau seit Mitte November knapp. Bayer führte mit +1,5 %; seit Jahresbeginn liegt der DAX rund 5,7 % im Plus.",
+          "src": [
+            {
+              "n": "finanzen.net (dpa-AFX)",
+              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Infineon DAX-Schlusslicht nach US-Chipgesetz",
+          "text": "Das US-Repräsentantenhaus verabschiedete mit 331:0 strengere Exportregeln für KI-Chips nach China; Infineon verlor rund 2,3 %. Analysten sehen das Risiko eher in möglichen chinesischen Gegenmaßnahmen (China/Hongkong: 29 % des Umsatzes).",
+          "src": [
+            {
+              "n": "onvista",
+              "u": "https://onvista.de/news/2026/12-22-dax-setzt-aufwaertstrend-fort-us-chipbeschraenkungen-im-fokus-0-13-26595894"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/infineon-aktie-dax-verlierer-us-chipgesetz-sorgt-fuer-verkaufsdruck-wie-viel"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Merz lehnt Bund-Länder-Gruppe zur AfD-Prüfung ab – SPD-Länder protestieren",
+          "text": "Im Podcast „Machtwechsel“ sagte der Kanzler, eine solche Arbeitsgruppe werde es nicht geben. SPD-geführte Länder kritisierten das scharf; Ministerpräsidentin Schwesig kündigte Gespräche zwischen Merz und den Ländern an.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+            },
+            {
+              "n": "audimax.de",
+              "u": "https://audimax.de/politik/wird-es-nicht-geben-merz-lehnt-arbeitsgruppe-zum-afd-verbot-ab/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Bahn: Spitzenreisetag vor Weihnachten",
+          "text": "Die Bahn erwartet am 22. und 23. Dezember (sowie am 27.12.) besonders viele Fahrgäste und rät zur Sitzplatzreservierung. Der BER rechnet über die Feiertage mit rund 840.000 Reisenden.",
+          "src": [
+            {
+              "n": "Stuttgarter Nachrichten",
+              "u": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/verkehrslage-an-feiertagen-wie-man-die-weihnachts-reisewelle-in-baden-wuerttemberg-am-besten-umgeht-79872053.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Weihnachtswetter: mild, nass, kaum Schnee",
+          "text": "Laut DWD/dpa liegen die Höchstwerte an den Feiertagen bei 8 bis 13 Grad; Schnee fällt nur oberhalb von etwa 800–1.000 Metern. Am zweiten Feiertag sind Sturmböen an der Nordsee und im Bergland möglich.",
+          "src": [
+            {
+              "n": "ad-hoc-news (dpa)",
+              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/weihnachtswetter-dwd-erwartet-8-bis-13-grad-an-den-feiertagen/70694802"
+            },
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-20",
+          "title": "Handball-EM: DHB-Frauen verlieren Finale gegen Frankreich 18:28",
+          "text": "Nach acht Siegen in Folge unterlag das Team im Endspiel von Kattowitz deutlich (Halbzeit 6:14) und gewann Silber – das erste EM-Finale einer deutschen Frauenauswahl seit 32 Jahren.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/sport/mehr-sport/handball/handball-em/id_101583214/frauen-handball-em-titeltraum-geplatzt-deutschland-verliert-finale.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-21",
           "title": "DAX springt um 1,26 % auf 25.786,97 Punkte – Weihnachtsrally läuft",
           "text": "Autowerte und Industrieaktien trieben den Index; MTU legte rund 7 % zu, Daimler Truck und Traton gewannen 5,3 % und 3,5 %. MDax +1,28 % auf 30.603,63, EuroStoxx 50 +0,65 %.",
           "src": [
@@ -615,7 +704,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-21",
-          "today": true,
           "title": "AfD-Arbeitsgruppe: Dobrindt setzt auf Expertengremium aus sechs Richtern",
           "text": "Der Innenminister lehnt die vom Bundesrat geforderte Bund-Länder-Gruppe ab, weil darin auch das AfD-regierte Sachsen-Anhalt säße. Zwölf von 16 Ländern hatten am Freitag dafür gestimmt.",
           "src": [
@@ -632,7 +720,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-21",
-          "today": true,
           "title": "Linke nominiert Seda Basay-Yildiz als Bundespräsidentin",
           "text": "Die Linke schickt die Rechtsanwältin ins Rennen um das Staatsoberhaupt, neben der Kandidatin Ilse Aigner von Union, SPD und Grünen. Die Wahl findet am 30. Januar 2027 statt.",
           "src": [
@@ -645,7 +732,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-21",
-          "today": true,
           "title": "Winteranfang: Weihnachtswetter bleibt mild, bis 14 Grad am zweiten Feiertag",
           "text": "Am Heiligabend sind windiger Regen und 5 bis 10 Grad zu erwarten; weiße Weihnachten gibt es nach Meteorologen-Einschätzung nur in Höhenlagen. In München liegt die Chance bei höchstens 5 %.",
           "src": [
@@ -996,18 +1082,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-16",
-          "title": "Einkaufsmanagerindex fällt im Dezember auf 53,1 – Viermonatstief",
-          "text": "Der Gesamtindex von S&P Global sank von 55,9 im November und liegt weiter über der Wachstumsschwelle von 50; der Industrieindex betrug 52,1.",
-          "src": [
-            {
-              "n": "Handelsblatt",
-              "u": "https://handelsblatt.com/finanzen/konjunktur-deutsche-wirtschaft-sinkt-auf-viermonatstief/100278221.html"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-18",
           "title": "Weihnachtsreisewelle rollt an: Staugefahr am Freitag und Samstag",
@@ -1148,114 +1222,6 @@ window.BRIEFING_DATA = {
             {
               "n": "wetteronline",
               "u": "https://wetteronline.de/wetterticker/wetter-in-deutschland-wetter-am-donnerstag-zweigeteilt--0148daac-aa1e-4444-834f-e8a768799444"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-16",
-          "title": "Bundestag: Aktuelle Stunde zum zehnten Jahrestag des Breitscheidplatz-Anschlags",
-          "text": "Das Parlament debattierte über Lehren und Folgen des Anschlags von 2016. Das offizielle Gedenken in Berlin mit Bundespräsident Steinmeier und Bürgermeister Wegner findet am 19. Dezember statt.",
-          "src": [
-            {
-              "n": "Deutscher Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-breitscheidplatz-1245300"
-            },
-            {
-              "n": "Tagesspiegel (dpa)",
-              "u": "https://www.tagesspiegel.de/berlin/dpa-gedenken-an-opfer-10-jahrestag-steinmeier-bei-gedenken-zum-terroranschlag-16309189.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-16",
-          "title": "Merz sagt Regierungserklärung ab – neuer Termin im Januar",
-          "text": "Das Kanzleramt verweist auf den verzögerten EU-Haushalt 2028–2034; die Erklärung soll vor dem Europäischen Rat im Januar folgen.",
-          "src": [
-            {
-              "n": "netz-trends.de",
-              "u": "https://www.netz-trends.de/regierungserklaerung-merz-abgesagt-dezember-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-16",
-          "title": "Bundestag: Regierungsbefragung mit Schweitzer und Rainer, erste Lesung zum Schutz des Gemeinwesens",
-          "text": "Arbeitsminister Schweitzer und Agrarminister Rainer standen Rede und Antwort. Auf der Tagesordnung standen zudem die erste Lesung der Strafrechtsänderung und AfD-Anträge zu Spritsteuer und Spritpreisen.",
-          "src": [
-            {
-              "n": "Deutscher Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-fragestunde-1154886"
-            },
-            {
-              "n": "mitmischen.de",
-              "u": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw-51-2026"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-16",
-          "title": "DAX schließt 1,27 % im Minus bei 24.823,37 Punkten",
-          "text": "Zins- und Konjunktursorgen sowie Zweifel an der Rentabilität der KI-Investitionen drückten den Index unter die 25.000er-Marke. Der MDax verlor 0,98 % auf 29.778,89 Punkte.",
-          "src": [
-            {
-              "n": "ARIVA/dpa-AFX",
-              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-27-prozent-tiefer-wegen-zins-und-konjunktursorgen/70679416"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-16",
-          "title": "Rheinmetall verliert trotz neuem Flugabwehrauftrag rund 5 %",
-          "text": "Der Konzern meldete einen Skyranger-35-Auftrag, die Aktie fiel dennoch und war größter DAX-Verlierer. Infineon, adidas und Hannover Rück zählten zu den wenigen Gewinnern.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-adidas-hannover-rueck-vorn-rheinmetall-vw-siemens"
-            },
-            {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-16-rheinmetall-faellt-trotz-neuem-flugabwehrauftrag-40338625-19-26593231"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-16",
-          "title": "Ungewöhnlich mild: bis 14 Grad am Oberrhein, Nebel im Süden",
-          "text": "Eine Tiefdruckzone bringt milde Meeresluft in den Nordwesten, an der Donau bleibt es im Nebel bei kaum über 3 Grad. Am Wochenende droht laut t-online Sturm mit schweren Böen an der Nordsee.",
-          "src": [
-            {
-              "n": "Proplanta",
-              "u": "https://www.proplanta.de/agrar-nachrichten/wetter/wettervorhersage-fuer-deutschland-16-12-2026_article1797431926.html"
-            },
-            {
-              "n": "wetter.com",
-              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-mittwoch-16-dezember-2026-nebel-im-sueden-sonne-in-thueringen-und-sachsen-ungewoehnlich-milde-temperaturen_aid_6b20e2fefe6ae4d68b012825.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://t-online.de/nachrichten/panorama/wetter/id_101578286/wetter-sturm-ruettelt-an-weihnachtsmaerkten-hier-wird-es-ungemuetlich.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-16",
-          "title": "AfD und BSW wollen in Sachsen-Anhalt den Medienstaatsvertrag kündigen",
-          "text": "Nach langen Übergangsfristen könnte der Schritt weitreichende Folgen für den öffentlich-rechtlichen Rundfunk haben.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/video/heute-in-deutschland"
             }
           ]
         }
