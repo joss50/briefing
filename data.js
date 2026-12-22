@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-21T19:05:00+01:00",
+  "updated": "2026-12-22T01:10:08+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-21",
-      "title": "Ruhetag (Nationaler Trauertag verlegt); Naviferias in Pueblo Nuevo",
-      "note": "IMA-Verkauf ab 7 Uhr",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-21",
@@ -88,10 +81,24 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-28",
+      "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
+      "note": "40.000 Weihnachtstüten des IMA",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-29T16:30:00+01:00",
       "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
       "note": "Zeit laut skispringen.com"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-29",
+      "title": "Mulino beim „Escudo de las Américas“-Treffen",
+      "note": "Mar-a-Lago, Florida",
+      "allDay": true
     },
     {
       "country": "pa",
@@ -105,6 +112,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-31",
       "title": "Silvester",
       "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "Panamá-Mandat im UN-Sicherheitsrat endet",
+      "note": "Zweijährige Mitgliedschaft 2025–2026",
       "allDay": true
     },
     {
@@ -141,39 +155,158 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "37 Jahre nach der Invasion, Naviferias gehen weiter, Teletón übertrifft Ziel",
+      "tagline": "Abschied vom UN-Sicherheitsrat, Hitzewarnung bis 24.12., Dialog zur Kupfermine",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-20T19:10:09-05:00",
+      "updated": "2026-12-21T19:10:08-05:00",
       "lead": {
-        "title": "37 Jahre nach der US-Invasion: Gedenken und offene Opferzahl",
-        "text": "Panamá gedachte am Sonntag der Opfer der US-Invasion vom 20. Dezember 1989, mit einem Akt auf dem Jardín de Paz und einer Botschaft von Erzbischof Ulloa. Die Kommission hat 239 Tote identifiziert, rund 205 Fälle sind offen, und ihr Mandat läuft im Januar aus. Daneben übertraf die Teletón ihr Spendenziel, und der IMA kündigte weitere Naviferias an."
+        "title": "Panamá verabschiedet sich aus dem UN-Sicherheitsrat",
+        "text": "Am Ruhetag nach dem Trauertag schloss Panamá zwei Jahre als nichtständiges Mitglied des UN-Sicherheitsrats ab; Mulino dankte dem Team, und Außenminister Martínez-Acha bot das Land als Vermittler an. Für den 29. Dezember steht Mulinos Reise zum „Escudo de las Américas“-Treffen in Florida fest. Im Inland bestimmten eine verlängerte Hitzewarnung bis 24. Dezember und der Dialog zur Kupfermine in Guásimo die Meldungen."
       },
       "stats": [
         {
-          "label": "Identifizierte Invasionsopfer",
-          "value": "239",
-          "detail": "Rund 205 Fälle offen; Mandat endet 20.1.2027"
+          "label": "Gefühlte Temperatur",
+          "value": "bis 42 °C",
+          "detail": "Hitzewarnung von Sinaproc bis 24.12. verlängert"
+        },
+        {
+          "label": "Kanal-Transits Okt–Nov",
+          "value": "2.023",
+          "detail": "−0,6 % zum Vorjahr; Massengutfrachter −27,5 %"
         },
         {
           "label": "Teletón 20-30",
           "value": "4,72 Mio. US-$",
-          "detail": "Ziel von 4.723.020 US-$ knapp übertroffen"
-        },
-        {
-          "label": "Kanalbeitrag 2026",
-          "value": "3,726 Mrd. US-$",
-          "detail": "Rekord; für Erdbebenschäden vorgesehen"
+          "detail": "Spendenziel übertroffen"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "today": true,
+          "title": "Panamá beendet zwei Jahre im UN-Sicherheitsrat",
+          "text": "Mulino dankte dem Team: „Culminamos nuestra misión“. Das Mandat endet am 31. Dezember, Panamá bot sich zugleich als internationaler Vermittler an; Außenminister Martínez-Acha traf Guterres in New York.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/culminamos-nuestra-mision-mulino-destaca-papel-de-panama-en-el-consejo-de-seguridad-de-la-onu-HK28118395"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/21/panama-cierra-su-periodo-como-miembro-no-permanente-del-consejo-de-seguridad/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Mulino reist zum Treffen „Escudo de las Américas“ in Trumps Club",
+          "text": "Der Präsident nimmt am 29. Dezember in Mar-a-Lago an einem regionalen Sicherheitsforum auf Einladung von Donald Trump teil.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/21/el-presidente-de-panama-asistira-a-reunion-del-escudo-de-las-americas-en-el-club-de-trump/"
+            },
+            {
+              "n": "Prensa Latina",
+              "u": "https://prensa-latina.cu/2026/12/21/presidente-panameno-asistira-a-foro-regional-sobre-seguridad-en-eeuu"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Vier Ex-Beamte der Cortizo-Regierung in anderes Gefängnis verlegt",
+          "text": "Sie gehören zu 17 Häftlingen, die nach El Renacer verlegt wurden; ihnen wird mutmaßliche unerklärte Bereicherung vorgeworfen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/21/cambian-de-prision-a-exfuncionarios-acusados-de-presunto-enriquecimiento-injustificado-en-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Kupfermine: Regierungskommission führt Dialog in Guásimo",
+          "text": "Die interministerielle Kommission sprach mit Anwohnern in Guásimo (Colón) über die Zukunft der Mine. Eine Entscheidung zur Wiedereröffnung gibt es laut Telemetro nicht.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/futuro-la-mina-cobre-autoridades-llevan-el-dialogo-la-comunidad-guasimo-n6102003"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Hitzewarnung: gefühlte 42 °C bis 24. Dezember",
+          "text": "Sinaproc und IMHPA verlängerten die Warnung wegen hoher gefühlter Temperatur und extremer UV-Strahlung; das Gesundheitsministerium rät, Menschenmengen zu meiden.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-extiende-aviso-vigilancia-sensacion-termica-42-c-panama-el-24-diciembre-n6102016"
+            },
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/21/panamas-ministry-of-health-warns-about-the-risks-of-heat-in-panama-and-recommends-avoiding-crowds/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "CSS warnt: Angehörige lassen Senioren in Kliniken zurück",
+          "text": "Nach 48–72 Stunden ohne Abholung stabilisierter Patienten wird ein Verdachtsfall auf Misshandlung gemeldet; Fälle von Misshandlung Älterer stiegen 2026 um 27 %.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/21/the-abandonment-of-elderly-adults-in-hospitals-panamas-css-sends-a-warning/"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/21/fiestas-de-fin-de-ano-elevan-en-panama-el-riesgo-de-abandono-de-los-adultos-mayores-en-los-hospitales/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Über 20 Menschen vor Taboga aus Seenot gerettet",
+          "text": "Badegäste und Anwohner halfen den Insassen eines Boots, das bei starkem Wellengang im Pazifik in Not geriet.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/21/rescatan-a-mas-de-20-personas-que-viajaban-en-una-embarcacion-que-sufrio-un-percance-por-fuerte-oleaje-en-el-pacifico-panameno/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-21",
+          "today": true,
+          "title": "Zwei neue Dialyse-Einheiten eröffnet",
+          "text": "Panamá baut die Nierenversorgung mit zwei zusätzlichen Hämodialyse-Einheiten aus.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/21/panama-fortalece-la-atencion-renal-con-dos-nuevas-unidades-de-hemodialisis/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-20",
           "title": "Panamá gedenkt der US-Invasion vor 37 Jahren",
           "text": "Mit einem Akt auf dem Friedhof Jardín de Paz wurde der Opfer vom 20. Dezember 1989 gedacht. Erzbischof José Domingo Ulloa rief zu Aufklärung und Versöhnung auf; eine endgültige Opferzahl gibt es weiterhin nicht.",
           "src": [
@@ -190,7 +323,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-20",
-          "today": true,
           "title": "Kommission 20. Dezember: 239 Invasionsopfer identifiziert, Mandat endet im Januar",
           "text": "Laut Destino Panamá sind 239 Tote zweifelsfrei identifiziert, rund 205 Fälle noch offen. Das Mandat der Kommission läuft am 20. Januar 2027 aus, wenn die Regierung es nicht verlängert.",
           "src": [
@@ -203,7 +335,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
           "title": "Mulino nennt Kritik nach vier Naviferia-Toten „Politiquería“",
           "text": "Der Präsident stellte sich hinter IMA-Direktor Nilo Murillo und sagte, die Vorfälle seien niemandes Schuld. Er räumte aber ein, dass das Verkaufsmodell aus den 1960er-Jahren überholt sei und die Ausgabe neu gedacht werden müsse.",
           "src": [
@@ -248,7 +379,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-19",
-          "today": true,
           "title": "Mulino bestätigt neues Krankenhaus in San Félix und Kabinett in Tolé",
           "text": "Laut Destino Panamá ist ein neues Krankenhaus in San Félix genehmigt. Eine erweiterte Kabinettssitzung in Tolé kündigte der Präsident für Ende Januar 2027 an.",
           "src": [
@@ -329,7 +459,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-18",
-          "today": true,
           "title": "AbonoPaTi: 3.000 US-$ Zuschuss für Anzahlung bei Neubauwohnungen",
           "text": "Das Programm gewährt einen nicht rückzahlbaren Zuschuss von 3.000 US-$ für die Anzahlung beim Kauf neuer Wohnungen bis 80.000 US-$.",
           "src": [
@@ -342,7 +471,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-19",
-          "today": true,
           "title": "Sportjahr 2026: Didier Rodríguez gewinnt Gold über 3.000 m Hindernis",
           "text": "Infobae zieht Bilanz eines „historischen“ Sportjahres mit Blick auf Los Angeles 2028. Der Läufer holte bei den Südamerikaspielen Gold über 3.000 m Hindernis.",
           "src": [
@@ -355,7 +483,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-18",
-          "today": true,
           "title": "U10-Panamericano: Panamá gewinnt Bronze mit 5:4 gegen Mexiko",
           "text": "Nach dem Halbfinal-Aus (2:3 gegen die Dominikanische Republik) sicherte sich der Gastgeber in La Chorrera Platz drei. Den Titel holte Venezuela mit 5:2 gegen die Dominikanische Republik.",
           "src": [
@@ -388,26 +515,8 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-20",
-          "today": true,
-          "title": "Naviferias gehen am 21. und 22. Dezember weiter",
-          "text": "Der IMA verkauft am Montag in Pueblo Nuevo (Comarca Ngäbe-Buglé) und am Dienstag an weiteren Orten in Panamá Oeste und den Comarcas. Verlangt werden Ausweis und 15 US-$ in bar.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/naviferias-2026-ima-anuncia-puntos-venta-el-lunes-21-diciembre-n6101932"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/naviferias-ima-llegan-21-22-diciembre_1_2275793.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-20",
-          "today": true,
           "title": "Teletón 20-30 übertrifft Spendenziel",
-          "text": "Die Teletón sammelte 4.724.123,20 US-$ und lag damit knapp über dem Ziel von 4.723.020,30 US-$. Kontrolleur Anel Flores spendete 17.152 US-$.",
+          "text": "Die Teletón 20-30 sammelte laut Telemetro 4.724.123 US-$ und übertraf damit ihr Ziel.",
           "src": [
             {
               "n": "Destino Panamá",
@@ -417,51 +526,7 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-20",
-          "today": true,
-          "title": "Sinaproc sucht Badegast in Playa Gorgona",
-          "text": "Ein etwa 30-jähriger Mann wurde am Morgen von der Strömung mitgerissen und gilt als vermisst; Boote suchen das Gebiet ab.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-busca-hombre-30-anos-desaparecido-ser-arrastrado-la-corriente-playa-gorgona-n6101940"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/sinaproc-reporta-a-un-hombre-desaparecido-en-playa-gorgona-tras-ser-arrastrado-por-el-mar-LL28109507"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-20",
-          "today": true,
-          "title": "Wetter: heißer, windiger Sonntag mit bis zu 36 °C",
-          "text": "Der Imhpa meldete hohe UV-Strahlung und Böen von 50 bis 70 km/h in Panamá Oeste, den zentralen Provinzen und am Golf von Panamá.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/clima-panama-domingo-caluroso-ventoso-pronostico-del-tiempo-hoy-domingo-20-de-diciembre-de-2026_1_2276185.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-20",
-          "today": true,
-          "title": "Montag 21. Dezember ist Ruhetag wegen Trauertag",
-          "text": "Da der Nationale Trauertag auf einen Sonntag fiel, wird der Pflichtruhetag auf Montag verlegt.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/feriados-panama-diciembre-2026-dias-descanso-obligatorio-y-fines-semana-largos-n6099903"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
           "date": "2026-12-19",
-          "today": true,
           "title": "Naviferias: Strafanzeigen gegen IMA-Direktor nach vier Todesfällen",
           "text": "Zwei Anzeigen bei der Staatsanwaltschaft nennen Nilo Murillo; es geht um Amtsmissbrauch und fahrlässige Tötung. Die Toten gab es in La Chorrera, Pan de Azúcar und Tambo (Penonomé). Eine Schuld ist nicht festgestellt.",
           "src": [
@@ -478,7 +543,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-19",
-          "today": true,
           "title": "Meduca startet am 22. Dezember das Förderprogramm PRAE",
           "text": "Das Aufholprogramm richtet sich an Schüler, die bis zu drei Fächer nicht bestanden haben.",
           "src": [
@@ -491,7 +555,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-18",
-          "today": true,
           "title": "Dengue: 1.500 Fälle, Schwerpunkt Panamá Este",
           "text": "Das Minsa meldet 1.500 Fälle, davon 25 aktiv in Panamá Este; Pacora und Unión de Azuero sind am stärksten betroffen.",
           "src": [
