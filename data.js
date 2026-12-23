@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-23T01:10:12+01:00",
+  "updated": "2026-12-23T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-22",
-      "title": "Bahn: Spitzenreisetage 22. und 23. Dezember",
-      "note": "Auch der 27.12. gilt als stark nachgefragt",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-23",
@@ -22,6 +15,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-23",
       "title": "Höhere EZB-Leitzinsen gelten",
       "note": "Einlagensatz 2,75 %",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-23",
+      "title": "Stau-Höhepunkt und reisestarker Bahn-Tag",
+      "note": "Auch der 27.12. gilt als stark nachgefragt",
       "allDay": true
     },
     {
@@ -78,6 +78,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-28",
       "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
       "note": "40.000 Weihnachtstüten des IMA",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-28",
+      "title": "Xetra: DAX-Handel startet wieder",
+      "note": "Nach der Weihnachtspause",
       "allDay": true
     },
     {
@@ -662,39 +669,144 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "DAX-Rally auf 25.940, Merz stoppt AfD-Arbeitsgruppe, Handballerinnen holen EM-Silber, mildes Weihnachtswetter",
+      "tagline": "DAX-Rally auf 26.306, Anschlagsplan auf Rüstungsfirma vereitelt, Stau-Höhepunkt vor Weihnachten, Regen statt Schnee",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-22T19:02:21+01:00",
+      "updated": "2026-12-23T19:05:00+01:00",
       "lead": {
-        "title": "Merz lehnt AfD-Arbeitsgruppe ab, DAX setzt Weihnachtsrally fort",
-        "text": "Kanzler Merz erteilte der vom Bundesrat geforderten Bund-Länder-Gruppe zur AfD-Prüfung eine Absage; SPD-geführte Länder protestierten, Gespräche mit den Ländern sind angekündigt. An der Börse stieg der DAX zum vierten Mal in Folge auf 25.939,93 Punkte, belastet nur durch Chipwerte nach dem US-Chipgesetz. Zum Spitzenreisetag der Bahn bleibt das Weihnachtswetter mild und nass."
+        "title": "DAX setzt Weihnachtsrally fort – Reisewelle und Anschlagsmeldung prägen den Tag",
+        "text": "Der DAX schloss mit 26.305,62 Punkten 1,41 % höher, den fünften Gewinntag in Folge; nur Zalando gab nach. Auf den Straßen und Schienen herrschte der Höhepunkt des Weihnachtsreiseverkehrs. Politisch blieb der Streit um eine Bund-Länder-Gruppe zur AfD-Prüfung, dazu wurde ein vereitelter Brandanschlag auf eine Rüstungsfirma in Südbaden bekannt."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Dienstag)",
-          "value": "25.939,93",
-          "detail": "+0,59 %; vierter Gewinntag in Folge, Bayer +1,5 %"
+          "label": "DAX-Schluss (Mittwoch)",
+          "value": "26.305,62",
+          "detail": "+1,41 %; fünfter Gewinntag in Folge, 39 von 40 Werten im Plus"
         },
         {
-          "label": "Infineon (DAX-Schlusslicht)",
-          "value": "−2,3 %",
-          "detail": "Nach US-Chipgesetz (331:0 im Repräsentantenhaus)"
+          "label": "Abstand zum DAX-Rekord",
+          "value": "≈ 700 Punkte",
+          "detail": "Rekordhoch vom 12. November; Handel wieder ab 28.12."
         },
         {
-          "label": "Handball-EM-Finale (Sonntag)",
-          "value": "18:28",
-          "detail": "DHB-Frauen holen Silber gegen Frankreich"
+          "label": "DIW-Konjunkturbarometer",
+          "value": "95,1",
+          "detail": "Dezember; Staat stützt, private Nachfrage schwach"
         }
       ],
       "items": [
         {
           "cat": "eco",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "today": true,
+          "title": "DAX schließt 1,41 % höher bei 26.305,62 Punkten – fünfter Gewinntag in Folge",
+          "text": "39 von 40 Werten legten zu, Rheinmetall führte, Zalando war der einzige Verlierer. Der Index liegt rund 700 Punkte unter dem Rekordhoch vom 12. November; Xetra pausiert bis Montag, 28. Dezember.",
+          "src": [
+            {
+              "n": "ARIVA (dpa-AFX)",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte – Konjunktur stützt vor allem der Staat",
+          "text": "Der Einkaufsmanagerindex der Industrie gab im Dezember spürbar nach, liegt aber weiter über der Expansionsschwelle. Infrastruktur- und Verteidigungsausgaben tragen, die private Nachfrage bleibt schwach.",
+          "src": [
+            {
+              "n": "Unternehmeredition",
+              "u": "https://www.unternehmeredition.de/deutsche-konjunktur-kuehlt-zum-jahresende-wieder-ab/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "ADAC: 23. Dezember ist Stau-Höhepunkt der Weihnachtsreisen",
+          "text": "Längere Staus drohten ab dem späten Vormittag bis etwa 18 Uhr, etwa am Kölner und Berliner Ring, auf der A7 und der A8. An Heiligabend sollen die Autobahnen weitgehend frei sein.",
+          "src": [
+            {
+              "n": "ADAC",
+              "u": "https://www.adac.de/news/reise-weihnachten-stauprognose-2026/"
+            },
+            {
+              "n": "wetter.com",
+              "u": "https://www.wetter.com/news/weihnachtsverkehr-adac-erwartet-stau-am-23-dezember-und-volle-autobahnen-am-wochenende_aid_6b293cb8355540f09400c472.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Bahn erwartet am 23. Dezember einen der reisestärksten Tage des Jahres",
+          "text": "Die Deutsche Bahn rechnete mit vollen Zügen; konkrete Störungen wurden für den Tag nicht gemeldet. Der ADAC empfiehlt, die Fahrt wenn möglich auf den 24. oder 25. Dezember zu legen.",
+          "src": [
+            {
+              "n": "hessenschau",
+              "u": "https://www.hessenschau.de/panorama/verkehr-vor-weihnachten-bahn-erwartet-volle-zuege-adac-warnt-vor-staus-v1,reiseverkehr-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Weihnachtswetter: Regen und 8 bis 13 Grad, Schnee nur in den Alpen",
+          "text": "Laut DWD fällt die weiße Weihnacht aus: Zwischen Bodensee und Berchtesgadener Land kann es an Heiligabend schneien, sonst regnet es. Am zweiten Feiertag sind stürmische Böen an der Nordsee und im Bergland möglich.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
+            },
+            {
+              "n": "ad-hoc-news (dpa)",
+              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/weihnachtswetter-dwd-erwartet-8-bis-13-grad-an-den-feiertagen/70694802"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "tagesschau24 sendet zum letzten Mal",
+          "text": "Die letzten regulären Nachrichtensendungen liefen am 23. Dezember. Nachrichten gibt es weiter auf tagesschau.de, in der App und in der ARD Mediathek.",
+          "src": [
+            {
+              "n": "Newslocker",
+              "u": "https://www.newslocker.com/de-de/nachrichten/nachrichten-videos/ende-des-senders-tagesschau24-und-was-nun-folgt-tagesschau24-top-thema-23122026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-22",
+          "title": "Geplanter Brandanschlag auf Rüstungsfirma in Südbaden vereitelt – zwei Festnahmen",
+          "text": "Zwei Männer wurden am 20. Dezember festgenommen und sitzen in U-Haft; bei der Firma lagen Bauteile für Brandsätze bereit. Ein Auftraggeber aus Russland wird laut LKA nicht ausgeschlossen, das Motiv ist offiziell unbekannt.",
+          "src": [
+            {
+              "n": "DIE RHEINPFALZ (dpa)",
+              "u": "https://www.rheinpfalz.de/startseite_artikel,-anschlag-auf-r%C3%BCstungsfirma-vereitelt-zwei-festnahmen-_arid,5960703.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Suedbaden/!6240559/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
           "title": "DAX schließt 0,59 % höher bei 25.939,93 Punkten – vierter Gewinntag in Folge",
           "text": "Der Index stieg mittags bis auf 26.069 Punkte, gab danach etwas ab und verfehlte das höchste Niveau seit Mitte November knapp. Bayer führte mit +1,5 %; seit Jahresbeginn liegt der DAX rund 5,7 % im Plus.",
           "src": [
@@ -711,7 +823,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-22",
-          "today": true,
           "title": "Infineon DAX-Schlusslicht nach US-Chipgesetz",
           "text": "Das US-Repräsentantenhaus verabschiedete mit 331:0 strengere Exportregeln für KI-Chips nach China; Infineon verlor rund 2,3 %. Analysten sehen das Risiko eher in möglichen chinesischen Gegenmaßnahmen (China/Hongkong: 29 % des Umsatzes).",
           "src": [
@@ -728,9 +839,8 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-22",
-          "today": true,
           "title": "Merz lehnt Bund-Länder-Gruppe zur AfD-Prüfung ab – SPD-Länder protestieren",
-          "text": "Im Podcast „Machtwechsel“ sagte der Kanzler, eine solche Arbeitsgruppe werde es nicht geben. SPD-geführte Länder kritisierten das scharf; Ministerpräsidentin Schwesig kündigte Gespräche zwischen Merz und den Ländern an.",
+          "text": "Im Podcast „Machtwechsel“ sagte der Kanzler, eine solche Arbeitsgruppe werde es nicht geben. SPD-geführte Länder kritisierten das scharf; Ministerpräsidentin Schwesig kündigte Gespräche zwischen Merz und den Ländern an. Auch CSU-Fraktionschef Hoffmann nannte den Bund nicht den „Problemabladeplatz der Länder“; die Länder könnten selbst aktiv werden.",
           "src": [
             {
               "n": "ZDFheute",
@@ -739,36 +849,6 @@ window.BRIEFING_DATA = {
             {
               "n": "audimax.de",
               "u": "https://audimax.de/politik/wird-es-nicht-geben-merz-lehnt-arbeitsgruppe-zum-afd-verbot-ab/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "today": true,
-          "title": "Bahn: Spitzenreisetag vor Weihnachten",
-          "text": "Die Bahn erwartet am 22. und 23. Dezember (sowie am 27.12.) besonders viele Fahrgäste und rät zur Sitzplatzreservierung. Der BER rechnet über die Feiertage mit rund 840.000 Reisenden.",
-          "src": [
-            {
-              "n": "Stuttgarter Nachrichten",
-              "u": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/verkehrslage-an-feiertagen-wie-man-die-weihnachts-reisewelle-in-baden-wuerttemberg-am-besten-umgeht-79872053.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "today": true,
-          "title": "Weihnachtswetter: mild, nass, kaum Schnee",
-          "text": "Laut DWD/dpa liegen die Höchstwerte an den Feiertagen bei 8 bis 13 Grad; Schnee fällt nur oberhalb von etwa 800–1.000 Metern. Am zweiten Feiertag sind Sturmböen an der Nordsee und im Bergland möglich.",
-          "src": [
-            {
-              "n": "ad-hoc-news (dpa)",
-              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/weihnachtswetter-dwd-erwartet-8-bis-13-grad-an-den-feiertagen/70694802"
-            },
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
             }
           ]
         },
@@ -1121,22 +1201,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-17",
-          "title": "Bundestag beschließt Reservestärkungsgesetz",
-          "text": "Reservisten können in begrenztem Umfang auch außerhalb von Spannungs- und Verteidigungsfall herangezogen werden, die „doppelte Freiwilligkeit“ entfällt. Union und SPD stimmten zu, AfD und Linke dagegen, die Grünen enthielten sich; der Bundesrat muss noch zustimmen.",
-          "src": [
-            {
-              "n": "Behörden Spiegel",
-              "u": "https://www.behoerden-spiegel.de/2026/12/18/reservestaerkungsgesetz-beschlossen/"
-            },
-            {
-              "n": "Augen geradeaus!",
-              "u": "https://augengeradeaus.net/2026/12/bundestag-billigt-reservestaerkungsgesetz-ende-der-doppelten-freiwilligkeit/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-18",
           "title": "Bundesrat billigt Stromsteuersenkung und EEG-Reform",
@@ -1169,18 +1233,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "DIW erwartet für 2027 nur 0,9 % Wachstum – Konjunktur „fast nur vom Staat getragen“",
-          "text": "Der Staat dürfte 2027 laut DIW rund 229,6 Mrd. Euro mehr ausgeben als einnehmen. Konjunkturchefin Dany-Knedlik sieht kaum private Wachstumsimpulse.",
-          "src": [
-            {
-              "n": "Telepolis",
-              "u": "https://www.telepolis.de/article/Staatsverschuldung-in-Deutschland-230-Milliarden-Defizit-und-kaum-Wachstum-11564879.html"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-18",
           "title": "Weihnachtsreisewelle rollt an: Staugefahr am Freitag und Samstag",
@@ -1209,118 +1261,6 @@ window.BRIEFING_DATA = {
             {
               "n": "DWD",
               "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-17",
-          "title": "Bundestag beschließt Mietrechtsreform: Indexmieten gedeckelt, Möblierungszuschlag begrenzt",
-          "text": "Union und SPD stimmten dem Gesetz zu, Grüne und AfD dagegen, die Linke enthielt sich. In angespannten Märkten wirken Indexmieterhöhungen über 3 % jährlich nur zur Hälfte; im vereinfachten Modernisierungsverfahren steigt die Grenze von 10.000 auf 20.000 Euro. Der Bundesrat muss sich noch damit befassen.",
-          "src": [
-            {
-              "n": "Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
-            },
-            {
-              "n": "beck-aktuell",
-              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/mietrechtsreform-bundestag-mietpreisbremse-mieterschuttz-2026-12-17"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-17",
-          "title": "Bundestag stimmt für schnelleren Glasfaser- und Mobilfunkausbau (TKG-Novelle)",
-          "text": "Die Novelle des Telekommunikationsgesetzes passt das deutsche Recht an die EU-Gigabit-Verordnung an; strittig blieben zuletzt die Kosten für Mieter und Vermieter.",
-          "src": [
-            {
-              "n": "Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-telekommunikationsgesetz-1244626"
-            },
-            {
-              "n": "netz-trends.de",
-              "u": "https://www.netz-trends.de/glasfaserausbau-bundestag-abstimmung-dezember-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "EZB hebt Leitzinsen um 0,25 Punkte an – Einlagensatz 2,75 %",
-          "text": "Es ist die dritte Erhöhung 2026; die EZB begründet sie mit einem hartnäckigeren Energieschock. Hauptrefinanzierungssatz 2,90 %, Spitzenrefinanzierungssatz 3,15 %, gültig ab 23. Dezember.",
-          "src": [
-            {
-              "n": "EZB",
-              "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
-            },
-            {
-              "n": "cash-online",
-              "u": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "DAX erholt sich um 1,42 % auf 25.175,51 Punkte",
-          "text": "Trotz der Zinserhöhung stützte die Erholung der US-Techwerte, besonders KI-Titel; der Index stieg wieder über die 200-Tage-Linie. Der MDax legte 0,52 % auf 29.932,34 Punkte zu.",
-          "src": [
-            {
-              "n": "dpa-AFX (finanzen.at)",
-              "u": "https://www.finanzen.at/nachrichten/aktien/optimismus-in-frankfurt-dax-schlussendlich-in-gruen-1036846252"
-            },
-            {
-              "n": "investing.com (dpa-AFX)",
-              "u": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-ezbzinserhohung-3816715"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Infineon und Siemens Energy führen die DAX-Gewinner an, Deutsche Börse hinten",
-          "text": "Zur Mittagszeit lagen Infineon rund 5,7 % und Siemens Energy rund 5,3 % vorn; Schlusslichter waren Bayer und Deutsche Börse. Zum Handelsschluss verlor die Deutsche Börse 1,9 %.",
-          "src": [
-            {
-              "n": "wallstreet-online",
-              "u": "https://www.wallstreet-online.de/nachricht/21855390-top-flop-dax-17-12-2026-aktien-bewegen-staerksten"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-check-am-mittag-infineon-und-siemens-energy-heben-ab-bayer-und-deutsche"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-17",
-          "title": "Handball-EM: DHB-Frauen schlagen Niederlande 31:29 und werden Hauptrundensieger",
-          "text": "Im letzten Hauptrundenspiel sicherte sich das Team den Gruppensieg und umgeht damit Norwegen bis zu einem möglichen Finale. Im Halbfinale wartet am Freitag (17:45 Uhr, live im ZDF) Ungarn.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-niederlande-deutschland-hauptrunde-100.html"
-            },
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/handball/em/2026/dank-filter-show-dhb-frauen-holen-hauptrundensieg_sto23365322/story.shtml"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-17",
-          "title": "Ungewöhnlich mild: bis 14 Grad im Breisgau, im Südosten Frost und Nebel",
-          "text": "Der DWD warnt im Südosten vor nächtlichem Frost und Nebel mit regionaler Glätte, auf den Bergen wird es windig bis stürmisch. Weiße Weihnachten sind in den meisten Regionen unwahrscheinlich, am Wochenende bleibt es wolkig mit zeitweise Regen.",
-          "src": [
-            {
-              "n": "Tagesspiegel (dpa)",
-              "u": "https://tagesspiegel.de/gesellschaft/panorama/dpa-wettervorhersage-wetter-sehr-mild-bis-14-grad-moglich-16421301.html"
-            },
-            {
-              "n": "wetteronline",
-              "u": "https://wetteronline.de/wetterticker/wetter-in-deutschland-wetter-am-donnerstag-zweigeteilt--0148daac-aa1e-4444-834f-e8a768799444"
             }
           ]
         }
