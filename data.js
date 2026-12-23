@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-22T19:02:21+01:00",
+  "updated": "2026-12-23T01:10:12+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-22",
-      "title": "Meduca startet Förderprogramm PRAE; Naviferias",
-      "note": "Für Schüler mit bis zu drei nicht bestandenen Fächern",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-22",
@@ -36,6 +29,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-24",
       "title": "Heiligabend",
       "note": "Meist Regen, Schnee nur in Höhenlagen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-24",
+      "title": "Blaue Alarmstufe im Gesundheitswesen",
+      "note": "Auch 25. und 31.12. sowie 1.1.; Hitzewarnung bis 24.12.",
       "allDay": true
     },
     {
@@ -81,17 +81,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "de",
-      "start": "2026-12-29T16:30:00+01:00",
-      "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
-      "note": "Zeit laut skispringen.com"
-    },
-    {
       "country": "pa",
       "start": "2026-12-29",
       "title": "Mulino beim „Escudo de las Américas“-Treffen",
       "note": "Mar-a-Lago, Florida",
       "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-29T16:30:00+01:00",
+      "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
+      "note": "Zeit laut skispringen.com"
     },
     {
       "country": "pa",
@@ -148,39 +148,145 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Abschied vom UN-Sicherheitsrat, Hitzewarnung bis 24.12., Dialog zur Kupfermine",
+      "tagline": "US-Visaentzug wegen China-Nähe, Festnahmen im Chiriquí-Doppelmord, Hitze und Gesundheitsalarm vor Weihnachten",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-21T19:10:08-05:00",
+      "updated": "2026-12-22T19:10:12-05:00",
       "lead": {
-        "title": "Panamá verabschiedet sich aus dem UN-Sicherheitsrat",
-        "text": "Am Ruhetag nach dem Trauertag schloss Panamá zwei Jahre als nichtständiges Mitglied des UN-Sicherheitsrats ab; Mulino dankte dem Team, und Außenminister Martínez-Acha bot das Land als Vermittler an. Für den 29. Dezember steht Mulinos Reise zum „Escudo de las Américas“-Treffen in Florida fest. Im Inland bestimmten eine verlängerte Hitzewarnung bis 24. Dezember und der Dialog zur Kupfermine in Guásimo die Meldungen."
+        "title": "USA entziehen fünf Panamaern das Visum – Festnahmen im Fall Bugaba",
+        "text": "Washington widerrief Visa von fünf Panamaern wegen mutmaßlicher Nähe zu Chinas Einfluss in Schlüsselsektoren, ohne Belege zu veröffentlichen. Zugleich nahm die Polizei sechs Verdächtige im Doppelmord an zwei US-Amerikanerinnen in Chiriquí fest. Vor Weihnachten bestimmten Rekordverkehr am Flughafen Tocumen, Hitzewarnung und Blaue Alarmstufe im Gesundheitswesen den Tag; die Dieselsubvention bleibt in der Asamblea offen."
       },
       "stats": [
         {
-          "label": "Gefühlte Temperatur",
+          "label": "Tocumen-Passagiere zu den Feiertagen",
+          "value": ">425.000",
+          "detail": "22.12. mit ca. 16.111 Passagieren stärkster Tag"
+        },
+        {
+          "label": "US-Visaentzug",
+          "value": "5 Personen",
+          "detail": "Teil von 9 Betroffenen in vier Ländern"
+        },
+        {
+          "label": "Gefühlte Temperatur Nochebuena",
           "value": "bis 42 °C",
-          "detail": "Hitzewarnung von Sinaproc bis 24.12. verlängert"
-        },
-        {
-          "label": "Kanal-Transits Okt–Nov",
-          "value": "2.023",
-          "detail": "−0,6 % zum Vorjahr; Massengutfrachter −27,5 %"
-        },
-        {
-          "label": "Teletón 20-30",
-          "value": "4,72 Mio. US-$",
-          "detail": "Spendenziel übertroffen"
+          "detail": "Hitzewarnung bis 24.12."
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "today": true,
+          "title": "USA widerrufen Visa von fünf Panamaern wegen mutmaßlicher China-Nähe",
+          "text": "Das US-Außenministerium traf neun Personen aus Belize, Jamaika, Panamá und Trinidad und Tobago; es wirft ihnen vor, den Einfluss der KP Chinas in Infrastruktur, Telekommunikation und Energie ausgeweitet zu haben. Belege wurden laut Tico Times nicht veröffentlicht, Peking wies das Vorgehen zurück.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/estados-unidos-revoca-visas-a-cinco-panamenos-por-presuntos-nexos-con-china-PJ28121806"
+            },
+            {
+              "n": "Tico Times",
+              "u": "https://ticotimes.net/2026/12/22/us-revokes-visas-panama-belize-caribbean-china"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Dieselsubvention: Mittelumschichtung weiter nicht beschlossen",
+          "text": "Die 30 Mio. US-$ liegen laut La Estrella weiter in der Haushaltskommission, deren Sitzung vom 15. Dezember mangels Quorums ausfiel. Transporteure drohen ohne die Mittel mit höheren Frachtpreisen.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/subsidio-al-diesel-en-riesgo-mulino-pide-a-la-asamblea-aprobar-el-traslado-de-partida-FC28081657"
+            },
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/transportistas-advierten-aumentar-fletes-si-no-aprueba-subsidio-diesel_1_2276418.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Tocumen erwartet über 425.000 Passagiere an den Feiertagen",
+          "text": "Der 22. Dezember gilt mit rund 16.111 Ankünften und Abflügen als verkehrsreichster Tag der Festtagsperiode.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/aeropuerto-de-tocumen-en-panama-preve-movilizar-mas-de-425000-pasajeros-durante-las-fiestas-de-fin-de-ano/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Amazon Web Services will 2027 Präsenz in Panamá aufbauen",
+          "text": "Laut AIG-Chef Adolfo Fábrega ist der Start für März 2027 geplant, Standort, Investitionssumme und Jobs sind offen. Verknüpft ist das Vorhaben mit einer staatlichen Cloud unter Cable & Wireless; La Estrella nennt dagegen noch kein festes Startdatum.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/amazon-web-services-abrira-operaciones-en-panama/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/economia/amazon-web-services-abrira-oficinas-en-panama-en-2027-EI28138084"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Sechs Festnahmen nach Mord an zwei US-Amerikanerinnen in Chiriquí",
+          "text": "Die Verdächtigen, alle Panamaer, wurden wegen der Tat vom 14. November auf einer Finca in Bugaba gefasst. Die Regierung hatte danach die Operation „Bugaba Segura“ mit über 200 Einsatzkräften gestartet.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/capturan-a-seis-sospechosos-por-el-asesinato-de-dos-estadounidenses-en-una-finca-en-panama/"
+            },
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Blaue Alarmstufe im Gesundheitswesen für Weihnachten und Neujahr",
+          "text": "Das Minsa aktiviert sie am 24., 25. und 31. Dezember sowie am 1. Januar 2027 landesweit, um Notfälle abzufangen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/panama-activa-su-sistema-de-salud-publica-para-afrontar-emergencias-durante-la-navidad-y-el-ano-nuevo/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "today": true,
+          "title": "Heiße Heiligabend-Nacht: gefühlte bis zu 42 °C",
+          "text": "Der Zivilschutz warnt bis zur Nacht des 24. Dezember vor Hitze an der Pazifikseite und im Großraum der Hauptstadt.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/panama-tendra-una-nochebuena-calurosa-con-sensaciones-termicas-de-hasta-42-grados/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-21",
           "title": "Panamá beendet zwei Jahre im UN-Sicherheitsrat",
           "text": "Mulino dankte dem Team: „Culminamos nuestra misión“. Das Mandat endet am 31. Dezember, Panamá bot sich zugleich als internationaler Vermittler an; Außenminister Martínez-Acha traf Guterres in New York.",
           "src": [
@@ -197,7 +303,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-21",
-          "today": true,
           "title": "Mulino reist zum Treffen „Escudo de las Américas“ in Trumps Club",
           "text": "Der Präsident nimmt am 29. Dezember in Mar-a-Lago an einem regionalen Sicherheitsforum auf Einladung von Donald Trump teil.",
           "src": [
@@ -214,7 +319,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-21",
-          "today": true,
           "title": "Vier Ex-Beamte der Cortizo-Regierung in anderes Gefängnis verlegt",
           "text": "Sie gehören zu 17 Häftlingen, die nach El Renacer verlegt wurden; ihnen wird mutmaßliche unerklärte Bereicherung vorgeworfen.",
           "src": [
@@ -227,7 +331,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-21",
-          "today": true,
           "title": "Kupfermine: Regierungskommission führt Dialog in Guásimo",
           "text": "Die interministerielle Kommission sprach mit Anwohnern in Guásimo (Colón) über die Zukunft der Mine. Eine Entscheidung zur Wiedereröffnung gibt es laut Telemetro nicht.",
           "src": [
@@ -240,7 +343,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-21",
-          "today": true,
           "title": "Hitzewarnung: gefühlte 42 °C bis 24. Dezember",
           "text": "Sinaproc und IMHPA verlängerten die Warnung wegen hoher gefühlter Temperatur und extremer UV-Strahlung; das Gesundheitsministerium rät, Menschenmengen zu meiden.",
           "src": [
@@ -257,7 +359,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-21",
-          "today": true,
           "title": "CSS warnt: Angehörige lassen Senioren in Kliniken zurück",
           "text": "Nach 48–72 Stunden ohne Abholung stabilisierter Patienten wird ein Verdachtsfall auf Misshandlung gemeldet; Fälle von Misshandlung Älterer stiegen 2026 um 27 %.",
           "src": [
@@ -274,7 +375,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-21",
-          "today": true,
           "title": "Über 20 Menschen vor Taboga aus Seenot gerettet",
           "text": "Badegäste und Anwohner halfen den Insassen eines Boots, das bei starkem Wellengang im Pazifik in Not geriet.",
           "src": [
@@ -287,7 +387,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-21",
-          "today": true,
           "title": "Zwei neue Dialyse-Einheiten eröffnet",
           "text": "Panamá baut die Nierenversorgung mit zwei zusätzlichen Hämodialyse-Einheiten aus.",
           "src": [
