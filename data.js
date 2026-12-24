@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-23T19:05:00+01:00",
+  "updated": "2026-12-24T01:10:10+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-23",
-      "title": "Asamblea: Haushaltskommission (vorgemerkt)",
-      "note": "Mittelumschichtung für die Dieselsubvention",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-23",
@@ -41,8 +34,8 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2026-12-25",
-      "title": "Spritpreise gelten bis heute",
-      "note": "Neue Preise danach",
+      "title": "Neue Spritpreise: Diesel −9 Cent",
+      "note": "Gelten bis 8.1.2027",
       "allDay": true
     },
     {
@@ -148,6 +141,20 @@ window.BRIEFING_DATA = {
       "title": "Neue Sitzungsperiode der Asamblea Nacional beginnt",
       "note": "Wahlrechtsreformen als Schwerpunkt",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "US-Lazarettschiff USNS Comfort erreicht Panamá",
+      "note": "Gesundheitsmission „Promesa Continua 2027“",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-08",
+      "title": "Neue Spritpreise und Reis-Importentscheidung",
+      "note": "Sitzung zur möglichen Reiseinfuhr 2027",
+      "allDay": true
     }
   ],
   "countries": [
@@ -155,39 +162,103 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "US-Visaentzug wegen China-Nähe, Festnahmen im Chiriquí-Doppelmord, Hitze und Gesundheitsalarm vor Weihnachten",
+      "tagline": "Kanal hält 34 Transits für 2027, Sprit wird billiger, Springfluten und Hitze zu Nochebuena",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-22T19:10:12-05:00",
+      "updated": "2026-12-23T19:10:10-05:00",
       "lead": {
-        "title": "USA entziehen fünf Panamaern das Visum – Festnahmen im Fall Bugaba",
-        "text": "Washington widerrief Visa von fünf Panamaern wegen mutmaßlicher Nähe zu Chinas Einfluss in Schlüsselsektoren, ohne Belege zu veröffentlichen. Zugleich nahm die Polizei sechs Verdächtige im Doppelmord an zwei US-Amerikanerinnen in Chiriquí fest. Vor Weihnachten bestimmten Rekordverkehr am Flughafen Tocumen, Hitzewarnung und Blaue Alarmstufe im Gesundheitswesen den Tag; die Dieselsubvention bleibt in der Asamblea offen."
+        "title": "Kanal plant 2027 trotz Dürre mit 34 Transits – Spritpreise sinken zu Weihnachten",
+        "text": "Die Kanalbehörde rechnet für 2027 weiter mit rund 34 Transits täglich, obwohl der Tiefgang ab 27. Dezember nach dem trockensten November seit 1950 auf 49 Fuß sinkt. Zugleich fallen die Spritpreise ab 25. Dezember, Diesel um 9 Cent pro Liter. Springfluten und Hitzewarnung begleiteten den Vorabend von Nochebuena."
       },
       "stats": [
         {
-          "label": "Tocumen-Passagiere zu den Feiertagen",
-          "value": ">425.000",
-          "detail": "22.12. mit ca. 16.111 Passagieren stärkster Tag"
+          "label": "Geplante Kanal-Transits 2027",
+          "value": "34 pro Tag",
+          "detail": "Kapazität 36; Tiefgang ab 27.12. nur 49 Fuß"
         },
         {
-          "label": "US-Visaentzug",
-          "value": "5 Personen",
-          "detail": "Teil von 9 Betroffenen in vier Ländern"
+          "label": "Diesel ab 25.12.",
+          "value": "1,086 B/. je Liter",
+          "detail": "−9 Cent, gültig bis 8.1.2027"
         },
         {
-          "label": "Gefühlte Temperatur Nochebuena",
-          "value": "bis 42 °C",
-          "detail": "Hitzewarnung bis 24.12."
+          "label": "Höchste Springflut",
+          "value": "5,24 m",
+          "detail": "Pazifik, Warnung bis 26.12."
         }
       ],
       "items": [
         {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Kanal will 2027 weiter rund 34 Transits pro Tag halten",
+          "text": "Die ACP erwartet laut EFE, dass Container- und Energietransporte das Geschäft 2027 tragen; angestrebt sind 34 tägliche Transits bei 36 nachhaltiger Kapazität. Ab 27. Dezember sinkt der Tiefgang der Neopanamax-Schiffe auf 49 Fuß – November war der trockenste seit 1950.",
+          "src": [
+            {
+              "n": "Infobae/EFE",
+              "u": "https://www.infobae.com/america/agencias/2026/12/23/el-canal-de-panama-preve-que-manufactura-y-energeticos-sigan-impulsando-su-negocio-en-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Spritpreise sinken ab 25. Dezember – Diesel um 9 Cent",
+          "text": "Laut Preislisten fällt Diesel (Panamá/Colón) auf 1,086 B/. pro Liter, Benzin 95 auf 1,123 und 91 auf 1,009. Die Preise gelten bis 8. Januar 2027.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://prensa.com/economia/bajan-los-precios-de-la-gasolina-y-el-diesel-en-panama-desde-navidad-estas-son-las-nuevas-tarifas"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Sammelklage gegen sechs Banken wegen Yappy zugelassen",
+          "text": "Ein Gericht hat eine Sammelanzeige wegen mutmaßlicher monopolistischer Praktiken von sechs Banken zugelassen.",
+          "src": [
+            {
+              "n": "Infobae Panamá",
+              "u": "https://www.infobae.com/panama/2026/12/23/juzgado-admite-denuncia-colectiva-por-supuestas-practicas-monopolisticas-de-seis-bancos-que-operan-en-la-plaza-panamena/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Springfluten bis 5,24 m an der Pazifikküste über Weihnachten",
+          "text": "Wegen des Mondeinflusses gilt an der Pazifikküste bis 26. Dezember ein Warnhinweis für hohe Gezeiten; an der Karibikküste warnt Sinaproc bis 27. Dezember vor Wind und Seegang.",
+          "src": [
+            {
+              "n": "Infobae Panamá",
+              "u": "https://infobae.com/panama/2026/12/23/la-influencia-de-la-luna-provocara-mareas-de-hasta-524-metros-en-el-litoral-pacifico-de-panama-durante-navidad"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "today": true,
+          "title": "Behörden schließen am 24. Dezember mittags",
+          "text": "Laut Dekret enden die Dienststunden öffentlicher Ämter um 12 Uhr; Krankenhäuser, Sinaproc, Metro und Massentransport arbeiten weiter.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/el-24-diciembre-es-dia-libre-panama-esto-establece-el-decreto-del-gobierno-n6102070"
+            }
+          ]
+        },
+        {
           "cat": "pol",
           "date": "2026-12-22",
-          "today": true,
           "title": "USA widerrufen Visa von fünf Panamaern wegen mutmaßlicher China-Nähe",
           "text": "Das US-Außenministerium traf neun Personen aus Belize, Jamaika, Panamá und Trinidad und Tobago; es wirft ihnen vor, den Einfluss der KP Chinas in Infrastruktur, Telekommunikation und Energie ausgeweitet zu haben. Belege wurden laut Tico Times nicht veröffentlicht, Peking wies das Vorgehen zurück.",
           "src": [
@@ -204,7 +275,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-22",
-          "today": true,
           "title": "Dieselsubvention: Mittelumschichtung weiter nicht beschlossen",
           "text": "Die 30 Mio. US-$ liegen laut La Estrella weiter in der Haushaltskommission, deren Sitzung vom 15. Dezember mangels Quorums ausfiel. Transporteure drohen ohne die Mittel mit höheren Frachtpreisen.",
           "src": [
@@ -221,7 +291,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-22",
-          "today": true,
           "title": "Tocumen erwartet über 425.000 Passagiere an den Feiertagen",
           "text": "Der 22. Dezember gilt mit rund 16.111 Ankünften und Abflügen als verkehrsreichster Tag der Festtagsperiode.",
           "src": [
@@ -234,7 +303,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-22",
-          "today": true,
           "title": "Amazon Web Services will 2027 Präsenz in Panamá aufbauen",
           "text": "Laut AIG-Chef Adolfo Fábrega ist der Start für März 2027 geplant, Standort, Investitionssumme und Jobs sind offen. Verknüpft ist das Vorhaben mit einer staatlichen Cloud unter Cable & Wireless; La Estrella nennt dagegen noch kein festes Startdatum.",
           "src": [
@@ -251,7 +319,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-22",
-          "today": true,
           "title": "Sechs Festnahmen nach Mord an zwei US-Amerikanerinnen in Chiriquí",
           "text": "Die Verdächtigen, alle Panamaer, wurden wegen der Tat vom 14. November auf einer Finca in Bugaba gefasst. Die Regierung hatte danach die Operation „Bugaba Segura“ mit über 200 Einsatzkräften gestartet.",
           "src": [
@@ -268,7 +335,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-22",
-          "today": true,
           "title": "Blaue Alarmstufe im Gesundheitswesen für Weihnachten und Neujahr",
           "text": "Das Minsa aktiviert sie am 24., 25. und 31. Dezember sowie am 1. Januar 2027 landesweit, um Notfälle abzufangen.",
           "src": [
@@ -281,7 +347,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-22",
-          "today": true,
           "title": "Heiße Heiligabend-Nacht: gefühlte bis zu 42 °C",
           "text": "Der Zivilschutz warnt bis zur Nacht des 24. Dezember vor Hitze an der Pazifikseite und im Großraum der Hauptstadt.",
           "src": [
@@ -489,18 +554,6 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-17",
-          "title": "IWF rät Panamá, eine höhere Mehrwertsteuer (ITBMS) zu erwägen",
-          "text": "Der Artikel-IV-Bericht empfiehlt, die Bemessungsgrundlage zu erweitern, Ausnahmen zu prüfen und eine Anhebung des Satzes von 7 % zu erwägen. Der IWF erwartet für 2026 rund 5 % Wachstum.",
-          "src": [
-            {
-              "n": "Infobae Panamá",
-              "u": "https://www.infobae.com/panama/2026/12/19/el-fmi-recomienda-a-panama-considerar-un-aumento-del-impuesto-al-consumo/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
           "date": "2026-12-18",
           "title": "500 Mio. US-$ Kanalüberschüsse sollen Erdbebenschäden an Wohnungen decken",
           "text": "Laut Mulino muss die Regierung im Januar einen Nachtragskredit in der Asamblea beantragen, um Kanalüberschüsse für vom Beben vom 9. Oktober betroffene Häuser zu nutzen.",
@@ -508,50 +561,6 @@ window.BRIEFING_DATA = {
             {
               "n": "El Siglo",
               "u": "https://elsiglo.com.pa/panama/nacionales/mulino-alerta-que-subsidio-al-diesel-podria-peligrar-desde-el-1-de-enero-BC28082223"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Wirtschaft wächst im 3. Quartal um 7,1 %, doch Vollzeitjobs gehen zurück",
-          "text": "Laut MEF stieg das BIP von Januar bis September um 6,1 %, getragen von Handel, Transport und Tourismus. Ökonomen verweisen darauf, dass die Zahl der Vollbeschäftigten binnen eines Jahres von 1,09 Mio. auf rund 946.000 sank.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/17/el-crecimiento-economico-de-panama-alcanza-el-71-en-el-tercer-trimestre-pero-no-se-refleja-en-el-bolsillo-de-los-trabajadores/"
-            },
-            {
-              "n": "MEF",
-              "u": "https://www.mef.gob.pa/2026/12/economia-panamena-crecio-7-1-en-el-tercer-trimestre-de-2026-impulsada-por-el-comercio-el-transporte-y-el-turismo/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Kanal: Tiefgang sinkt ab 27. Dezember auf 49 Fuß, Kürzung auf 32 Transits folgt 2027",
-          "text": "Wegen des trockensten Novembers seit Jahrzehnten reduziert die ACP den Neopanamax-Tiefgang von 50 auf 49 Fuß. Die Zahl der Transits sinkt voraussichtlich erst im Januar oder Februar.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/08/portacontenedores-y-gaseros-sostienen-trafico-por-canal-de-panama/"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-17",
-          "title": "Kanalbeitrag von 3,726 Mrd. US-$ geht an Erdbebenschäden",
-          "text": "Die Regierung verwendet den Kanalbeitrag des Haushaltsjahres 2026, den höchsten der Geschichte, für die vom Beben beschädigte Infrastruktur.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/america/agencias/2026/12/17/panama-destina-los-aportes-financieros-del-canal-a-infraestructura-danada-por-el-terremoto/"
             }
           ]
         },
@@ -592,22 +601,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Panamá América",
               "u": "https://www.panamaamerica.com.pa/deportes/panama-vence-mexico-y-gana-la-medalla-de-bronce-en-el-panamericano-u10-de-beisbol-1283597"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-17",
-          "title": "U10-Panamericano: Panamá scheidet im Halbfinale gegen Dominikanische Republik aus",
-          "text": "In La Chorrera verlor Panamá 2:3 über sieben Innings; Marvin Rodríguez erhielt die Niederlage als Reliever. Das Finale ist damit ohne Gastgeber.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/deportes/beisbol/eliminados-panama-cae-3-2-ante-republica-dominicana-en-semifinales-del-panamericano-u10-OM28068512"
-            },
-            {
-              "n": "RPC",
-              "u": "https://www.rpctv.com/beisbol/panamericano-beisbol-u10-panama-sufre-dolorosa-derrota-semifinales-n6101762"
             }
           ]
         },
