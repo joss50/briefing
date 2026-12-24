@@ -1,34 +1,20 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-24T01:10:10+01:00",
+  "updated": "2026-12-24T19:05:00+01:00",
   "agenda": [
     {
-      "country": "de",
-      "start": "2026-12-23",
-      "title": "Höhere EZB-Leitzinsen gelten",
-      "note": "Einlagensatz 2,75 %",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-23",
-      "title": "Stau-Höhepunkt und reisestarker Bahn-Tag",
-      "note": "Auch der 27.12. gilt als stark nachgefragt",
+      "country": "pa",
+      "start": "2026-12-24",
+      "title": "Blaue Alarmstufe im Gesundheitswesen",
+      "note": "Auch 25. und 31.12. sowie 1.1.; Hitzewarnung bis 24.12.",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-24",
       "title": "Heiligabend",
-      "note": "Meist Regen, Schnee nur in Höhenlagen",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-24",
-      "title": "Blaue Alarmstufe im Gesundheitswesen",
-      "note": "Auch 25. und 31.12. sowie 1.1.; Hitzewarnung bis 24.12.",
+      "note": "Regen, Sturmböen; Schnee nur in Höhenlagen",
       "allDay": true
     },
     {
@@ -42,14 +28,14 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-25",
       "title": "Erster Weihnachtstag",
-      "note": "Gesetzlicher Feiertag",
+      "note": "Gesetzlicher Feiertag; Steinmeiers Ansprache 19:08 Uhr im ZDF",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-26",
       "title": "Zweiter Weihnachtstag",
-      "note": "Örtlich bis 14 Grad erwartet",
+      "note": "Örtlich bis 14 Grad; ADAC erwartet wieder volle Straßen",
       "allDay": true
     },
     {
@@ -61,9 +47,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-28",
-      "title": "Vierschanzentournee startet in Oberstdorf",
-      "note": "Frauen-Premiere; Männer-Qualifikation 17:45 Uhr",
+      "start": "2026-12-27",
+      "title": "Rückreisewelle: volle Straßen und Züge",
+      "note": "Laut ADAC und Bahn stark nachgefragt",
       "allDay": true
     },
     {
@@ -71,6 +57,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-28",
       "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
       "note": "40.000 Weihnachtstüten des IMA",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-28",
+      "title": "Vierschanzentournee startet in Oberstdorf",
+      "note": "Frauen-Premiere; Männer-Qualifikation 17:45 Uhr",
       "allDay": true
     },
     {
@@ -101,17 +94,24 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "de",
+      "country": "pa",
       "start": "2026-12-31",
-      "title": "Silvester",
-      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
+      "title": "Panamá-Mandat im UN-Sicherheitsrat endet",
+      "note": "Zweijährige Mitgliedschaft 2025–2026",
       "allDay": true
     },
     {
       "country": "pa",
       "start": "2026-12-31",
-      "title": "Panamá-Mandat im UN-Sicherheitsrat endet",
-      "note": "Zweijährige Mitgliedschaft 2025–2026",
+      "title": "US-Lazarettschiff USNS Comfort erreicht Panamá",
+      "note": "Gesundheitsmission „Promesa Continua 2027“",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-31",
+      "title": "Silvester",
+      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
       "allDay": true
     },
     {
@@ -140,13 +140,6 @@ window.BRIEFING_DATA = {
       "start": "2027-01-02",
       "title": "Neue Sitzungsperiode der Asamblea Nacional beginnt",
       "note": "Wahlrechtsreformen als Schwerpunkt",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "US-Lazarettschiff USNS Comfort erreicht Panamá",
-      "note": "Gesundheitsmission „Promesa Continua 2027“",
       "allDay": true
     },
     {
@@ -662,39 +655,102 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "DAX-Rally auf 26.306, Anschlagsplan auf Rüstungsfirma vereitelt, Stau-Höhepunkt vor Weihnachten, Regen statt Schnee",
+      "tagline": "Heiligabend mit Unwetterwarnungen, Steinmeiers letzte Weihnachtsansprache, DAX-Pause nach Rally, Verkehr beruhigt sich",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-23T19:05:00+01:00",
+      "updated": "2026-12-24T19:05:00+01:00",
       "lead": {
-        "title": "DAX setzt Weihnachtsrally fort – Reisewelle und Anschlagsmeldung prägen den Tag",
-        "text": "Der DAX schloss mit 26.305,62 Punkten 1,41 % höher, den fünften Gewinntag in Folge; nur Zalando gab nach. Auf den Straßen und Schienen herrschte der Höhepunkt des Weihnachtsreiseverkehrs. Politisch blieb der Streit um eine Bund-Länder-Gruppe zur AfD-Prüfung, dazu wurde ein vereitelter Brandanschlag auf eine Rüstungsfirma in Südbaden bekannt."
+        "title": "Ruhiger Heiligabend mit Unwetterwarnung – Steinmeier hält letzte Weihnachtsansprache",
+        "text": "Nach dem Reise-Höhepunkt vom Vortag blieben Straßen an Heiligabend weitgehend frei, dafür warnte der DWD vor Sturm, bis zu 140 Litern Regen und Neuschnee an den Alpen. Bundespräsident Steinmeier rief in seiner vorab verbreiteten letzten Weihnachtsansprache zu Dankbarkeit und Engagement auf. Die Börse ruhte nach fünf Gewinntagen in Folge; der Streit um die AfD-Prüfung bleibt für die Zeit nach den Feiertagen offen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (Mittwoch)",
+          "label": "DAX-Schluss (letzter Handelstag, 23.12.)",
           "value": "26.305,62",
-          "detail": "+1,41 %; fünfter Gewinntag in Folge, 39 von 40 Werten im Plus"
+          "detail": "+1,41 %; Handel erst wieder am 28.12."
         },
         {
-          "label": "Abstand zum DAX-Rekord",
-          "value": "≈ 700 Punkte",
-          "detail": "Rekordhoch vom 12. November; Handel wieder ab 28.12."
+          "label": "Windspitze Brocken (DWD-Warnung)",
+          "value": "bis 115 km/h",
+          "detail": "Alpenrand: bis 140 l/m² Regen, Neuschnee oberhalb ~1.000 m"
         },
         {
-          "label": "DIW-Konjunkturbarometer",
-          "value": "95,1",
-          "detail": "Dezember; Staat stützt, private Nachfrage schwach"
+          "label": "Temperaturen im Flachland",
+          "value": "7–12 °C",
+          "detail": "Regen statt weißer Weihnacht"
         }
       ],
       "items": [
         {
+          "cat": "soc",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Heiligabend-Wetter: Sturmböen, bis zu 140 Liter Regen und Neuschnee an den Alpen",
+          "text": "Der DWD warnt am Alpenrand vor Dauerregen bis Samstagmorgen, in den Hochlagen vor Schnee und Lawinengefahr; auf dem Brocken sind Böen bis 115 km/h möglich. Im Flachland bleibt es mit 7 bis 12 Grad bei Regen, weiße Weihnacht gibt es nur in den Bergen.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/sturm-100-liter-regen-80-zentimeter-schnee-hier-wird-heiligabend-heute-zum-unwetter-tag-10732899"
+            },
+            {
+              "n": "daswetter.com",
+              "u": "https://www.daswetter.com/nachrichten/vorhersage/sturm-alarm-an-heiligabend-bis-100-km-h-hier-wird-es-zur-bescherung-richtig-ungemutlich.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Steinmeiers letzte Weihnachtsansprache: Dankbarkeit als Gegenmittel zu Hass",
+          "text": "Der Bundespräsident würdigt in der vorab verbreiteten Rede Ehrenamtliche und Menschen im Dienst für andere; die Demokratie sei stärker, als manche glauben. Gesendet wird die Ansprache laut Programmhinweis am 25. Dezember um 19:08 Uhr im ZDF; seine Amtszeit endet im März 2027.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
+            },
+            {
+              "n": "news-7.de",
+              "u": "https://news-7.de/tv-streaming/weihnachtsansprache/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Heiligabend ohne Börsenhandel: Xetra und Eurex geschlossen",
+          "text": "Der letzte DAX-Schluss bleibt der vom 23. Dezember bei 26.305,62 Punkten; seit dem Tief vom 16. Dezember legte der Index gut 6 % zu. Der Handel startet am Montag, 28. Dezember, wieder.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-heiligabend-ohne-handel"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Heiligabend: Straßen entspannt, nächste Reisewelle zum zweiten Feiertag",
+          "text": "Nach dem Stau-Höhepunkt am 23. Dezember erwartet der ADAC an Heiligabend und am ersten Feiertag ruhige Straßen. Zum zweiten Feiertag und am Sonntag danach drohen wieder volle Autobahnen und Züge.",
+          "src": [
+            {
+              "n": "daswetter.com",
+              "u": "https://www.daswetter.com/nachrichten/freizeit/weihnachtsverkehr-nach-dem-fest-drohen-erneut-lange-staus-und-uberfullte-zuge.html"
+            }
+          ]
+        },
+        {
           "cat": "eco",
           "date": "2026-12-23",
-          "today": true,
           "title": "DAX schließt 1,41 % höher bei 26.305,62 Punkten – fünfter Gewinntag in Folge",
           "text": "39 von 40 Werten legten zu, Rheinmetall führte, Zalando war der einzige Verlierer. Der Index liegt rund 700 Punkte unter dem Rekordhoch vom 12. November; Xetra pausiert bis Montag, 28. Dezember.",
           "src": [
@@ -711,7 +767,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-23",
-          "today": true,
           "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte – Konjunktur stützt vor allem der Staat",
           "text": "Der Einkaufsmanagerindex der Industrie gab im Dezember spürbar nach, liegt aber weiter über der Expansionsschwelle. Infrastruktur- und Verteidigungsausgaben tragen, die private Nachfrage bleibt schwach.",
           "src": [
@@ -724,7 +779,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-23",
-          "today": true,
           "title": "ADAC: 23. Dezember ist Stau-Höhepunkt der Weihnachtsreisen",
           "text": "Längere Staus drohten ab dem späten Vormittag bis etwa 18 Uhr, etwa am Kölner und Berliner Ring, auf der A7 und der A8. An Heiligabend sollen die Autobahnen weitgehend frei sein.",
           "src": [
@@ -741,7 +795,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-23",
-          "today": true,
           "title": "Bahn erwartet am 23. Dezember einen der reisestärksten Tage des Jahres",
           "text": "Die Deutsche Bahn rechnete mit vollen Zügen; konkrete Störungen wurden für den Tag nicht gemeldet. Der ADAC empfiehlt, die Fahrt wenn möglich auf den 24. oder 25. Dezember zu legen.",
           "src": [
@@ -754,7 +807,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-23",
-          "today": true,
           "title": "Weihnachtswetter: Regen und 8 bis 13 Grad, Schnee nur in den Alpen",
           "text": "Laut DWD fällt die weiße Weihnacht aus: Zwischen Bodensee und Berchtesgadener Land kann es an Heiligabend schneien, sonst regnet es. Am zweiten Feiertag sind stürmische Böen an der Nordsee und im Bergland möglich.",
           "src": [
@@ -771,7 +823,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-23",
-          "today": true,
           "title": "tagesschau24 sendet zum letzten Mal",
           "text": "Die letzten regulären Nachrichtensendungen liefen am 23. Dezember. Nachrichten gibt es weiter auf tagesschau.de, in der App und in der ARD Mediathek.",
           "src": [
@@ -1098,162 +1149,6 @@ window.BRIEFING_DATA = {
             {
               "n": "dagens.de",
               "u": "https://dagens.de/deutschland/baustellenpause-ueber-weihnachten-bei-der-bahn-reisende-sollten-sich-trotzdem-auf-reiseverkehr-und-wetter-vorbereiten"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-18",
-          "title": "Bayern schlägt Bremen 2:0 zum Auftakt des 14. Spieltags",
-          "text": "Der FC Bayern gewann das Freitagsspiel gegen Werder Bremen mit 2:0.",
-          "src": [
-            {
-              "n": "Suchergebnis Bundesliga",
-              "u": "https://www.kicker.de/bundesliga/spieltag"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Bundesrat billigt Bundeshaushalt 2027: rund 556 Mrd. Euro Ausgaben",
-          "text": "Die Länderkammer gab den Haushalt endgültig frei; der Kernhaushalt sieht laut Berichten rund 123 Mrd. Euro neue Kredite vor, etwa 25 Mrd. mehr als im Vorjahr.",
-          "src": [
-            {
-              "n": "beck-aktuell",
-              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/wirtschaft/bundesrat-am-18-dezember-66-punkte-darunter-spritpreisbremse-und-steuergesetze/70676912"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Bundesrat gibt Spritpreisdeckel frei – zunächst auf vier Monate befristet",
-          "text": "Der Deckel soll Preisspitzen verhindern, der bisherige Tankrabatt läuft zum Jahresende aus. Das RWI erwartet laut Bericht eine deutlich geringere Wirkung als beim früheren Rabatt.",
-          "src": [
-            {
-              "n": "beck-aktuell",
-              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/wirtschaft/bundesrat-am-18-dezember-66-punkte-darunter-spritpreisbremse-und-steuergesetze/70676912"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Bundesrat: Pflegereform passiert, Wohngeld-Erhöhung zum Januar ausgesetzt",
-          "text": "Die erste Stufe der Pflegereform ist beschlossen; ab 2027 werden die Schwellen für neue Pflegegrade angehoben. Die Wohngeld-Reform wurde gebilligt, die geplante Erhöhung zum 1. Januar 2027 entfällt.",
-          "src": [
-            {
-              "n": "buerger-geld.org",
-              "u": "https://www.buerger-geld.org/news/wohnen/wohngeld-2027-bundesrat-stimmt-reform-zu-keine-erhoehung-im-januar"
-            },
-            {
-              "n": "buerger-geld.org",
-              "u": "https://www.buerger-geld.org/news/pflege/pflegereform-bundesrat-entscheidet-heute-ueber-pflegegeld-wohngeld-und-gdb/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Bundesrat: Zwölf Länder für ergebnisoffene Prüfung des Umgangs mit der AfD",
-          "text": "Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. Vorgesehen ist eine Bund-Länder-Arbeitsgruppe, kein formeller Verbotsantrag.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/afd-verbotsverfahren-cdu-ministerin-warnt-vor-historischen-assoziationen-zum-unrechtsregime-der-sed-diktatur-10714909"
-            },
-            {
-              "n": "Verbraucherschutzforum",
-              "u": "https://verbraucherschutzforum.berlin/2026-12-18/deutschland-am-18-dezember-2026-neue-speicherpflicht-fuer-internetdaten-beschlossen-bundesrat-laesst-pruefung-moeglicher-afd-verbotsverfahren-vorbereiten-455282/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
-          "text": "Union und SPD stimmten zu, AfD, Grüne und Linke lehnten ab. Auf der Tagesordnung der letzten Sitzungswoche standen außerdem Rentenanträge der Linken und das Bundesopferbeauftragtengesetz.",
-          "src": [
-            {
-              "n": "Verbraucherschutzforum",
-              "u": "https://verbraucherschutzforum.berlin/2026-12-18/deutschland-am-18-dezember-2026-neue-speicherpflicht-fuer-internetdaten-beschlossen-bundesrat-laesst-pruefung-moeglicher-afd-verbotsverfahren-vorbereiten-455282/"
-            },
-            {
-              "n": "Deutscher Bundestag",
-              "u": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-18",
-          "title": "Bundesrat billigt Stromsteuersenkung und EEG-Reform",
-          "text": "Ab 1. Januar 2027 sinkt die Stromsteuer für alle von 20,50 auf 1 Euro je MWh; ein Einpersonenhaushalt spart rund 34,50 Euro im Jahr. Auch die Zuckersteuer (ab 2028) und die EEG-Reform passierten die Länderkammer, die Länder kritisierten das EEG in einer Entschließung.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/afd-verbotsverfahren-cdu-ministerin-warnt-vor-historischen-assoziationen-zum-unrechtsregime-der-sed-diktatur-10714909"
-            },
-            {
-              "n": "Lomazoma",
-              "u": "https://lomazoma.com/von-der-pflegereform-bis-zur-zuckersteuer-was-der-bundesrat-sonst-noch-genehmigt-hat/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-18",
-          "title": "DAX schließt 1,15 % höher bei 25.464,88 Punkten – kleines Wochenplus",
-          "text": "Der Index knüpfte an die Vortageserholung an und lag zum Wochenschluss rund 0,4 % im Plus; Infineon führte die Gewinner mit gut 4 % an. Der MDax stieg 0,95 % auf 30.217,33 Punkte, der große Verfall am Terminmarkt belastete nicht.",
-          "src": [
-            {
-              "n": "finanzen.net (dpa-AFX)",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-16125457"
-            },
-            {
-              "n": "ARIVA (dpa-AFX)",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-knuepft-an-12246788"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "title": "Weihnachtsreisewelle rollt an: Staugefahr am Freitag und Samstag",
-          "text": "In mehreren Ländern beginnen die Ferien; die Bahn erwartet die meisten Fahrgäste am 22., 23. und 27. Dezember. Der Start verlief weitgehend ruhig, InfraGO pausiert die Bauarbeiten ab 19. Dezember weitgehend.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/panorama/weihnachten-verkehr-stau-ferien-100.html"
-            },
-            {
-              "n": "dagens.de",
-              "u": "https://dagens.de/deutschland/baustellenpause-ueber-weihnachten-bei-der-bahn-reisende-sollten-sich-trotzdem-auf-reiseverkehr-und-wetter-vorbereiten"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "title": "DWD: Mildes, nasses Wochenende mit stürmischen Böen im Westen",
-          "text": "Höchstwerte von 4 bis 12 Grad, gebietsweise Regen; Schnee gibt es nur in höheren Lagen. Weiße Weihnachten sind laut Prognose in den meisten Regionen unwahrscheinlich.",
-          "src": [
-            {
-              "n": "Stuttgarter Zeitung",
-              "u": "https://www.stuttgarter-zeitung.de/panorama/weisse-weihnachten-2026-dwd-gibt-erste-schneeprognose-ab-79865596.html"
-            },
-            {
-              "n": "DWD",
-              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/10-tage/10tage_node.html"
             }
           ]
         }
