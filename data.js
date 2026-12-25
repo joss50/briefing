@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-25T01:10:12+01:00",
+  "updated": "2026-12-25T19:00:56+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-24",
-      "title": "Heiligabend",
-      "note": "Regen, Sturmböen; Schnee nur in Höhenlagen",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-25",
@@ -85,6 +78,18 @@ window.BRIEFING_DATA = {
       "start": "2026-12-29T16:30:00+01:00",
       "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
       "note": "Zeit laut skispringen.com"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-29T20:15:00+01:00",
+      "title": "Darts-WM: 3. Runde, Abendsession",
+      "note": "Sport1; Nachmittagsession ab 13:30 Uhr"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-30T16:30:00+01:00",
+      "title": "Vierschanzentournee: Quali Garmisch-Partenkirchen",
+      "note": "Männer, live in der ARD"
     },
     {
       "country": "pa",
@@ -626,16 +631,16 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Heiligabend mit Unwetterwarnungen, Steinmeiers letzte Weihnachtsansprache, DAX-Pause nach Rally, Verkehr beruhigt sich",
+      "tagline": "Erster Weihnachtstag: Dauerregen-Warnstufe Rot im Alpenraum, Steinmeiers letzte Ansprache, Börse pausiert, Darts-WM läuft",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-24T19:05:00+01:00",
+      "updated": "2026-12-25T19:00:56+01:00",
       "lead": {
-        "title": "Ruhiger Heiligabend mit Unwetterwarnung – Steinmeier hält letzte Weihnachtsansprache",
-        "text": "Nach dem Reise-Höhepunkt vom Vortag blieben Straßen an Heiligabend weitgehend frei, dafür warnte der DWD vor Sturm, bis zu 140 Litern Regen und Neuschnee an den Alpen. Bundespräsident Steinmeier rief in seiner vorab verbreiteten letzten Weihnachtsansprache zu Dankbarkeit und Engagement auf. Die Börse ruhte nach fünf Gewinntagen in Folge; der Streit um die AfD-Prüfung bleibt für die Zeit nach den Feiertagen offen."
+        "title": "Stiller Feiertag mit Unwetterwarnung – Steinmeier spricht zum letzten Mal als Präsident",
+        "text": "Am ersten Weihnachtstag warnte der DWD im bayerischen Alpenraum in Stufe Rot vor ergiebigem Dauerregen, dazu gab es Sturmböen und bis zu einem Meter Neuschnee in den Hochlagen. Bundespräsident Steinmeier hält um 19:08 Uhr im ZDF seine letzte Weihnachtsansprache und wirbt für Dankbarkeit und Engagement für die Demokratie. Die Börsen ruhen bis Montag, die Bahn rechnet für Samstag und Sonntag mit der Rückreisewelle."
       },
       "stats": [
         {
@@ -646,15 +651,80 @@ window.BRIEFING_DATA = {
         {
           "label": "Windspitze Brocken (DWD-Warnung)",
           "value": "bis 115 km/h",
-          "detail": "Alpenrand: bis 140 l/m² Regen, Neuschnee oberhalb ~1.000 m"
+          "detail": "Alpen: Dauerregen Stufe Rot, bis 1 m Neuschnee ab ~1.500 m"
         },
         {
-          "label": "Temperaturen im Flachland",
-          "value": "7–12 °C",
-          "detail": "Regen statt weißer Weihnacht"
+          "label": "Bahn: Fernverkehr Rückreise",
+          "value": "ca. +5 %",
+          "detail": "Mehr Reisende als 2025; Spitzentage 26./27.12."
         }
       ],
       "items": [
+        {
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "DWD: Warnstufe Rot für Dauerregen im bayerischen Alpenraum",
+          "text": "Die Warnung vor ergiebigem Dauerregen gilt bis zum Morgen des zweiten Feiertags. In Bayern und Baden-Württemberg sind Sturmböen bis 75 km/h möglich, am Brocken bis 115 km/h.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101591020/wetter-zu-weihnachten-2026-in-deutschland-wetterdienst-warnt-amtlich.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Steinmeier: Letzte Weihnachtsansprache als Bundespräsident",
+          "text": "Das ZDF sendet die Ansprache um 19:08 Uhr, erstmals aus dem neuen Berliner Amtssitz. Steinmeier wirbt für Dankbarkeit als Gegenmittel zu Hass und würdigt Lehrkräfte, Polizei, Feuerwehr, Pflege und Ehrenamtliche.",
+          "src": [
+            {
+              "n": "Bundespräsident",
+              "u": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Erster Weihnachtstag: Börsen in Frankfurt geschlossen",
+          "text": "Nach dem Schlusskurs von 26.305,62 Punkten am 23. Dezember (+1,4 %) beginnt der Xetra-Handel erst am Montag, 28. Dezember, wieder. Letzter DAX-Handelstag des Jahres ist der 30. Dezember.",
+          "src": [
+            {
+              "n": "finanzen.at",
+              "u": "https://www.finanzen.at/nachrichten/aktien/boersenoeffnungszeiten-ueber-weihnachten-und-silvester-2026-wann-koennen-anleger-noch-handeln-1036851497"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Darts-WM in London: 3. Runde läuft ab 13:30 Uhr",
+          "text": "Die WM im Alexandra Palace läuft bis 3. Januar; die Bundesliga pausiert über die Feiertage. Belastbare Ergebnisse des Tages lagen bei Redaktionsschluss nicht vor.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/von-darts-bis-skispringen-was-wann-und-wo-laeuft,sportplan-zwischen-den-jahren-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Bahn und Straße: ruhiger Feiertag, Rückreisewelle ab Samstag",
+          "text": "Für den ersten Feiertag erwartet der ADAC geringe Verkehrsdichte, am 27. Dezember dagegen lange Staus. Die Bahn rechnet im Fernverkehr mit rund 5 % mehr Reisenden als 2025.",
+          "src": [
+            {
+              "n": "Radio Frankfurt",
+              "u": "https://radiofrankfurt.de/nach-weihnachten-droht-die-naechste-reisewelle-auch-fuer-bahn-und-flugreisende/"
+            }
+          ]
+        },
         {
           "cat": "soc",
           "date": "2026-12-24",
@@ -956,18 +1026,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Berlin: Islamistischer Gefährder vor Weihnachtsmärkten in Gewahrsam genommen",
-          "text": "Die Polizei nahm in der Nacht zum Samstag einen 23-jährigen Gefährder fest, der trotz Verbots Weihnachtsmärkte besucht haben soll. Er bleibt bis zu sieben Tage in Unterbindungsgewahrsam; sein Handy wird ausgewertet, ob ein Anschlag geplant war.",
-          "src": [
-            {
-              "n": "Tagesspiegel (dpa)",
-              "u": "https://www.tagesspiegel.de/politik/dpa-anschlag-geplant-terroranschlag-vor-zehn-jahren-gefahrder-festgenommen-16431255.html"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-12-20",
           "title": "Bundesliga: Freiburg schlägt Stuttgart spät mit 2:1 und ist Zweiter",
@@ -980,146 +1038,6 @@ window.BRIEFING_DATA = {
             {
               "n": "bundesliga.com",
               "u": "https://www.bundesliga.com/de/bundesliga/news/sport-club-freiburg-vfb-stuttgart-spieltag-14-spielbericht-highlights-40508"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Union, SPD und Grüne schlagen Ilse Aigner offiziell als Bundespräsidentin vor",
-          "text": "Die Parteispitzen haben die CSU-Politikerin und bayerische Landtagspräsidentin Ilse Aigner an Bundestagspräsidentin Klöckner gemeldet; die Bundesversammlung wählt am 30. Januar 2027. Die Linke nominiert die Anwältin Seda Basay-Yildiz.",
-          "src": [
-            {
-              "n": "Pfalz-Express",
-              "u": "https://www.pfalz-express.de/ilse-aigner-offiziell-als-bundespraesidentin-vorgeschlagen/"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/politik/ilse-aigner-offiziell-fuer-bundespraesidentenwahl-am-30-januar-nominiert/70686738"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz",
-          "text": "Andacht in der Gedächtniskirche und Gedenken am Mahnmal mit Bundespräsident Steinmeier und Berlins Regierendem Bürgermeister Wegner; die 13 Namen der Todesopfer werden verlesen, um 20:02 Uhr läuten 13 Glockenschläge.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://berlin.t-online.de/region/berlin/id_101584260/zehn-jahre-nach-dem-attentat-andacht-fuer-opfer-vom-breitscheidplatz.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/10-Jahre-Breitscheidplatz/!6239068/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-19",
-          "title": "Bundesbank hebt Prognose an: Aufschwung getragen von Infrastruktur, Verteidigung und Exporten",
-          "text": "Die Bundesbank erwartet für 2026 ein BIP-Wachstum von 1,0 % und für 2027 von rund 1,1 %. Eine Entspannung bei der Inflation sieht sie vorerst nicht (November: 2,6 %).",
-          "src": [
-            {
-              "n": "WirtschaftsWoche",
-              "u": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html"
-            },
-            {
-              "n": "wallstreet-online",
-              "u": "https://wallstreet-online.de/nachricht/21859932-deutsche-inflation-3-duestere-langfrist-prognose-bundesbank"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-19",
-          "title": "Skispringen Engelberg: Lindvik gewinnt, Raimund bester Deutscher",
-          "text": "Marius Lindvik siegte auf der Großschanze mit 329,5 Punkten vor Ren Nikaido und Kacper Tomasiak. Philipp Raimund landete im Mittelfeld (Rang 12–14, Quellen uneinig), Wellinger wurde 34., Geiger 37.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html"
-            },
-            {
-              "n": "derStandard",
-              "u": "https://www.derstandard.de/story/3000000355161/skispringen-tschofenig-in-engelberg-vierter-sieg-an-lindvik"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-19",
-          "title": "Biathlon IBU-Cup: Lucas Fratzscher gewinnt Massenstart in Obertilliach",
-          "text": "Der Oberhofer siegte nach 38:55,2 Minuten bei nur einem Schießfehler, sein erster IBU-Cup-Erfolg seit fünf Jahren. David Zobel wurde Neunter.",
-          "src": [
-            {
-              "n": "Sport1",
-              "u": "https://wp.sport1.de/news/wintersport/biathlon/2026/12/biathlon-fratzscher-gewinnt-massenstart-in-obertilliach"
-            },
-            {
-              "n": "sport.de",
-              "u": "https://www.sport.de/news/ne17552874/deutscher-biathlon-coup-im-ibu-cup/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-19",
-          "title": "Bundesliga, 14. Spieltag: Leverkusen schlägt Frankfurt 4:1, Mainz und Köln 2:2",
-          "text": "Weitere Ergebnisse vom Nachmittag: Elversberg – HSV 1:1. Das Abendspiel Leipzig – Dortmund (Leipzig führte zwischenzeitlich 1:0) war zum Redaktionsschluss noch nicht beendet.",
-          "src": [
-            {
-              "n": "hessenschau",
-              "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html"
-            },
-            {
-              "n": "kicker",
-              "u": "https://www.kicker.de/bundesliga/spieltag"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Tödlicher Unfall: ICE rammt bei Potsdam Auto am Bahnübergang und entgleist",
-          "text": "In der Nacht zum Samstag starben beide Autoinsassen am Bahnübergang bei Golm; der Triebkopf des ICE 655 (Bonn–Berlin) entgleiste. Die Strecke Potsdam–Werder ist gesperrt, die Ursache wird ermittelt.",
-          "src": [
-            {
-              "n": "Berliner Kurier",
-              "u": "https://www.berliner-kurier.de/article/ice-unfall-potsdam-werder-zwei-tote-brandenburg-10718319"
-            },
-            {
-              "n": "Ostdeutsche Allgemeine",
-              "u": "https://ostdeutscheallgemeine.com/article/ice-unfall-potsdam-werder-bahnstrecke-gesperrt-10718363"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Wetter: Sturmböen an den Küsten, an Heiligabend Regen statt Schnee",
-          "text": "Ein Atlantik-Tief bringt am Wochenende Böen bis 85 km/h an die Küsten. Weiße Weihnachten gibt es laut DWD nur in den höchsten Lagen, im Flachland meist Regen.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/sechs-tage-vor-heiligabend-der-dwd-beerdigt-den-traum-von-weissen-weihnachten-10716651"
-            },
-            {
-              "n": "Stuttgarter Zeitung",
-              "u": "https://www.stuttgarter-zeitung.de/panorama/weisse-weihnachten-2026-dwd-gibt-erste-schneeprognose-ab-79865596.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Bahn: Baustellenpause über Weihnachten beginnt",
-          "text": "Die InfraGO stellt ab heute die Bauarbeiten weitgehend ein. Reisende sollten sich dennoch auf volle Züge und Wetter einstellen.",
-          "src": [
-            {
-              "n": "dagens.de",
-              "u": "https://dagens.de/deutschland/baustellenpause-ueber-weihnachten-bei-der-bahn-reisende-sollten-sich-trotzdem-auf-reiseverkehr-und-wetter-vorbereiten"
             }
           ]
         }
