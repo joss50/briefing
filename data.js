@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-24T19:05:00+01:00",
+  "updated": "2026-12-25T01:10:12+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-24",
-      "title": "Blaue Alarmstufe im Gesundheitswesen",
-      "note": "Auch 25. und 31.12. sowie 1.1.; Hitzewarnung bis 24.12.",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-24",
@@ -22,6 +15,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-25",
       "title": "Neue Spritpreise: Diesel −9 Cent",
       "note": "Gelten bis 8.1.2027",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-25",
+      "title": "Navidad: gesetzlicher Feiertag",
+      "note": "Verbot für überbreite Ladungen gilt bis 28.12.",
       "allDay": true
     },
     {
@@ -108,6 +108,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "pa",
+      "start": "2026-12-31",
+      "title": "„Las Doce“: Jahreswechsel an der Cinta Costera",
+      "note": "Veranstaltung der Stadtverwaltung",
+      "allDay": true
+    },
+    {
       "country": "de",
       "start": "2026-12-31",
       "title": "Silvester",
@@ -155,97 +162,58 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Kanal hält 34 Transits für 2027, Sprit wird billiger, Springfluten und Hitze zu Nochebuena",
+      "tagline": "Mulino schickt fünf Gesetze zurück, heiße Nochebuena, Diesel wird billiger, Kanal-Tiefgang sinkt am 27.12.",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-23T19:10:10-05:00",
+      "updated": "2026-12-24T19:10:12-05:00",
       "lead": {
-        "title": "Kanal plant 2027 trotz Dürre mit 34 Transits – Spritpreise sinken zu Weihnachten",
-        "text": "Die Kanalbehörde rechnet für 2027 weiter mit rund 34 Transits täglich, obwohl der Tiefgang ab 27. Dezember nach dem trockensten November seit 1950 auf 49 Fuß sinkt. Zugleich fallen die Spritpreise ab 25. Dezember, Diesel um 9 Cent pro Liter. Springfluten und Hitzewarnung begleiteten den Vorabend von Nochebuena."
+        "title": "Mulino schickt fünf Gesetzentwürfe zurück – heiße, ruhige Nochebuena",
+        "text": "Am Heiligabend gab der Präsident fünf Vorhaben unsigniert an die Asamblea zurück, darunter Karnevalshilfe und Schulkantinen, und unterzeichnete zugleich drei andere Gesetze. Die Behörden schlossen mittags, bei Hitze mit gefühlt bis zu 42 °C blieb der Verkehr Richtung Landesinneres flüssig. Offen bleibt die Dieselsubvention, für die die Asamblea bis 1. Januar Mittel umschichten muss."
       },
       "stats": [
         {
-          "label": "Geplante Kanal-Transits 2027",
-          "value": "34 pro Tag",
-          "detail": "Kapazität 36; Tiefgang ab 27.12. nur 49 Fuß"
+          "label": "Zurückgegebene Gesetzentwürfe",
+          "value": "5",
+          "detail": "Karneval, Schulkantinen, Physiotherapie u. a."
         },
         {
-          "label": "Diesel ab 25.12.",
-          "value": "1,086 B/. je Liter",
-          "detail": "−9 Cent, gültig bis 8.1.2027"
+          "label": "Hitze Nochebuena",
+          "value": "bis 36 °C",
+          "detail": "Gefühlt bis 42 °C; UV extrem"
         },
         {
-          "label": "Höchste Springflut",
-          "value": "5,24 m",
-          "detail": "Pazifik, Warnung bis 26.12."
+          "label": "Warenkorb Minisuper",
+          "value": "368,20 US-$",
+          "detail": "Supermarkt 313,20 US-$; +7,73 seit 30.11."
         }
       ],
       "items": [
         {
-          "cat": "eco",
-          "date": "2026-12-23",
+          "cat": "pol",
+          "date": "2026-12-24",
           "today": true,
-          "title": "Kanal will 2027 weiter rund 34 Transits pro Tag halten",
-          "text": "Die ACP erwartet laut EFE, dass Container- und Energietransporte das Geschäft 2027 tragen; angestrebt sind 34 tägliche Transits bei 36 nachhaltiger Kapazität. Ab 27. Dezember sinkt der Tiefgang der Neopanamax-Schiffe auf 49 Fuß – November war der trockenste seit 1950.",
-          "src": [
-            {
-              "n": "Infobae/EFE",
-              "u": "https://www.infobae.com/america/agencias/2026/12/23/el-canal-de-panama-preve-que-manufactura-y-energeticos-sigan-impulsando-su-negocio-en-2027/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-23",
-          "today": true,
-          "title": "Spritpreise sinken ab 25. Dezember – Diesel um 9 Cent",
-          "text": "Laut Preislisten fällt Diesel (Panamá/Colón) auf 1,086 B/. pro Liter, Benzin 95 auf 1,123 und 91 auf 1,009. Die Preise gelten bis 8. Januar 2027.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://prensa.com/economia/bajan-los-precios-de-la-gasolina-y-el-diesel-en-panama-desde-navidad-estas-son-las-nuevas-tarifas"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-23",
-          "today": true,
-          "title": "Sammelklage gegen sechs Banken wegen Yappy zugelassen",
-          "text": "Ein Gericht hat eine Sammelanzeige wegen mutmaßlicher monopolistischer Praktiken von sechs Banken zugelassen.",
-          "src": [
-            {
-              "n": "Infobae Panamá",
-              "u": "https://www.infobae.com/panama/2026/12/23/juzgado-admite-denuncia-colectiva-por-supuestas-practicas-monopolisticas-de-seis-bancos-que-operan-en-la-plaza-panamena/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-23",
-          "today": true,
-          "title": "Springfluten bis 5,24 m an der Pazifikküste über Weihnachten",
-          "text": "Wegen des Mondeinflusses gilt an der Pazifikküste bis 26. Dezember ein Warnhinweis für hohe Gezeiten; an der Karibikküste warnt Sinaproc bis 27. Dezember vor Wind und Seegang.",
-          "src": [
-            {
-              "n": "Infobae Panamá",
-              "u": "https://infobae.com/panama/2026/12/23/la-influencia-de-la-luna-provocara-mareas-de-hasta-524-metros-en-el-litoral-pacifico-de-panama-durante-navidad"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-23",
-          "today": true,
-          "title": "Behörden schließen am 24. Dezember mittags",
-          "text": "Laut Dekret enden die Dienststunden öffentlicher Ämter um 12 Uhr; Krankenhäuser, Sinaproc, Metro und Massentransport arbeiten weiter.",
+          "title": "Mulino gibt fünf Gesetzentwürfe unsigniert an die Asamblea zurück",
+          "text": "Der Präsident hält die Vorhaben für verfassungswidrig und unzweckmäßig, darunter Staatshilfe für Karnevalsjuntas, Schulkantinen und -uniformen sowie die Physiotherapie-Reform. Beim Karneval stören zudem Haushaltsregeln, die Contraloría hatte Einwände.",
           "src": [
             {
               "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/el-24-diciembre-es-dia-libre-panama-esto-establece-el-decreto-del-gobierno-n6102070"
+              "u": "https://www.telemetro.com/nacionales/presidente-mulino-devuelve-cinco-proyectos-ley-sancionar-la-asamblea-nacional-cuales-son-n6102314"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Mulino unterzeichnet Gesetze 570, 571 und 572",
+          "text": "Die Gesetze betreffen Sozialschutz, Migrationsregeln für Sportprofis und die politisch-administrative Gliederung der zentralen Provinzen.",
+          "src": [
+            {
+              "n": "ECO TV",
+              "u": "https://www.ecotvpanama.com/politica/mulino-devuelve-sancionar-cinco-proyectos-ley-la-asamblea-nacional-inexequibles-e-inconvenientes-n6102327"
             }
           ]
         },
@@ -278,74 +246,6 @@ window.BRIEFING_DATA = {
             {
               "n": "TVN",
               "u": "https://www.tvn-2.com/nacionales/transportistas-advierten-aumentar-fletes-si-no-aprueba-subsidio-diesel_1_2276418.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "Tocumen erwartet über 425.000 Passagiere an den Feiertagen",
-          "text": "Der 22. Dezember gilt mit rund 16.111 Ankünften und Abflügen als verkehrsreichster Tag der Festtagsperiode.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/aeropuerto-de-tocumen-en-panama-preve-movilizar-mas-de-425000-pasajeros-durante-las-fiestas-de-fin-de-ano/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "Amazon Web Services will 2027 Präsenz in Panamá aufbauen",
-          "text": "Laut AIG-Chef Adolfo Fábrega ist der Start für März 2027 geplant, Standort, Investitionssumme und Jobs sind offen. Verknüpft ist das Vorhaben mit einer staatlichen Cloud unter Cable & Wireless; La Estrella nennt dagegen noch kein festes Startdatum.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/amazon-web-services-abrira-operaciones-en-panama/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/economia/amazon-web-services-abrira-oficinas-en-panama-en-2027-EI28138084"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "title": "Sechs Festnahmen nach Mord an zwei US-Amerikanerinnen in Chiriquí",
-          "text": "Die Verdächtigen, alle Panamaer, wurden wegen der Tat vom 14. November auf einer Finca in Bugaba gefasst. Die Regierung hatte danach die Operation „Bugaba Segura“ mit über 200 Einsatzkräften gestartet.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/capturan-a-seis-sospechosos-por-el-asesinato-de-dos-estadounidenses-en-una-finca-en-panama/"
-            },
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "title": "Blaue Alarmstufe im Gesundheitswesen für Weihnachten und Neujahr",
-          "text": "Das Minsa aktiviert sie am 24., 25. und 31. Dezember sowie am 1. Januar 2027 landesweit, um Notfälle abzufangen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/panama-activa-su-sistema-de-salud-publica-para-afrontar-emergencias-durante-la-navidad-y-el-ano-nuevo/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "title": "Heiße Heiligabend-Nacht: gefühlte bis zu 42 °C",
-          "text": "Der Zivilschutz warnt bis zur Nacht des 24. Dezember vor Hitze an der Pazifikseite und im Großraum der Hauptstadt.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/panama-tendra-una-nochebuena-calurosa-con-sensaciones-termicas-de-hasta-42-grados/"
             }
           ]
         },
@@ -394,6 +294,114 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "pol",
+          "date": "2026-12-20",
+          "title": "Panamá gedenkt der US-Invasion vor 37 Jahren",
+          "text": "Mit einem Akt auf dem Friedhof Jardín de Paz wurde der Opfer vom 20. Dezember 1989 gedacht. Erzbischof José Domingo Ulloa rief zu Aufklärung und Versöhnung auf; eine endgültige Opferzahl gibt es weiterhin nicht.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/panama-conmemora-37-anos-la-invasion-estados-unidos-este-20-diciembre-n6101926"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/20/a-37-anos-de-la-invasion-de-estados-unidos-a-panama-el-20-de-diciembre-de-1989-aun-se-desconoce-la-cantidad-exacta-de-victimas/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-19",
+          "title": "Mulino nennt Kritik nach vier Naviferia-Toten „Politiquería“",
+          "text": "Der Präsident stellte sich hinter IMA-Direktor Nilo Murillo und sagte, die Vorfälle seien niemandes Schuld. Er räumte aber ein, dass das Verkaufsmodell aus den 1960er-Jahren überholt sei und die Ausgabe neu gedacht werden müsse.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/mulino-califica-de-politiqueria-las-criticas-por-las-muertes-en-las-naviferias/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/presidente-mulino-lamenta-fallecimientos-naviferias-y-anuncia-que-se-replanteara-la-entrega-n6101826"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-24",
+          "title": "Warenkorb in Minisupermärkten steigt auf 368,20 US-$",
+          "text": "In der ersten Dezemberhälfte verteuerte sich der Korb vor allem durch Hähnchen und Reis um 7,73 US-$; im Supermarkt kostet er 313,20 US-$.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/canasta-basica-sube-siete-dolares-minisuper-abarroteria-primera-quincena-diciembre_1_2276636.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "title": "Kanal will 2027 weiter rund 34 Transits pro Tag halten",
+          "text": "Die ACP erwartet laut EFE, dass Container- und Energietransporte das Geschäft 2027 tragen; angestrebt sind 34 tägliche Transits bei 36 nachhaltiger Kapazität. Ab 27. Dezember sinkt der Tiefgang der Neopanamax-Schiffe auf 49 Fuß – November war der trockenste seit 1950.",
+          "src": [
+            {
+              "n": "Infobae/EFE",
+              "u": "https://www.infobae.com/america/agencias/2026/12/23/el-canal-de-panama-preve-que-manufactura-y-energeticos-sigan-impulsando-su-negocio-en-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "title": "Spritpreise sinken ab 25. Dezember – Diesel um 9 Cent",
+          "text": "Laut Preislisten fällt Diesel (Panamá/Colón) auf 1,086 B/. pro Liter, Benzin 95 auf 1,123 und 91 auf 1,009. Die Preise gelten bis 8. Januar 2027.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://prensa.com/economia/bajan-los-precios-de-la-gasolina-y-el-diesel-en-panama-desde-navidad-estas-son-las-nuevas-tarifas"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "title": "Sammelklage gegen sechs Banken wegen Yappy zugelassen",
+          "text": "Ein Gericht hat eine Sammelanzeige wegen mutmaßlicher monopolistischer Praktiken von sechs Banken zugelassen.",
+          "src": [
+            {
+              "n": "Infobae Panamá",
+              "u": "https://www.infobae.com/panama/2026/12/23/juzgado-admite-denuncia-colectiva-por-supuestas-practicas-monopolisticas-de-seis-bancos-que-operan-en-la-plaza-panamena/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
+          "title": "Tocumen erwartet über 425.000 Passagiere an den Feiertagen",
+          "text": "Der 22. Dezember gilt mit rund 16.111 Ankünften und Abflügen als verkehrsreichster Tag der Festtagsperiode.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/aeropuerto-de-tocumen-en-panama-preve-movilizar-mas-de-425000-pasajeros-durante-las-fiestas-de-fin-de-ano/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-22",
+          "title": "Amazon Web Services will 2027 Präsenz in Panamá aufbauen",
+          "text": "Laut AIG-Chef Adolfo Fábrega ist der Start für März 2027 geplant, Standort, Investitionssumme und Jobs sind offen. Verknüpft ist das Vorhaben mit einer staatlichen Cloud unter Cable & Wireless; La Estrella nennt dagegen noch kein festes Startdatum.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/amazon-web-services-abrira-operaciones-en-panama/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/economia/amazon-web-services-abrira-oficinas-en-panama-en-2027-EI28138084"
+            }
+          ]
+        },
+        {
           "cat": "eco",
           "date": "2026-12-21",
           "title": "Kupfermine: Regierungskommission führt Dialog in Guásimo",
@@ -406,18 +414,129 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "spo",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Panamas Fußballexporte: 173 Profis im Ausland, Rang 6 von 41",
+          "text": "Der „Caldo Deportivo“ von Metro Libre verweist auf eine Studie zu Panamas Spielern im Ausland; das Land liegt unter 41 Exportnationen auf Platz 6.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-24-de-diciembre-de-2026-BO28151365"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-19",
+          "title": "Sportjahr 2026: Didier Rodríguez gewinnt Gold über 3.000 m Hindernis",
+          "text": "Infobae zieht Bilanz eines „historischen“ Sportjahres mit Blick auf Los Angeles 2028. Der Läufer holte bei den Südamerikaspielen Gold über 3.000 m Hindernis.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/19/panama-tuvo-un-2026-historico-con-la-mira-puesta-en-los-angeles-2028/"
+            }
+          ]
+        },
+        {
           "cat": "soc",
-          "date": "2026-12-21",
-          "title": "Hitzewarnung: gefühlte 42 °C bis 24. Dezember",
-          "text": "Sinaproc und IMHPA verlängerten die Warnung wegen hoher gefühlter Temperatur und extremer UV-Strahlung; das Gesundheitsministerium rät, Menschenmengen zu meiden.",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Nochebuena: Hitze, kaum Regen, extreme UV-Strahlung",
+          "text": "IMHPA erwartet bis zu 36 °C und sehr hohe bis extreme UV-Werte; Sinaproc hielt die Hitzewarnung (gefühlt bis 42 °C) bis 20 Uhr aufrecht.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/clima-panama-calor-radiacion-ultravioleta-pocas-lluvias-pronostico-del-clima-hoy-24-de-diciembre-de-2026_1_2276779.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-24",
+          "today": true,
+          "title": "Verkehr Richtung Landesinneres fließt, keine Spurumkehr nötig",
+          "text": "Laut Polizei war bis Mittag auf der Panamericana keine Umkehr der Fahrspuren nötig; Einsatzkräfte der Verkehrspolizei sind im Weihnachtseinsatz.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/sin-inversion-de-carriles-asi-se-encuentra-el-trafico-hacia-el-interior-este-24-de-diciembre-NN28168511"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-24",
+          "title": "Minsa startet Plan 2026–2030 gegen Salz und Transfette",
+          "text": "Mit Unterstützung von OPS und INCAP soll der Natriumkonsum sinken und industrielle Transfette sollen verschwinden; Grundlage ist das neue Gesetz 564.",
+          "src": [
+            {
+              "n": "PAHO/OPS",
+              "u": "https://www.paho.org/es/noticias/23-12-2026-panama-lanza-plan-accion-2026-2030-para-reducir-sodio-eliminar-grasas-trans"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-24",
+          "title": "Mides findet Sozialhilfe-Empfänger mit Taxi- und Buskonzessionen",
+          "text": "Beim ersten Datenabgleich mit der ATTT tauchten Begünstigte mit Konzessionen und bis zu vier Fahrzeugen auf; Zahlen nannte das Ministerium nicht.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/sociedad/mides-detecta-beneficiarios-de-subsidios-y-ayudas-sociales-con-cupos-de-transporte-y-hasta-cuatro-vehiculos/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "title": "Springfluten bis 5,24 m an der Pazifikküste über Weihnachten",
+          "text": "Wegen des Mondeinflusses gilt an der Pazifikküste bis 26. Dezember ein Warnhinweis für hohe Gezeiten; an der Karibikküste warnt Sinaproc bis 27. Dezember vor Wind und Seegang.",
+          "src": [
+            {
+              "n": "Infobae Panamá",
+              "u": "https://infobae.com/panama/2026/12/23/la-influencia-de-la-luna-provocara-mareas-de-hasta-524-metros-en-el-litoral-pacifico-de-panama-durante-navidad"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-23",
+          "title": "Behörden schließen am 24. Dezember mittags",
+          "text": "Laut Dekret enden die Dienststunden öffentlicher Ämter um 12 Uhr; Krankenhäuser, Sinaproc, Metro und Massentransport arbeiten weiter.",
           "src": [
             {
               "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-extiende-aviso-vigilancia-sensacion-termica-42-c-panama-el-24-diciembre-n6102016"
+              "u": "https://www.telemetro.com/nacionales/el-24-diciembre-es-dia-libre-panama-esto-establece-el-decreto-del-gobierno-n6102070"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "title": "Sechs Festnahmen nach Mord an zwei US-Amerikanerinnen in Chiriquí",
+          "text": "Die Verdächtigen, alle Panamaer, wurden wegen der Tat vom 14. November auf einer Finca in Bugaba gefasst. Die Regierung hatte danach die Operation „Bugaba Segura“ mit über 200 Einsatzkräften gestartet.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/capturan-a-seis-sospechosos-por-el-asesinato-de-dos-estadounidenses-en-una-finca-en-panama/"
             },
             {
               "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/21/panamas-ministry-of-health-warns-about-the-risks-of-heat-in-panama-and-recommends-avoiding-crowds/"
+              "u": "https://newsroompanama.com/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-22",
+          "title": "Blaue Alarmstufe im Gesundheitswesen für Weihnachten und Neujahr",
+          "text": "Das Minsa aktiviert sie am 24., 25. und 31. Dezember sowie am 1. Januar 2027 landesweit, um Notfälle abzufangen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/22/panama-activa-su-sistema-de-salud-publica-para-afrontar-emergencias-durante-la-navidad-y-el-ano-nuevo/"
             }
           ]
         },
@@ -462,142 +581,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-20",
-          "title": "Panamá gedenkt der US-Invasion vor 37 Jahren",
-          "text": "Mit einem Akt auf dem Friedhof Jardín de Paz wurde der Opfer vom 20. Dezember 1989 gedacht. Erzbischof José Domingo Ulloa rief zu Aufklärung und Versöhnung auf; eine endgültige Opferzahl gibt es weiterhin nicht.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/panama-conmemora-37-anos-la-invasion-estados-unidos-este-20-diciembre-n6101926"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/20/a-37-anos-de-la-invasion-de-estados-unidos-a-panama-el-20-de-diciembre-de-1989-aun-se-desconoce-la-cantidad-exacta-de-victimas/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-20",
-          "title": "Kommission 20. Dezember: 239 Invasionsopfer identifiziert, Mandat endet im Januar",
-          "text": "Laut Destino Panamá sind 239 Tote zweifelsfrei identifiziert, rund 205 Fälle noch offen. Das Mandat der Kommission läuft am 20. Januar 2027 aus, wenn die Regierung es nicht verlängert.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/comision-20-de-diciembre-registra-239-muertes-de-la-invasion-plenamente-identificadas/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Mulino nennt Kritik nach vier Naviferia-Toten „Politiquería“",
-          "text": "Der Präsident stellte sich hinter IMA-Direktor Nilo Murillo und sagte, die Vorfälle seien niemandes Schuld. Er räumte aber ein, dass das Verkaufsmodell aus den 1960er-Jahren überholt sei und die Ausgabe neu gedacht werden müsse.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/politica/mulino-califica-de-politiqueria-las-criticas-por-las-muertes-en-las-naviferias/"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-lamenta-fallecimientos-naviferias-y-anuncia-que-se-replanteara-la-entrega-n6101826"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Parlatino-Vollversammlung tagte in Panamá",
-          "text": "Die Woche im Parlament stand im Zeichen der XL. ordentlichen Versammlung des Lateinamerikanischen Parlaments (Parlatino), die in Panamá stattfand.",
-          "src": [
-            {
-              "n": "Prensa Latina",
-              "u": "https://www.prensa-latina.cu/2026/12/19/paz-e-integracion-marcan-semana-parlamentaria-en-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-18",
-          "title": "Mulino: Dieselsubvention in Gefahr, wenn die Asamblea die Mittelumschichtung blockiert",
-          "text": "Ohne Genehmigung der Umschichtung könnte die Subvention ab 1. Januar wackeln. Die Haushaltskommission tagte mangels Quorums nicht; ein Termin am 23. Dezember ist vorgemerkt.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/subsidio-al-diesel-en-riesgo-mulino-pide-a-la-asamblea-aprobar-el-traslado-de-partida-FC28081657"
-            },
-            {
-              "n": "El Siglo",
-              "u": "https://elsiglo.com.pa/panama/nacionales/mulino-alerta-que-subsidio-al-diesel-podria-peligrar-desde-el-1-de-enero-BC28082223"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Mulino bestätigt neues Krankenhaus in San Félix und Kabinett in Tolé",
-          "text": "Laut Destino Panamá ist ein neues Krankenhaus in San Félix genehmigt. Eine erweiterte Kabinettssitzung in Tolé kündigte der Präsident für Ende Januar 2027 an.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-18",
-          "title": "500 Mio. US-$ Kanalüberschüsse sollen Erdbebenschäden an Wohnungen decken",
-          "text": "Laut Mulino muss die Regierung im Januar einen Nachtragskredit in der Asamblea beantragen, um Kanalüberschüsse für vom Beben vom 9. Oktober betroffene Häuser zu nutzen.",
-          "src": [
-            {
-              "n": "El Siglo",
-              "u": "https://elsiglo.com.pa/panama/nacionales/mulino-alerta-que-subsidio-al-diesel-podria-peligrar-desde-el-1-de-enero-BC28082223"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-18",
-          "title": "AbonoPaTi: 3.000 US-$ Zuschuss für Anzahlung bei Neubauwohnungen",
-          "text": "Das Programm gewährt einen nicht rückzahlbaren Zuschuss von 3.000 US-$ für die Anzahlung beim Kauf neuer Wohnungen bis 80.000 US-$.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-18-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-19",
-          "title": "Sportjahr 2026: Didier Rodríguez gewinnt Gold über 3.000 m Hindernis",
-          "text": "Infobae zieht Bilanz eines „historischen“ Sportjahres mit Blick auf Los Angeles 2028. Der Läufer holte bei den Südamerikaspielen Gold über 3.000 m Hindernis.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/america/agencias/2026/12/19/panama-tuvo-un-2026-historico-con-la-mira-puesta-en-los-angeles-2028/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-18",
-          "title": "U10-Panamericano: Panamá gewinnt Bronze mit 5:4 gegen Mexiko",
-          "text": "Nach dem Halbfinal-Aus (2:3 gegen die Dominikanische Republik) sicherte sich der Gastgeber in La Chorrera Platz drei. Den Titel holte Venezuela mit 5:2 gegen die Dominikanische Republik.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/deportes/panama-conquista-el-bronce-en-el-panamericano-de-beisbol-u10/"
-            },
-            {
-              "n": "Panamá América",
-              "u": "https://www.panamaamerica.com.pa/deportes/panama-vence-mexico-y-gana-la-medalla-de-bronce-en-el-panamericano-u10-de-beisbol-1283597"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-20",
           "title": "Teletón 20-30 übertrifft Spendenziel",
@@ -634,18 +617,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-18",
-          "title": "Dengue: 1.500 Fälle, Schwerpunkt Panamá Este",
-          "text": "Das Minsa meldet 1.500 Fälle, davon 25 aktiv in Panamá Este; Pacora und Unión de Azuero sind am stärksten betroffen.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/minsa-reporta-1500-casos-dengue-panama-este-pacora-y-union-azuero-las-areas-mas-afectadas-n6101818"
             }
           ]
         }
