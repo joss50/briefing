@@ -1,27 +1,20 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-26T01:10:10+01:00",
+  "updated": "2026-12-26T19:05:00+01:00",
   "agenda": [
     {
-      "country": "de",
-      "start": "2026-12-25",
-      "title": "Erster Weihnachtstag",
-      "note": "Gesetzlicher Feiertag; Steinmeiers Ansprache 19:08 Uhr im ZDF",
+      "country": "pa",
+      "start": "2026-12-26",
+      "title": "Sinaproc: Warnung vor hohen Gezeiten endet",
+      "note": "Pazifikküste, bis 23:59 Uhr; Karibik-Warnung bis 27.12.",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2026-12-26",
       "title": "Zweiter Weihnachtstag",
-      "note": "Örtlich bis 14 Grad; ADAC erwartet wieder volle Straßen",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-26",
-      "title": "Sinaproc: Warnung vor hohen Gezeiten endet",
-      "note": "Pazifikküste, bis 23:59 Uhr; Karibik-Warnung bis 27.12.",
+      "note": "Gesetzlicher Feiertag; mild und windig",
       "allDay": true
     },
     {
@@ -39,6 +32,12 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2026-12-27T20:15:00+01:00",
+      "title": "Darts-WM: Schindler – Ratajski (Runde 3)",
+      "note": "Alexandra Palace London"
+    },
+    {
       "country": "pa",
       "start": "2026-12-28",
       "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
@@ -48,16 +47,21 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2026-12-28",
-      "title": "Vierschanzentournee startet in Oberstdorf",
-      "note": "Frauen-Premiere; Männer-Qualifikation 17:45 Uhr",
+      "title": "Xetra: DAX-Handel startet wieder",
+      "note": "Nach der Weihnachtspause",
       "allDay": true
     },
     {
       "country": "de",
-      "start": "2026-12-28",
-      "title": "Xetra: DAX-Handel startet wieder",
-      "note": "Nach der Weihnachtspause",
-      "allDay": true
+      "start": "2026-12-28T13:45:00+01:00",
+      "title": "Darts-WM: Springer – Soutar (Runde 3)",
+      "note": "Alexandra Palace London"
+    },
+    {
+      "country": "de",
+      "start": "2026-12-28T17:45:00+01:00",
+      "title": "Vierschanzentournee startet: Männer-Qualifikation Oberstdorf",
+      "note": "Frauen-Premiere: Quali 13:30, Wettkampf 15:15 Uhr"
     },
     {
       "country": "pa",
@@ -672,35 +676,120 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Erster Weihnachtstag: Dauerregen-Warnstufe Rot im Alpenraum, Steinmeiers letzte Ansprache, Börse pausiert, Darts-WM läuft",
+      "tagline": "Zweiter Weihnachtstag: mild und windig, Rückreisewelle, Börse pausiert, Darts-WM vor Runde drei",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-25T19:00:56+01:00",
+      "updated": "2026-12-26T19:05:00+01:00",
       "lead": {
-        "title": "Stiller Feiertag mit Unwetterwarnung – Steinmeier spricht zum letzten Mal als Präsident",
-        "text": "Am ersten Weihnachtstag warnte der DWD im bayerischen Alpenraum in Stufe Rot vor ergiebigem Dauerregen, dazu gab es Sturmböen und bis zu einem Meter Neuschnee in den Hochlagen. Bundespräsident Steinmeier hält um 19:08 Uhr im ZDF seine letzte Weihnachtsansprache und wirbt für Dankbarkeit und Engagement für die Demokratie. Die Börsen ruhen bis Montag, die Bahn rechnet für Samstag und Sonntag mit der Rückreisewelle."
+        "title": "Zweiter Weihnachtstag: mild, windig und die große Rückreise",
+        "text": "Der zweite Feiertag blieb in Deutschland mild (laut ZDFheute 8 bis 14 Grad), an der Nordsee frischte der Wind auf, Schnee gab es nur in den Hochlagen. Der ADAC erwartete auf A1, A3, A7 und A8 wieder volle Straßen, die Bahn meldete rund 5 % mehr Fernverkehrsreisende als 2025. In einer Therme in Bad Saarow (Brandenburg) wurde ein Mann durch Schüsse schwer verletzt; die Täter sind laut Bericht flüchtig. Die Börse ruht bis Montag."
       },
       "stats": [
         {
           "label": "DAX-Schluss (letzter Handelstag, 23.12.)",
           "value": "26.305,62",
-          "detail": "+1,41 %; Handel erst wieder am 28.12."
+          "detail": "Wochenplus KW 52: +3,30 %; Xetra öffnet erst am 28.12."
         },
         {
-          "label": "Windspitze Brocken (DWD-Warnung)",
-          "value": "bis 115 km/h",
-          "detail": "Alpen: Dauerregen Stufe Rot, bis 1 m Neuschnee ab ~1.500 m"
+          "label": "Wetter zweiter Weihnachtstag",
+          "value": "8–14 °C",
+          "detail": "Mild und windig; Neuschnee nur im Hochschwarzwald und in den Alpen"
         },
         {
-          "label": "Bahn: Fernverkehr Rückreise",
+          "label": "Bahn: Fernverkehr rund um Weihnachten",
           "value": "ca. +5 %",
-          "detail": "Mehr Reisende als 2025; Spitzentage 26./27.12."
+          "detail": "Mehr Reisende als 2025; ADAC warnt vor Staus am 2. Feiertag und Sonntag"
         }
       ],
       "items": [
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Zweiter Weihnachtstag: mild, windig, Neuschnee nur in Hochlagen",
+          "text": "Bei 8 bis 14 Grad blieb es zunächst mild, an der Nordsee frischte ab Mittag der Wind auf. In der Nacht zum Sonntag fallen im Hochschwarzwald und in den Alpen einige Zentimeter Neuschnee.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://zdfheute.de/wissen/wetter-weihnachten-2026-mild-regen-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Rückreiseverkehr: ADAC und Bahn erwarten volle Straßen und Züge",
+          "text": "Der ADAC nannte A1, A3, A7, A8 sowie die Ringe um Köln, Berlin und München als staugefährdet. Die Bahn rechnet rund um Weihnachten mit etwa 5 % mehr Fernverkehrsreisenden als 2025.",
+          "src": [
+            {
+              "n": "hessenschau",
+              "u": "https://www.hessenschau.de/panorama/verkehr-vor-weihnachten-bahn-erwartet-volle-zuege-adac-warnt-vor-staus-v1,reiseverkehr-100.html"
+            },
+            {
+              "n": "daswetter.com",
+              "u": "https://www.daswetter.com/nachrichten/freizeit/weihnachtsverkehr-nach-dem-fest-drohen-erneut-lange-staus-und-uberfullte-zuge.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Schüsse in Therme in Bad Saarow – Mann schwer verletzt",
+          "text": "In einer Therme im brandenburgischen Bad Saarow wurde ein Mann durch Schüsse schwer verletzt. Die Täter sind laut Meldung noch auf der Flucht; zudem gab es Wartechaos am Düsseldorfer Flughafen.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten (Euronews)",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-110025921.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Frankfurter Börse am zweiten Feiertag geschlossen – DAX-Wochenplus 3,3 %",
+          "text": "Es gab keinen Handel; Xetra öffnet am 28. Dezember, am Silvestertag schließt der Handel um 14 Uhr. Für die Kalenderwoche 52 steht ein DAX-Plus von 3,30 % zu Buche.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-analyse-der-woche-26-12-2026"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "DGB: Bundesregierung schützt EU-Binnenmarkt zu wenig",
+          "text": "DGB-Chefin Fahimi wirft der Regierung Merz im Streit um den EU-Haushalt einen falschen Kurs vor und fordert mehr Schutz des Binnenmarkts.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-060043981.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-24",
+          "title": "Darts-WM: Schindler, Springer und Hopp in Runde drei",
+          "text": "Martin Schindler schlug Karel Sedlacek 3:0, Niko Springer gewann 3:1 gegen Ryuta Arihara; auch Max Hopp erreichte Runde drei. Gabriel Clemens schied gegen Beau Greaves (2:3) aus.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html"
+            },
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-martin-schindler-stuermt-mit-spektakel-in-runde-drei"
+            }
+          ]
+        },
         {
           "cat": "soc",
           "date": "2026-12-25",
@@ -979,22 +1068,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-20",
-          "title": "Handball-EM: DHB-Frauen verlieren Finale gegen Frankreich 18:28",
-          "text": "Nach acht Siegen in Folge unterlag das Team im Endspiel von Kattowitz deutlich (Halbzeit 6:14) und gewann Silber – das erste EM-Finale einer deutschen Frauenauswahl seit 32 Jahren.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html"
-            },
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/sport/mehr-sport/handball/handball-em/id_101583214/frauen-handball-em-titeltraum-geplatzt-deutschland-verliert-finale.html"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-21",
           "title": "DAX springt um 1,26 % auf 25.786,97 Punkte – Weihnachtsrally läuft",
@@ -1047,38 +1120,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Abendzeitung München",
               "u": "https://www.abendzeitung-muenchen.de/bayern/koennen-wir-uns-auf-weisse-weihnachten-freuen-wetter-experte-gibt-update-art-1180956"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-20",
-          "title": "Bundesliga-Winterpause: Leverkusen führt vor Freiburg und Dortmund",
-          "text": "Nach dem 14. Spieltag liegt Leverkusen mit 31 Punkten vorn, Freiburg und Dortmund haben je 30, Bayern 29. Dortmund verlor 0:2 in Leipzig, Hoffenheim siegte 5:1 bei Union Berlin.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
-            },
-            {
-              "n": "bundesliga.com",
-              "u": "https://www.bundesliga.com/de/bundesliga/news/1-fc-union-berlin-tsg-hoffenheim-spieltag-14-spielbericht-highlights-40512"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-20",
-          "title": "Bundesliga: Freiburg schlägt Stuttgart spät mit 2:1 und ist Zweiter",
-          "text": "Suzuki brachte Freiburg früh in Führung, Mittelstädt glich aus, und Goto traf in der Nachspielzeit zum Sieg. Stuttgart war nach Gelb-Rot für Stiller in Unterzahl.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-14-spieltag-sc-freiburg-vfb-stuttgart-spielbericht-100.html"
-            },
-            {
-              "n": "bundesliga.com",
-              "u": "https://www.bundesliga.com/de/bundesliga/news/sport-club-freiburg-vfb-stuttgart-spieltag-14-spielbericht-highlights-40508"
             }
           ]
         }
