@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-25T19:00:56+01:00",
+  "updated": "2026-12-26T01:10:10+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Neue Spritpreise: Diesel −9 Cent",
-      "note": "Gelten bis 8.1.2027",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-25",
-      "title": "Navidad: gesetzlicher Feiertag",
-      "note": "Verbot für überbreite Ladungen gilt bis 28.12.",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-25",
@@ -29,6 +15,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-26",
       "title": "Zweiter Weihnachtstag",
       "note": "Örtlich bis 14 Grad; ADAC erwartet wieder volle Straßen",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-26",
+      "title": "Sinaproc: Warnung vor hohen Gezeiten endet",
+      "note": "Pazifikküste, bis 23:59 Uhr; Karibik-Warnung bis 27.12.",
       "allDay": true
     },
     {
@@ -84,6 +77,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-29T20:15:00+01:00",
       "title": "Darts-WM: 3. Runde, Abendsession",
       "note": "Sport1; Nachmittagsession ab 13:30 Uhr"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-30",
+      "title": "Fischer: Frist der technischen Runde",
+      "note": "Streik für 5.1. angedroht",
+      "allDay": true
     },
     {
       "country": "de",
@@ -156,6 +156,13 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2027-01-05",
+      "title": "Angedrohter Fischerstreik",
+      "note": "Falls keine Einigung erzielt wird",
+      "allDay": true
+    },
+    {
+      "country": "pa",
       "start": "2027-01-08",
       "title": "Neue Spritpreise und Reis-Importentscheidung",
       "note": "Sitzung zur möglichen Reiseinfuhr 2027",
@@ -167,39 +174,51 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino schickt fünf Gesetze zurück, heiße Nochebuena, Diesel wird billiger, Kanal-Tiefgang sinkt am 27.12.",
+      "tagline": "Weihnachtsfeiertag mit Verkehrsbilanz und Trauerfall, Fischer drohen mit Streik, Kanal-Tiefgang sinkt am 27.12.",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-24T19:10:12-05:00",
+      "updated": "2026-12-25T19:10:10-05:00",
       "lead": {
-        "title": "Mulino schickt fünf Gesetzentwürfe zurück – heiße, ruhige Nochebuena",
-        "text": "Am Heiligabend gab der Präsident fünf Vorhaben unsigniert an die Asamblea zurück, darunter Karnevalshilfe und Schulkantinen, und unterzeichnete zugleich drei andere Gesetze. Die Behörden schlossen mittags, bei Hitze mit gefühlt bis zu 42 °C blieb der Verkehr Richtung Landesinneres flüssig. Offen bleibt die Dieselsubvention, für die die Asamblea bis 1. Januar Mittel umschichten muss."
+        "title": "Ruhiger Weihnachtsfeiertag – überschattet vom Tod einer 14-Jährigen",
+        "text": "Am Navidad-Feiertag wurde eine am 24. Dezember vermisste 14-Jährige tot in einem Auto neben einem Mann gefunden; es wurde ein Amber-Alarm ausgelöst, die Todesursachen sind offen. Die Polizei meldete binnen 24 Stunden 136 Festnahmen und 1.122 Verstöße im Straßenverkehr, in Panamá Oeste starben zwei Motorradfahrer. Politisch und wirtschaftlich blieb es ruhig: Fischer halten an ihrem Streikplan für den 5. Januar fest, die DGI investiert 9 Mio. US-$ in die Sicherheit ihrer Plattformen."
       },
       "stats": [
         {
-          "label": "Zurückgegebene Gesetzentwürfe",
-          "value": "5",
-          "detail": "Karneval, Schulkantinen, Physiotherapie u. a."
+          "label": "Festnahmen im Verkehr (24 h)",
+          "value": "136",
+          "detail": "1.122 Verstöße, 314 Tempo, 18 Alkohol"
         },
         {
-          "label": "Hitze Nochebuena",
-          "value": "bis 36 °C",
-          "detail": "Gefühlt bis 42 °C; UV extrem"
+          "label": "Diesel (Panamá/Colón)",
+          "value": "1,086 B/.",
+          "detail": "−9 Cent seit 25.12.; gilt bis 8.1.2027"
         },
         {
-          "label": "Warenkorb Minisuper",
-          "value": "368,20 US-$",
-          "detail": "Supermarkt 313,20 US-$; +7,73 seit 30.11."
+          "label": "Neopanamax-Tiefgang",
+          "value": "49 Fuß",
+          "detail": "Ab 27.12. (bisher 50 Fuß)"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "today": true,
+          "title": "Mulino beruft Carlos Arturo Hoyos Boyd in den Vorstand von Petroterminal",
+          "text": "Der Präsident ernannte Hoyos Boyd in das Direktorium der Petroterminal de Panamá.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-25-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-24",
           "title": "Mulino gibt fünf Gesetzentwürfe unsigniert an die Asamblea zurück",
           "text": "Der Präsident hält die Vorhaben für verfassungswidrig und unzweckmäßig, darunter Staatshilfe für Karnevalsjuntas, Schulkantinen und -uniformen sowie die Physiotherapie-Reform. Beim Karneval stören zudem Haushaltsregeln, die Contraloría hatte Einwände.",
           "src": [
@@ -212,7 +231,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-24",
-          "today": true,
           "title": "Mulino unterzeichnet Gesetze 570, 571 und 572",
           "text": "Die Gesetze betreffen Sozialschutz, Migrationsregeln für Sportprofis und die politisch-administrative Gliederung der zentralen Provinzen.",
           "src": [
@@ -315,18 +333,28 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-19",
-          "title": "Mulino nennt Kritik nach vier Naviferia-Toten „Politiquería“",
-          "text": "Der Präsident stellte sich hinter IMA-Direktor Nilo Murillo und sagte, die Vorfälle seien niemandes Schuld. Er räumte aber ein, dass das Verkaufsmodell aus den 1960er-Jahren überholt sei und die Ausgabe neu gedacht werden müsse.",
+          "cat": "eco",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Fischer halten an Streik am 5. Januar fest",
+          "text": "Eine technische Runde hat bis 30. Dezember Zeit, die Beschwerden über Behördenmaßnahmen zu klären.",
           "src": [
             {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/politica/mulino-califica-de-politiqueria-las-criticas-por-las-muertes-en-las-naviferias/"
-            },
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-25-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "DGI gibt 9 Mio. US-$ für sicherere Steuerplattformen aus",
+          "text": "Die Steuerbehörde schrieb die Modernisierung der IT-Systeme aus, in denen Daten der Steuerzahler verarbeitet werden.",
+          "src": [
             {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-lamenta-fallecimientos-naviferias-y-anuncia-que-se-replanteara-la-entrega-n6101826"
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/25/panama-destinara-nueve-millones-de-dolares-a-reforzar-la-seguridad-de-sus-plataformas-tributarias/"
             }
           ]
         },
@@ -421,7 +449,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-24",
-          "today": true,
           "title": "Panamas Fußballexporte: 173 Profis im Ausland, Rang 6 von 41",
           "text": "Der „Caldo Deportivo“ von Metro Libre verweist auf eine Studie zu Panamas Spielern im Ausland; das Land liegt unter 41 Exportnationen auf Platz 6.",
           "src": [
@@ -432,21 +459,64 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-19",
-          "title": "Sportjahr 2026: Didier Rodríguez gewinnt Gold über 3.000 m Hindernis",
-          "text": "Infobae zieht Bilanz eines „historischen“ Sportjahres mit Blick auf Los Angeles 2028. Der Läufer holte bei den Südamerikaspielen Gold über 3.000 m Hindernis.",
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Vermisste 14-Jährige und ein Mann tot in einem Auto gefunden",
+          "text": "Das am 24. Dezember vermisste Mädchen wurde in der Nacht zum Feiertag tot aufgefunden, zuvor war Amber-Alarm ausgelöst worden. Die Todesursachen waren am Morgen nicht bestätigt.",
           "src": [
             {
               "n": "Infobae",
-              "u": "https://www.infobae.com/america/agencias/2026/12/19/panama-tuvo-un-2026-historico-con-la-mira-puesta-en-los-angeles-2028/"
+              "u": "https://www.infobae.com/panama/2026/12/25/navidad-de-luto-en-panama-hallan-sin-vida-a-una-adolescente-desaparecida-de-14-anos-y-a-un-hombre-dentro-de-un-vehiculo/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Verkehrsbilanz: 136 Festnahmen, drei Verkehrstote",
+          "text": "In 24 Stunden registrierte die Polizei 1.122 Verstöße, darunter 314 Tempo- und 18 Alkoholfälle. In Chame und La Chorrera starben zwei Motorradfahrer, auf der Boyd Roosevelt ein Fußgänger.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/25/navidad-de-luto-en-panama-hallan-sin-vida-a-una-adolescente-desaparecida-de-14-anos-y-a-un-hombre-dentro-de-un-vehiculo/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Hohe Gezeiten: Sinaproc-Warnung gilt bis 26. Dezember",
+          "text": "An der Pazifikküste gilt bis 23:59 Uhr am 26.12. die Warnung vor Springfluten, an der Karibik bis 27.12. vor Wind und Seegang.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/23/la-influencia-de-la-luna-provocara-mareas-de-hasta-524-metros-en-el-litoral-pacifico-de-panama-durante-navidad/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-preventivo-vientos-y-oleajes-el-caribe-panameno-el-27-diciembre-n6102240"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-25",
+          "today": true,
+          "title": "Gericht ordnet U-Haft für zwei Panamaer wegen Migrantenschmuggels an",
+          "text": "Die Tat soll sich am 29. November im Gebiet Tortí ereignet haben.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/tribunal-ordena-detencion-provisional-para-dos-panamenos-por-presunto-trafico-ilicito-de-migrantes/"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-24",
-          "today": true,
           "title": "Nochebuena: Hitze, kaum Regen, extreme UV-Strahlung",
           "text": "IMHPA erwartet bis zu 36 °C und sehr hohe bis extreme UV-Werte; Sinaproc hielt die Hitzewarnung (gefühlt bis 42 °C) bis 20 Uhr aufrecht.",
           "src": [
@@ -459,7 +529,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-24",
-          "today": true,
           "title": "Verkehr Richtung Landesinneres fließt, keine Spurumkehr nötig",
           "text": "Laut Polizei war bis Mittag auf der Panamericana keine Umkehr der Fahrspuren nötig; Einsatzkräfte der Verkehrspolizei sind im Weihnachtseinsatz.",
           "src": [
@@ -594,34 +663,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Destino Panamá",
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-20-de-diciembre-de-2026-2/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Naviferias: Strafanzeigen gegen IMA-Direktor nach vier Todesfällen",
-          "text": "Zwei Anzeigen bei der Staatsanwaltschaft nennen Nilo Murillo; es geht um Amtsmissbrauch und fahrlässige Tötung. Die Toten gab es in La Chorrera, Pan de Azúcar und Tambo (Penonomé). Eine Schuld ist nicht festgestellt.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presentan-denuncia-penal-contra-director-del-ima-cuatro-muertes-las-naviferias-n6101759"
-            },
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/politica/muertes-en-las-naviferias-del-ima-llegan-al-ministerio-publico/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-19",
-          "title": "Meduca startet am 22. Dezember das Förderprogramm PRAE",
-          "text": "Das Aufholprogramm richtet sich an Schüler, die bis zu drei Fächer nicht bestanden haben.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-19-de-diciembre-de-2026/"
             }
           ]
         }
