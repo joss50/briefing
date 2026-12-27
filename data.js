@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-26T19:05:00+01:00",
+  "updated": "2026-12-27T01:10:15+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-26",
-      "title": "Sinaproc: Warnung vor hohen Gezeiten endet",
-      "note": "Pazifikküste, bis 23:59 Uhr; Karibik-Warnung bis 27.12.",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-26",
@@ -178,39 +171,132 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Weihnachtsfeiertag mit Verkehrsbilanz und Trauerfall, Fischer drohen mit Streik, Kanal-Tiefgang sinkt am 27.12.",
+      "tagline": "Vetos von Mulino, Kanal-Tiefgang sinkt auf 49 Fuß, Bananenexporte +34 %, Verkehrsbilanz nach Weihnachten",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-25T19:10:10-05:00",
+      "updated": "2026-12-26T19:10:15-05:00",
       "lead": {
-        "title": "Ruhiger Weihnachtsfeiertag – überschattet vom Tod einer 14-Jährigen",
-        "text": "Am Navidad-Feiertag wurde eine am 24. Dezember vermisste 14-Jährige tot in einem Auto neben einem Mann gefunden; es wurde ein Amber-Alarm ausgelöst, die Todesursachen sind offen. Die Polizei meldete binnen 24 Stunden 136 Festnahmen und 1.122 Verstöße im Straßenverkehr, in Panamá Oeste starben zwei Motorradfahrer. Politisch und wirtschaftlich blieb es ruhig: Fischer halten an ihrem Streikplan für den 5. Januar fest, die DGI investiert 9 Mio. US-$ in die Sicherheit ihrer Plattformen."
+        "title": "Mulino stoppt fünf Gesetze – Kanal stellt sich auf Trockenheit ein",
+        "text": "Am zweiten Weihnachtstag schickte Präsident Mulino fünf Gesetzentwürfe, darunter die Karnevalsförderung, unsigniert an die Asamblea zurück. Wirtschaftlich dominierte der Kanal: Ab Sonntag gilt für Neopanamax-Schiffe ein Tiefgang von 49 Fuß, die 34 Transits pro Tag bleiben vorerst. Die Feiertagsbilanz fiel mit drei Verkehrstoten und einem tödlichen Schusswechsel in El Chorrillo gemischt aus."
       },
       "stats": [
         {
-          "label": "Festnahmen im Verkehr (24 h)",
-          "value": "136",
-          "detail": "1.122 Verstöße, 314 Tempo, 18 Alkohol"
+          "label": "Verkehrstote an Weihnachten",
+          "value": "3",
+          "detail": "Jahresbilanz: 366"
         },
         {
-          "label": "Diesel (Panamá/Colón)",
-          "value": "1,086 B/.",
-          "detail": "−9 Cent seit 25.12.; gilt bis 8.1.2027"
+          "label": "Banane exportfähig 2026",
+          "value": "2,48 Mio. Kisten",
+          "detail": "+34 % ggü. 2025 (1,86 Mio.)"
         },
         {
-          "label": "Neopanamax-Tiefgang",
-          "value": "49 Fuß",
-          "detail": "Ab 27.12. (bisher 50 Fuß)"
+          "label": "Kanal-Transits pro Tag",
+          "value": "34",
+          "detail": "Tiefgang ab 27.12.: 49 Fuß"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "today": true,
+          "title": "Mulino schickt fünf Gesetzentwürfe zurück an die Asamblea",
+          "text": "Der Präsident gab fünf Projekte als „verfassungswidrig und unzweckmäßig“ unsigniert zurück, darunter Staatshilfe für Karnevalsvereine, die Eingliederung von Vorschuleinrichtungen ins Bildungsministerium und die Physiotherapie-Regulierung. Die Asamblea muss nun über das weitere Vorgehen entscheiden.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/presidente-mulino-devuelve-cinco-proyectos-ley-sancionar-la-asamblea-nacional-cuales-son-n6102314"
+            },
+            {
+              "n": "Presidencia",
+              "u": "https://www.presidencia.gob.pa/publicacion/por-inexequibles-e-inconvenientes-mulino-devuelve-proyectos-de-ley-a-la-asamblea"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Kanal: Tiefgang sinkt ab 27.12. auf 49 Fuß, 34 Transits bleiben",
+          "text": "Nach dem trockensten November der Geschichte begrenzt die ACP Neopanamax-Schiffe ab Sonntag auf 49 Fuß. Die täglichen Transits bleiben vorerst bei 34; eine Senkung auf 32 ist für Januar/Februar 2027 im Gespräch.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
+            },
+            {
+              "n": "Transporte.mx",
+              "u": "https://transporte.mx/canal-de-panama-reduce-calado-a-49-pies-desde-el-27-de-diciembre/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Bananenexport wächst 2026 um 34 %",
+          "text": "Laut Agrarministerium MIDA stieg die exportfähige Produktion von 1,86 auf rund 2,48 Mio. Kisten. Newsroom Panama weist darauf hin, dass Zahlen aus Bocas del Toro höher liegen und die Differenz ungeklärt ist.",
+          "src": [
+            {
+              "n": "Newsroom Panama",
+              "u": "https://newsroompanama.com/2026/12/26/despite-regional-crisis-banana-exports-in-panama-grow-34/"
+            },
+            {
+              "n": "MIDA",
+              "u": "https://mida.gob.pa/2026/12/04/asistencia-fitosanitaria-del-mida-clave-para-el-crecimiento-de-un-34-en-la-produccion-bananera-panamena/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Weihnachten fordert drei Verkehrstote, 366 im Jahr",
+          "text": "Bei Unfällen an den Feiertagen starben drei Menschen (zwei Kollisionen, ein Fußgänger); die Jahresbilanz liegt damit bei 366 Verkehrstoten.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/26/panama-tuvo-una-navidad-entre-homicidios-accidentes-mortales-y-operativos-policiales/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Schusswechsel in El Chorrillo: ein Toter, zwei Polizisten verletzt",
+          "text": "Bei einer Fahrzeugkontrolle schossen Insassen eines Taxis auf Beamte; ein Verdächtiger starb, drei weitere wurden festgenommen. In Colón stieg die Zahl der Morde im Dezember auf zehn.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/26/un-muerto-y-dos-policias-heridos-saldo-de-un-intercambio-de-disparos-en-el-chorrillo-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "today": true,
+          "title": "Neues Gesetz: Medikamente bei seltenen Krankheiten kostenlos",
+          "text": "Medikamente, Material und Hilfsmittel für Patienten mit seltenen Erkrankungen werden in öffentlichen Gesundheitseinrichtungen künftig gratis abgegeben.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/26/panama-establece-por-ley-la-gratuidad-de-los-medicamentos-para-pacientes-con-enfermedades-raras/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-25",
           "title": "Mulino beruft Carlos Arturo Hoyos Boyd in den Vorstand von Petroterminal",
           "text": "Der Präsident ernannte Hoyos Boyd in das Direktorium der Petroterminal de Panamá.",
           "src": [
@@ -321,25 +407,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-20",
-          "title": "Panamá gedenkt der US-Invasion vor 37 Jahren",
-          "text": "Mit einem Akt auf dem Friedhof Jardín de Paz wurde der Opfer vom 20. Dezember 1989 gedacht. Erzbischof José Domingo Ulloa rief zu Aufklärung und Versöhnung auf; eine endgültige Opferzahl gibt es weiterhin nicht.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/panama-conmemora-37-anos-la-invasion-estados-unidos-este-20-diciembre-n6101926"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/20/a-37-anos-de-la-invasion-de-estados-unidos-a-panama-el-20-de-diciembre-de-1989-aun-se-desconoce-la-cantidad-exacta-de-victimas/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-25",
-          "today": true,
           "title": "Fischer halten an Streik am 5. Januar fest",
           "text": "Eine technische Runde hat bis 30. Dezember Zeit, die Beschwerden über Behördenmaßnahmen zu klären.",
           "src": [
@@ -352,7 +421,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-25",
-          "today": true,
           "title": "DGI gibt 9 Mio. US-$ für sicherere Steuerplattformen aus",
           "text": "Die Steuerbehörde schrieb die Modernisierung der IT-Systeme aus, in denen Daten der Steuerzahler verarbeitet werden.",
           "src": [
@@ -465,7 +533,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-25",
-          "today": true,
           "title": "Vermisste 14-Jährige und ein Mann tot in einem Auto gefunden",
           "text": "Das am 24. Dezember vermisste Mädchen wurde in der Nacht zum Feiertag tot aufgefunden, zuvor war Amber-Alarm ausgelöst worden. Die Todesursachen waren am Morgen nicht bestätigt.",
           "src": [
@@ -478,7 +545,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-25",
-          "today": true,
           "title": "Verkehrsbilanz: 136 Festnahmen, drei Verkehrstote",
           "text": "In 24 Stunden registrierte die Polizei 1.122 Verstöße, darunter 314 Tempo- und 18 Alkoholfälle. In Chame und La Chorrera starben zwei Motorradfahrer, auf der Boyd Roosevelt ein Fußgänger.",
           "src": [
@@ -491,7 +557,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-25",
-          "today": true,
           "title": "Hohe Gezeiten: Sinaproc-Warnung gilt bis 26. Dezember",
           "text": "An der Pazifikküste gilt bis 23:59 Uhr am 26.12. die Warnung vor Springfluten, an der Karibik bis 27.12. vor Wind und Seegang.",
           "src": [
@@ -508,7 +573,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-25",
-          "today": true,
           "title": "Gericht ordnet U-Haft für zwei Panamaer wegen Migrantenschmuggels an",
           "text": "Die Tat soll sich am 29. November im Gebiet Tortí ereignet haben.",
           "src": [
@@ -655,18 +719,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Infobae",
               "u": "https://www.infobae.com/panama/2026/12/21/panama-fortalece-la-atencion-renal-con-dos-nuevas-unidades-de-hemodialisis/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-20",
-          "title": "Teletón 20-30 übertrifft Spendenziel",
-          "text": "Die Teletón 20-30 sammelte laut Telemetro 4.724.123 US-$ und übertraf damit ihr Ziel.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-20-de-diciembre-de-2026-2/"
             }
           ]
         }
