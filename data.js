@@ -1,27 +1,13 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-27T01:10:15+01:00",
+  "updated": "2026-12-27T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-26",
-      "title": "Zweiter Weihnachtstag",
-      "note": "Gesetzlicher Feiertag; mild und windig",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-27",
       "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
       "note": "Neopanamax-Schleusen",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-27",
-      "title": "Rückreisewelle: volle Straßen und Züge",
-      "note": "Laut ADAC und Bahn stark nachgefragt",
       "allDay": true
     },
     {
@@ -81,6 +67,12 @@ window.BRIEFING_DATA = {
       "title": "Fischer: Frist der technischen Runde",
       "note": "Streik für 5.1. angedroht",
       "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-30T14:00:00+01:00",
+      "title": "Xetra: letzter Handelstag 2026 (Schluss 14 Uhr)",
+      "note": "Silvester bleibt die Börse geschlossen"
     },
     {
       "country": "de",
@@ -164,6 +156,12 @@ window.BRIEFING_DATA = {
       "title": "Neue Spritpreise und Reis-Importentscheidung",
       "note": "Sitzung zur möglichen Reiseinfuhr 2027",
       "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-08T20:30:00+01:00",
+      "title": "Bundesliga-Rückrunde: Dortmund – Mainz",
+      "note": "Winterpause endet; 15. Spieltag"
     }
   ],
   "countries": [
@@ -728,97 +726,70 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Zweiter Weihnachtstag: mild und windig, Rückreisewelle, Börse pausiert, Darts-WM vor Runde drei",
+      "tagline": "Sonntag nach Weihnachten: AfD-Prüfstreit, Börse pausiert, Regen und Wind, Darts-WM Runde drei",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-26T19:05:00+01:00",
+      "updated": "2026-12-27T19:05:00+01:00",
       "lead": {
-        "title": "Zweiter Weihnachtstag: mild, windig und die große Rückreise",
-        "text": "Der zweite Feiertag blieb in Deutschland mild (laut ZDFheute 8 bis 14 Grad), an der Nordsee frischte der Wind auf, Schnee gab es nur in den Hochlagen. Der ADAC erwartete auf A1, A3, A7 und A8 wieder volle Straßen, die Bahn meldete rund 5 % mehr Fernverkehrsreisende als 2025. In einer Therme in Bad Saarow (Brandenburg) wurde ein Mann durch Schüsse schwer verletzt; die Täter sind laut Bericht flüchtig. Die Börse ruht bis Montag."
+        "title": "AfD-Prüfung: Bundesrat, Dobrindt und Grüne ziehen in verschiedene Richtungen",
+        "text": "Im Streit um den Umgang mit der AfD gehen die Vorschläge weit auseinander: Der Bundesrat will eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt ein Richtergremium, die Grünen einen fraktionsübergreifenden Gruppenantrag im Bundestag. Kanzler Merz hält ein Verbotsverfahren für den falschen Weg. Wetterlich brachte eine Kaltfront Wind und Regen, die Börse ruhte, am Abend stand die Darts-WM mit Martin Schindler gegen Krzysztof Ratajski an."
       },
       "stats": [
         {
           "label": "DAX-Schluss (letzter Handelstag, 23.12.)",
           "value": "26.305,62",
-          "detail": "Wochenplus KW 52: +3,30 %; Xetra öffnet erst am 28.12."
+          "detail": "Sonntag kein Handel; Xetra öffnet am 28.12."
         },
         {
-          "label": "Wetter zweiter Weihnachtstag",
-          "value": "8–14 °C",
-          "detail": "Mild und windig; Neuschnee nur im Hochschwarzwald und in den Alpen"
+          "label": "Wetter am Sonntag",
+          "value": "4–10 °C",
+          "detail": "Kaltfront mit Regen, Schneefallgrenze im Süden um 700 m, stürmische Böen an Ostsee und Harz"
         },
         {
-          "label": "Bahn: Fernverkehr rund um Weihnachten",
-          "value": "ca. +5 %",
-          "detail": "Mehr Reisende als 2025; ADAC warnt vor Staus am 2. Feiertag und Sonntag"
+          "label": "Darts-WM Runde 3",
+          "value": "Schindler – Ratajski",
+          "detail": "Ansetzung am Abend im Alexandra Palace; Ergebnis lag bis Redaktionsschluss nicht vor"
         }
       ],
       "items": [
         {
-          "cat": "soc",
-          "date": "2026-12-26",
+          "cat": "pol",
+          "date": "2026-12-27",
           "today": true,
-          "title": "Zweiter Weihnachtstag: mild, windig, Neuschnee nur in Hochlagen",
-          "text": "Bei 8 bis 14 Grad blieb es zunächst mild, an der Nordsee frischte ab Mittag der Wind auf. In der Nacht zum Sonntag fallen im Hochschwarzwald und in den Alpen einige Zentimeter Neuschnee.",
+          "title": "AfD-Prüfung: Bundesrat, Dobrindt und Grüne mit unterschiedlichen Wegen",
+          "text": "Der Bundesrat will mehrheitlich eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt ein Richtergremium. Die Grünen bereiten einen Gruppenantrag im Bundestag vor, Fraktionschefin Dröge spricht von einer Gewissensentscheidung; Kanzler Merz hält ein Verbotsverfahren für falsch.",
           "src": [
             {
-              "n": "ZDFheute",
-              "u": "https://zdfheute.de/wissen/wetter-weihnachten-2026-mild-regen-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-26",
-          "today": true,
-          "title": "Rückreiseverkehr: ADAC und Bahn erwarten volle Straßen und Züge",
-          "text": "Der ADAC nannte A1, A3, A7, A8 sowie die Ringe um Köln, Berlin und München als staugefährdet. Die Bahn rechnet rund um Weihnachten mit etwa 5 % mehr Fernverkehrsreisenden als 2025.",
-          "src": [
-            {
-              "n": "hessenschau",
-              "u": "https://www.hessenschau.de/panorama/verkehr-vor-weihnachten-bahn-erwartet-volle-zuege-adac-warnt-vor-staus-v1,reiseverkehr-100.html"
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html"
             },
             {
-              "n": "daswetter.com",
-              "u": "https://www.daswetter.com/nachrichten/freizeit/weihnachtsverkehr-nach-dem-fest-drohen-erneut-lange-staus-und-uberfullte-zuge.html"
+              "n": "ms-aktuell",
+              "u": "https://ms-aktuell.de/welt/afd-verbot-gruppenantrag-27-12-2026/"
             }
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-26",
+          "cat": "pol",
+          "date": "2026-12-27",
           "today": true,
-          "title": "Schüsse in Therme in Bad Saarow – Mann schwer verletzt",
-          "text": "In einer Therme im brandenburgischen Bad Saarow wurde ein Mann durch Schüsse schwer verletzt. Die Täter sind laut Meldung noch auf der Flucht; zudem gab es Wartechaos am Düsseldorfer Flughafen.",
+          "title": "Wadephul fordert von neuer israelischer Regierung schnelle Gaza-Hilfe",
+          "text": "Außenminister Wadephul rief die neue israelische Regierung auf, die Hilfe für Gaza rasch umzusetzen.",
           "src": [
             {
-              "n": "Yahoo Nachrichten (Euronews)",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-110025921.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-26",
-          "today": true,
-          "title": "Frankfurter Börse am zweiten Feiertag geschlossen – DAX-Wochenplus 3,3 %",
-          "text": "Es gab keinen Handel; Xetra öffnet am 28. Dezember, am Silvestertag schließt der Handel um 14 Uhr. Für die Kalenderwoche 52 steht ein DAX-Plus von 3,30 % zu Buche.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-analyse-der-woche-26-12-2026"
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-27-dezem-2026-060043995.html"
             }
           ]
         },
         {
           "cat": "pol",
           "date": "2026-12-26",
-          "today": true,
           "title": "DGB: Bundesregierung schützt EU-Binnenmarkt zu wenig",
-          "text": "DGB-Chefin Fahimi wirft der Regierung Merz im Streit um den EU-Haushalt einen falschen Kurs vor und fordert mehr Schutz des Binnenmarkts.",
+          "text": "DGB-Chefin Fahimi wirft der Regierung Merz im Streit um den EU-Haushalt einen falschen Kurs vor.",
           "src": [
             {
               "n": "Yahoo Nachrichten",
@@ -827,10 +798,124 @@ window.BRIEFING_DATA = {
           ]
         },
         {
+          "cat": "pol",
+          "date": "2026-12-25",
+          "title": "Steinmeier: Letzte Weihnachtsansprache als Bundespräsident",
+          "text": "Das ZDF sendete die Ansprache erstmals aus dem neuen Berliner Amtssitz; Steinmeier würdigte Ehrenamtliche und warb für Dankbarkeit gegen Hass.",
+          "src": [
+            {
+              "n": "Bundespräsident",
+              "u": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
+            },
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-22",
+          "title": "Geplanter Brandanschlag auf Rüstungsfirma in Südbaden vereitelt",
+          "text": "Zwei Männer wurden am 20. Dezember festgenommen und sitzen in Untersuchungshaft.",
+          "src": [
+            {
+              "n": "Rheinpfalz",
+              "u": "https://www.rheinpfalz.de/startseite_artikel,-anschlag-auf-r%C3%BCstungsfirma-vereitelt-zwei-festnahmen-_arid,5960703.html"
+            },
+            {
+              "n": "taz",
+              "u": "https://taz.de/Suedbaden/!6240559/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Sonntag ohne Börsenhandel: Xetra öffnet am Montag, am 30.12. ab 14 Uhr zu",
+          "text": "Letzter DAX-Schluss bleibt der vom 23.12. bei 26.305,62 Punkten (+7,4 % seit Jahresbeginn). Am Silvestertag bleibt Frankfurt geschlossen.",
+          "src": [
+            {
+              "n": "Severint",
+              "u": "https://www.severint.net/2026/12/27/boersenmorgen-27-dezember-2026-14-boersengaenge-mumbai-hongkong/"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "title": "DAX schließt 1,41 % höher bei 26.305,62 Punkten – fünfter Gewinntag in Folge",
+          "text": "39 von 40 Werten legten zu, Rheinmetall führte; seit dem Tief vom 16.12. ergibt sich ein Plus von 6,2 %.",
+          "src": [
+            {
+              "n": "ariva.de",
+              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-23",
+          "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte",
+          "text": "Das DIW sieht eine merkliche Abkühlung vor dem Jahreswechsel, Investitionen der Unternehmen kommen kaum voran; der Einkaufsmanagerindex gab nach, blieb aber über 50.",
+          "src": [
+            {
+              "n": "Unternehmeredition",
+              "u": "https://www.unternehmeredition.de/deutsche-konjunktur-kuehlt-zum-jahresende-wieder-ab/"
+            },
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-21-diw-deutsche-konjunktur-kuehlt-sich-vor-jahreswechsel-merklich-ab-0-20-26595426"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Darts-WM, Runde drei: Schindler trifft am Abend auf Ratajski",
+          "text": "Martin Schindler (Weltranglisten-12.) spielt in London gegen Krzysztof Ratajski, der die Bilanz 7:3 anführt. Ein Ergebnis lag bis Redaktionsschluss nicht vor.",
+          "src": [
+            {
+              "n": "VAVEL",
+              "u": "https://www.vavel.com/en/more-sport/2026/12/27/1285235-martin-schindler-vs-krzysztof-ratajski-live-set-by-set-score-180s-and-world-darts-championship-.html"
+            },
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/news/ne17570358/darts-wm-hier-laeuft-martin-schindler-vskrzysztof-ratajski-heutelive/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-23",
+          "title": "Darts-WM: Hopp deklassiert Nijman 3:0 mit WM-Rekordschnitt",
+          "text": "Max Hopp gewann mit 100,64 Punkten im Average und steht in Runde drei.",
+          "src": [
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/regional/hr/hr-klarer-sieg-gegen-nijman-max-hopp-stuermt-in-runde-drei-der-darts-wm-100.html"
+            },
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-ueberragend-starker-hopp-deklassiert-nijman"
+            }
+          ]
+        },
+        {
           "cat": "spo",
           "date": "2026-12-24",
           "title": "Darts-WM: Schindler, Springer und Hopp in Runde drei",
-          "text": "Martin Schindler schlug Karel Sedlacek 3:0, Niko Springer gewann 3:1 gegen Ryuta Arihara; auch Max Hopp erreichte Runde drei. Gabriel Clemens schied gegen Beau Greaves (2:3) aus.",
+          "text": "Schindler schlug Sedlacek 3:0, Springer gewann 3:1 gegen Arihara.",
           "src": [
             {
               "n": "ZDFheute",
@@ -843,183 +928,61 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-25",
-          "today": true,
-          "title": "DWD: Warnstufe Rot für Dauerregen im bayerischen Alpenraum",
-          "text": "Die Warnung vor ergiebigem Dauerregen gilt bis zum Morgen des zweiten Feiertags. In Bayern und Baden-Württemberg sind Sturmböen bis 75 km/h möglich, am Brocken bis 115 km/h.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101591020/wetter-zu-weihnachten-2026-in-deutschland-wetterdienst-warnt-amtlich.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-25",
-          "today": true,
-          "title": "Steinmeier: Letzte Weihnachtsansprache als Bundespräsident",
-          "text": "Das ZDF sendet die Ansprache um 19:08 Uhr, erstmals aus dem neuen Berliner Amtssitz. Steinmeier wirbt für Dankbarkeit als Gegenmittel zu Hass und würdigt Lehrkräfte, Polizei, Feuerwehr, Pflege und Ehrenamtliche.",
-          "src": [
-            {
-              "n": "Bundespräsident",
-              "u": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-25",
-          "today": true,
-          "title": "Erster Weihnachtstag: Börsen in Frankfurt geschlossen",
-          "text": "Nach dem Schlusskurs von 26.305,62 Punkten am 23. Dezember (+1,4 %) beginnt der Xetra-Handel erst am Montag, 28. Dezember, wieder. Letzter DAX-Handelstag des Jahres ist der 30. Dezember.",
-          "src": [
-            {
-              "n": "finanzen.at",
-              "u": "https://www.finanzen.at/nachrichten/aktien/boersenoeffnungszeiten-ueber-weihnachten-und-silvester-2026-wann-koennen-anleger-noch-handeln-1036851497"
-            }
-          ]
-        },
-        {
           "cat": "spo",
-          "date": "2026-12-25",
+          "date": "2026-12-27",
           "today": true,
-          "title": "Darts-WM in London: 3. Runde läuft ab 13:30 Uhr",
-          "text": "Die WM im Alexandra Palace läuft bis 3. Januar; die Bundesliga pausiert über die Feiertage. Belastbare Ergebnisse des Tages lagen bei Redaktionsschluss nicht vor.",
+          "title": "Bundesliga in der Winterpause: Rückrunde startet am 8. Januar",
+          "text": "Die Pause dauert bis 7. Januar; am 8. Januar eröffnen Dortmund und Mainz um 20:30 Uhr den 15. Spieltag. Laut Quellen weichen einzelne Termine ab.",
           "src": [
             {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/von-darts-bis-skispringen-was-wann-und-wo-laeuft,sportplan-zwischen-den-jahren-100.html"
+              "n": "Bundesliga.com",
+              "u": "https://www.bundesliga.com/en/bundesliga/news/winter-break-plans-2026-27-bayern-munich-dortmund-training-camp-friendlies-40472"
+            },
+            {
+              "n": "ligadaily.de",
+              "u": "https://ligadaily.de/bundesliga-termine-2026-27/"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-25",
+          "date": "2026-12-27",
           "today": true,
-          "title": "Bahn und Straße: ruhiger Feiertag, Rückreisewelle ab Samstag",
-          "text": "Für den ersten Feiertag erwartet der ADAC geringe Verkehrsdichte, am 27. Dezember dagegen lange Staus. Die Bahn rechnet im Fernverkehr mit rund 5 % mehr Reisenden als 2025.",
+          "title": "Kaltfront bringt Wind und Regen, im Süden Schnee ab 700 Metern",
+          "text": "Laut wetter.com und MeteoNews gab es Regen vor allem im Süden und Südwesten, im Norden und Osten lockerte es auf; an Ostsee und Harz waren stürmische Böen möglich. Die Höchstwerte lagen bei etwa 4 bis 10 Grad.",
           "src": [
-            {
-              "n": "Radio Frankfurt",
-              "u": "https://radiofrankfurt.de/nach-weihnachten-droht-die-naechste-reisewelle-auch-fuer-bahn-und-flugreisende/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "today": true,
-          "title": "Heiligabend-Wetter: Sturmböen, bis zu 140 Liter Regen und Neuschnee an den Alpen",
-          "text": "Der DWD warnt am Alpenrand vor Dauerregen bis Samstagmorgen, in den Hochlagen vor Schnee und Lawinengefahr; auf dem Brocken sind Böen bis 115 km/h möglich. Im Flachland bleibt es mit 7 bis 12 Grad bei Regen, weiße Weihnacht gibt es nur in den Bergen.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/sturm-100-liter-regen-80-zentimeter-schnee-hier-wird-heiligabend-heute-zum-unwetter-tag-10732899"
-            },
-            {
-              "n": "daswetter.com",
-              "u": "https://www.daswetter.com/nachrichten/vorhersage/sturm-alarm-an-heiligabend-bis-100-km-h-hier-wird-es-zur-bescherung-richtig-ungemutlich.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-24",
-          "today": true,
-          "title": "Steinmeiers letzte Weihnachtsansprache: Dankbarkeit als Gegenmittel zu Hass",
-          "text": "Der Bundespräsident würdigt in der vorab verbreiteten Rede Ehrenamtliche und Menschen im Dienst für andere; die Demokratie sei stärker, als manche glauben. Gesendet wird die Ansprache laut Programmhinweis am 25. Dezember um 19:08 Uhr im ZDF; seine Amtszeit endet im März 2027.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
-            },
-            {
-              "n": "news-7.de",
-              "u": "https://news-7.de/tv-streaming/weihnachtsansprache/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-24",
-          "today": true,
-          "title": "Heiligabend ohne Börsenhandel: Xetra und Eurex geschlossen",
-          "text": "Der letzte DAX-Schluss bleibt der vom 23. Dezember bei 26.305,62 Punkten; seit dem Tief vom 16. Dezember legte der Index gut 6 % zu. Der Handel startet am Montag, 28. Dezember, wieder.",
-          "src": [
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-heiligabend-ohne-handel"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "today": true,
-          "title": "Heiligabend: Straßen entspannt, nächste Reisewelle zum zweiten Feiertag",
-          "text": "Nach dem Stau-Höhepunkt am 23. Dezember erwartet der ADAC an Heiligabend und am ersten Feiertag ruhige Straßen. Zum zweiten Feiertag und am Sonntag danach drohen wieder volle Autobahnen und Züge.",
-          "src": [
-            {
-              "n": "daswetter.com",
-              "u": "https://www.daswetter.com/nachrichten/freizeit/weihnachtsverkehr-nach-dem-fest-drohen-erneut-lange-staus-und-uberfullte-zuge.html"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-23",
-          "title": "DAX schließt 1,41 % höher bei 26.305,62 Punkten – fünfter Gewinntag in Folge",
-          "text": "39 von 40 Werten legten zu, Rheinmetall führte, Zalando war der einzige Verlierer. Der Index liegt rund 700 Punkte unter dem Rekordhoch vom 12. November; Xetra pausiert bis Montag, 28. Dezember.",
-          "src": [
-            {
-              "n": "ARIVA (dpa-AFX)",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-23",
-          "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte – Konjunktur stützt vor allem der Staat",
-          "text": "Der Einkaufsmanagerindex der Industrie gab im Dezember spürbar nach, liegt aber weiter über der Expansionsschwelle. Infrastruktur- und Verteidigungsausgaben tragen, die private Nachfrage bleibt schwach.",
-          "src": [
-            {
-              "n": "Unternehmeredition",
-              "u": "https://www.unternehmeredition.de/deutsche-konjunktur-kuehlt-zum-jahresende-wieder-ab/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-23",
-          "title": "ADAC: 23. Dezember ist Stau-Höhepunkt der Weihnachtsreisen",
-          "text": "Längere Staus drohten ab dem späten Vormittag bis etwa 18 Uhr, etwa am Kölner und Berliner Ring, auf der A7 und der A8. An Heiligabend sollen die Autobahnen weitgehend frei sein.",
-          "src": [
-            {
-              "n": "ADAC",
-              "u": "https://www.adac.de/news/reise-weihnachten-stauprognose-2026/"
-            },
             {
               "n": "wetter.com",
-              "u": "https://www.wetter.com/news/weihnachtsverkehr-adac-erwartet-stau-am-23-dezember-und-volle-autobahnen-am-wochenende_aid_6b293cb8355540f09400c472.html"
+              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-sonntag-27-dezember-2026-kaltfront-zieht-durch-regen-im-sueden-und-osten-bayerns-vom-muensterland-bis-in-die-lausitz-meist-trocken_aid_6b2f66b712bd59978702253a.html"
+            },
+            {
+              "n": "MeteoNews",
+              "u": "https://meteonews.de/de/Wetter/G2886242/K%C3%B6ln"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-23",
-          "title": "Bahn erwartet am 23. Dezember einen der reisestärksten Tage des Jahres",
-          "text": "Die Deutsche Bahn rechnete mit vollen Zügen; konkrete Störungen wurden für den Tag nicht gemeldet. Der ADAC empfiehlt, die Fahrt wenn möglich auf den 24. oder 25. Dezember zu legen.",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Silvester: kein bundesweites Böllerverbot, aber Verbotszonen in mehreren Städten",
+          "text": "Dobrindt erwartet kein generelles Verbot; Köln, Frankfurt, München und Nürnberg haben lokale Zonen. Der Nabu spricht sich erstmals für eine Länderöffnungsklausel aus.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-27-dezem-2026-060043995.html"
+            },
+            {
+              "n": "Joyn Newstime",
+              "u": "https://newstime.joyn.de/themen/panorama/silvester2026-wann-beim-feuerwerk-ein-bussgeld-droht-233817"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-26",
+          "title": "Rückreiseverkehr: ADAC und Bahn erwarten volle Straßen und Züge",
+          "text": "Der ADAC nannte A1, A3, A7 und A8 als staugefährdet; die Bahn rechnet mit rund 5 % mehr Fernverkehrsreisenden als 2025.",
           "src": [
             {
               "n": "hessenschau",
@@ -1029,149 +992,13 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-23",
-          "title": "Weihnachtswetter: Regen und 8 bis 13 Grad, Schnee nur in den Alpen",
-          "text": "Laut DWD fällt die weiße Weihnacht aus: Zwischen Bodensee und Berchtesgadener Land kann es an Heiligabend schneien, sonst regnet es. Am zweiten Feiertag sind stürmische Böen an der Nordsee und im Bergland möglich.",
+          "date": "2026-12-26",
+          "title": "Schüsse in Therme in Bad Saarow – Mann schwer verletzt",
+          "text": "Die Täter sind laut Meldung noch flüchtig.",
           "src": [
             {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885"
-            },
-            {
-              "n": "ad-hoc-news (dpa)",
-              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/weihnachtswetter-dwd-erwartet-8-bis-13-grad-an-den-feiertagen/70694802"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-23",
-          "title": "tagesschau24 sendet zum letzten Mal",
-          "text": "Die letzten regulären Nachrichtensendungen liefen am 23. Dezember. Nachrichten gibt es weiter auf tagesschau.de, in der App und in der ARD Mediathek.",
-          "src": [
-            {
-              "n": "Newslocker",
-              "u": "https://www.newslocker.com/de-de/nachrichten/nachrichten-videos/ende-des-senders-tagesschau24-und-was-nun-folgt-tagesschau24-top-thema-23122026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-22",
-          "title": "Geplanter Brandanschlag auf Rüstungsfirma in Südbaden vereitelt – zwei Festnahmen",
-          "text": "Zwei Männer wurden am 20. Dezember festgenommen und sitzen in U-Haft; bei der Firma lagen Bauteile für Brandsätze bereit. Ein Auftraggeber aus Russland wird laut LKA nicht ausgeschlossen, das Motiv ist offiziell unbekannt.",
-          "src": [
-            {
-              "n": "DIE RHEINPFALZ (dpa)",
-              "u": "https://www.rheinpfalz.de/startseite_artikel,-anschlag-auf-r%C3%BCstungsfirma-vereitelt-zwei-festnahmen-_arid,5960703.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Suedbaden/!6240559/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "DAX schließt 0,59 % höher bei 25.939,93 Punkten – vierter Gewinntag in Folge",
-          "text": "Der Index stieg mittags bis auf 26.069 Punkte, gab danach etwas ab und verfehlte das höchste Niveau seit Mitte November knapp. Bayer führte mit +1,5 %; seit Jahresbeginn liegt der DAX rund 5,7 % im Plus.",
-          "src": [
-            {
-              "n": "finanzen.net (dpa-AFX)",
-              "u": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "Infineon DAX-Schlusslicht nach US-Chipgesetz",
-          "text": "Das US-Repräsentantenhaus verabschiedete mit 331:0 strengere Exportregeln für KI-Chips nach China; Infineon verlor rund 2,3 %. Analysten sehen das Risiko eher in möglichen chinesischen Gegenmaßnahmen (China/Hongkong: 29 % des Umsatzes).",
-          "src": [
-            {
-              "n": "onvista",
-              "u": "https://onvista.de/news/2026/12-22-dax-setzt-aufwaertstrend-fort-us-chipbeschraenkungen-im-fokus-0-13-26595894"
-            },
-            {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/infineon-aktie-dax-verlierer-us-chipgesetz-sorgt-fuer-verkaufsdruck-wie-viel"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-22",
-          "title": "Merz lehnt Bund-Länder-Gruppe zur AfD-Prüfung ab – SPD-Länder protestieren",
-          "text": "Im Podcast „Machtwechsel“ sagte der Kanzler, eine solche Arbeitsgruppe werde es nicht geben. SPD-geführte Länder kritisierten das scharf; Ministerpräsidentin Schwesig kündigte Gespräche zwischen Merz und den Ländern an. Auch CSU-Fraktionschef Hoffmann nannte den Bund nicht den „Problemabladeplatz der Länder“; die Länder könnten selbst aktiv werden.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
-            },
-            {
-              "n": "audimax.de",
-              "u": "https://audimax.de/politik/wird-es-nicht-geben-merz-lehnt-arbeitsgruppe-zum-afd-verbot-ab/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-21",
-          "title": "DAX springt um 1,26 % auf 25.786,97 Punkte – Weihnachtsrally läuft",
-          "text": "Autowerte und Industrieaktien trieben den Index; MTU legte rund 7 % zu, Daimler Truck und Traton gewannen 5,3 % und 3,5 %. MDax +1,28 % auf 30.603,63, EuroStoxx 50 +0,65 %.",
-          "src": [
-            {
-              "n": "finanzen.net (dpa-AFX)",
-              "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-16127906"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-21",
-          "title": "AfD-Arbeitsgruppe: Dobrindt setzt auf Expertengremium aus sechs Richtern",
-          "text": "Der Innenminister lehnt die vom Bundesrat geforderte Bund-Länder-Gruppe ab, weil darin auch das AfD-regierte Sachsen-Anhalt säße. Zwölf von 16 Ländern hatten am Freitag dafür gestimmt.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101585022/afd-verbot-dobrindt-will-arbeitsgruppe-nicht-einberufen.html"
-            },
-            {
-              "n": "LTO-Presseschau",
-              "u": "https://lto.de/recht/presseschau/p/2026-12-21-bundesrat-arbeitsgruppe-afd-vorratsdatenspeicherung-bundestag-bundespraesidentin-basay-yildiz"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-21",
-          "title": "Linke nominiert Seda Basay-Yildiz als Bundespräsidentin",
-          "text": "Die Linke schickt die Rechtsanwältin ins Rennen um das Staatsoberhaupt, neben der Kandidatin Ilse Aigner von Union, SPD und Grünen. Die Wahl findet am 30. Januar 2027 statt.",
-          "src": [
-            {
-              "n": "LTO-Presseschau",
-              "u": "https://lto.de/recht/presseschau/p/2026-12-21-bundesrat-arbeitsgruppe-afd-vorratsdatenspeicherung-bundestag-bundespraesidentin-basay-yildiz"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-21",
-          "title": "Winteranfang: Weihnachtswetter bleibt mild, bis 14 Grad am zweiten Feiertag",
-          "text": "Am Heiligabend sind windiger Regen und 5 bis 10 Grad zu erwarten; weiße Weihnachten gibt es nach Meteorologen-Einschätzung nur in Höhenlagen. In München liegt die Chance bei höchstens 5 %.",
-          "src": [
-            {
-              "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101581902/schnee-zu-weihnachten-2026-wetter-kippt-laut-prognose-temperatursturz.html"
-            },
-            {
-              "n": "Abendzeitung München",
-              "u": "https://www.abendzeitung-muenchen.de/bayern/koennen-wir-uns-auf-weisse-weihnachten-freuen-wetter-experte-gibt-update-art-1180956"
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-110025921.html"
             }
           ]
         }
