@@ -1,39 +1,14 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-28T01:10:10+01:00",
+  "updated": "2026-12-28T19:01:01+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-27T20:15:00+01:00",
-      "title": "Darts-WM: Schindler – Ratajski (Runde 3)",
-      "note": "Alexandra Palace London"
-    },
     {
       "country": "pa",
       "start": "2026-12-28",
       "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
       "note": "40.000 Weihnachtstüten des IMA",
       "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-28",
-      "title": "Xetra: DAX-Handel startet wieder",
-      "note": "Nach der Weihnachtspause",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-28T13:45:00+01:00",
-      "title": "Darts-WM: Springer – Soutar (Runde 3)",
-      "note": "Alexandra Palace London"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-28T17:45:00+01:00",
-      "title": "Vierschanzentournee startet: Männer-Qualifikation Oberstdorf",
-      "note": "Frauen-Premiere: Quali 13:30, Wettkampf 15:15 Uhr"
     },
     {
       "country": "pa",
@@ -51,6 +26,13 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
+      "start": "2026-12-29",
+      "title": "Darts-WM: Hopp – Chisnall (Runde 3)",
+      "note": "Alexandra Palace London; Nachmittagsession ab 13:30 Uhr",
+      "allDay": true
+    },
+    {
+      "country": "de",
       "start": "2026-12-29T16:30:00+01:00",
       "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
       "note": "Zeit laut skispringen.com"
@@ -59,7 +41,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-29T20:15:00+01:00",
       "title": "Darts-WM: 3. Runde, Abendsession",
-      "note": "Sport1; Nachmittagsession ab 13:30 Uhr"
+      "note": "Sport1"
     },
     {
       "country": "pa",
@@ -746,39 +728,72 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Sonntag nach Weihnachten: AfD-Prüfstreit, Börse pausiert, Regen und Wind, Darts-WM Runde drei",
+      "tagline": "US-Schlag gegen Kuba, DAX sechsten Tag im Plus, Schindlers Neun-Darter, Sturmwarnungen",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-27T19:05:00+01:00",
+      "updated": "2026-12-28T19:01:01+01:00",
       "lead": {
-        "title": "AfD-Prüfung: Bundesrat, Dobrindt und Grüne ziehen in verschiedene Richtungen",
-        "text": "Im Streit um den Umgang mit der AfD gehen die Vorschläge weit auseinander: Der Bundesrat will eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt ein Richtergremium, die Grünen einen fraktionsübergreifenden Gruppenantrag im Bundestag. Kanzler Merz hält ein Verbotsverfahren für den falschen Weg. Wetterlich brachte eine Kaltfront Wind und Regen, die Börse ruhte, am Abend stand die Darts-WM mit Martin Schindler gegen Krzysztof Ratajski an."
+        "title": "Berlin mahnt nach US-Angriff auf Kuba zur Deeskalation",
+        "text": "Nach den US-Militärschlägen gegen Ziele in Kuba erklärte Regierungssprecher Kornelius, es lägen bislang keine hinreichenden Erkenntnisse für ein völkerrechtskonformes Eingreifen vor; Berlin setze auf Diplomatie. SPD-Chef Klingbeil und die Grünen sprachen von einem Völkerrechtsbruch, der CDU-Politiker Hardt äußerte Verständnis. An der Börse blieb der Schock aus: Der DAX legte zum sechsten Mal in Folge zu, Rüstungswerte wie Rheinmetall gewannen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss (letzter Handelstag, 23.12.)",
-          "value": "26.305,62",
-          "detail": "Sonntag kein Handel; Xetra öffnet am 28.12."
+          "label": "DAX-Schluss",
+          "value": "26.454,58",
+          "detail": "+0,57 %, sechster Gewinntag in Folge; Rekordhoch liegt bei 27.001,67"
         },
         {
-          "label": "Wetter am Sonntag",
-          "value": "4–10 °C",
-          "detail": "Kaltfront mit Regen, Schneefallgrenze im Süden um 700 m, stürmische Böen an Ostsee und Harz"
+          "label": "Rheinmetall",
+          "value": "+3,2 %",
+          "detail": "Stärkster DAX-Wert, Schlusskurs 850,60 € nach Kuba-Schlag"
         },
         {
-          "label": "Darts-WM Runde 3",
-          "value": "Schindler – Ratajski",
-          "detail": "Ansetzung am Abend im Alexandra Palace; Ergebnis lag bis Redaktionsschluss nicht vor"
+          "label": "Darts-WM",
+          "value": "Neun-Darter",
+          "detail": "Schindler schlug Ratajski 4:2 (Vortag); Springer scheiterte heute 1:4 an Soutar"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "today": true,
+          "title": "Bundesregierung zum US-Angriff auf Kuba: keine Erkenntnisse für Völkerrechtskonformität",
+          "text": "Regierungssprecher Kornelius mahnte, eine weitere Eskalation zu vermeiden, und verwies auf die UN-Charta. Klingbeil und Grüne sprachen von Völkerrechtsbruch, Unionspolitiker Hardt zeigte Verständnis.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/us-angriff-kuba-scharfe-kritik-111115625.html"
+            },
+            {
+              "n": "web.de",
+              "u": "https://web.de/magazine/politik/us-politik/verletzung-voelkerrechts-aggression-reaktionen-angriff-kuba-43091960"
+            },
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/trump-bombt-in-havanna-und-berlin-nimmt-es-zur-kenntnis-10741068"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Rüstungsexporte 2026 auf Rekordwert von über 20 Milliarden Euro",
+          "text": "Laut Wirtschaftsministerium wurden bis 3. Dezember Exporte über 20,71 Mrd. Euro genehmigt, nach 13,3 Mrd. im Vorjahr; der größte Teil ging in die Ukraine.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-27",
           "title": "AfD-Prüfung: Bundesrat, Dobrindt und Grüne mit unterschiedlichen Wegen",
           "text": "Der Bundesrat will mehrheitlich eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt ein Richtergremium. Die Grünen bereiten einen Gruppenantrag im Bundestag vor, Fraktionschefin Dröge spricht von einer Gewissensentscheidung; Kanzler Merz hält ein Verbotsverfahren für falsch.",
           "src": [
@@ -795,7 +810,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-27",
-          "today": true,
           "title": "Wadephul fordert von neuer israelischer Regierung schnelle Gaza-Hilfe",
           "text": "Außenminister Wadephul rief die neue israelische Regierung auf, die Hilfe für Gaza rasch umzusetzen.",
           "src": [
@@ -806,79 +820,19 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-26",
-          "title": "DGB: Bundesregierung schützt EU-Binnenmarkt zu wenig",
-          "text": "DGB-Chefin Fahimi wirft der Regierung Merz im Streit um den EU-Haushalt einen falschen Kurs vor.",
-          "src": [
-            {
-              "n": "Yahoo Nachrichten",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-060043981.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-25",
-          "title": "Steinmeier: Letzte Weihnachtsansprache als Bundespräsident",
-          "text": "Das ZDF sendete die Ansprache erstmals aus dem neuen Berliner Amtssitz; Steinmeier würdigte Ehrenamtliche und warb für Dankbarkeit gegen Hass.",
-          "src": [
-            {
-              "n": "Bundespräsident",
-              "u": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
-            },
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-22",
-          "title": "Geplanter Brandanschlag auf Rüstungsfirma in Südbaden vereitelt",
-          "text": "Zwei Männer wurden am 20. Dezember festgenommen und sitzen in Untersuchungshaft.",
-          "src": [
-            {
-              "n": "Rheinpfalz",
-              "u": "https://www.rheinpfalz.de/startseite_artikel,-anschlag-auf-r%C3%BCstungsfirma-vereitelt-zwei-festnahmen-_arid,5960703.html"
-            },
-            {
-              "n": "taz",
-              "u": "https://taz.de/Suedbaden/!6240559/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "today": true,
-          "title": "Sonntag ohne Börsenhandel: Xetra öffnet am Montag, am 30.12. ab 14 Uhr zu",
-          "text": "Letzter DAX-Schluss bleibt der vom 23.12. bei 26.305,62 Punkten (+7,4 % seit Jahresbeginn). Am Silvestertag bleibt Frankfurt geschlossen.",
+          "title": "DAX schließt 0,57 % höher bei 26.454,58 Punkten – sechster Gewinntag in Folge",
+          "text": "Trotz des US-Angriffs auf Kuba legten 30 der 40 Werte zu; Rheinmetall führte mit +3,2 %, BMW verlor 1,2 %. Der Index liegt gut 2 % unter seinem Rekordhoch.",
           "src": [
             {
-              "n": "Severint",
-              "u": "https://www.severint.net/2026/12/27/boersenmorgen-27-dezember-2026-14-boersengaenge-mumbai-hongkong/"
+              "n": "ARIVA.DE",
+              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
             },
             {
-              "n": "aktiencheck.de",
-              "u": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-23",
-          "title": "DAX schließt 1,41 % höher bei 26.305,62 Punkten – fünfter Gewinntag in Folge",
-          "text": "39 von 40 Werten legten zu, Rheinmetall führte; seit dem Tief vom 16.12. ergibt sich ein Plus von 6,2 %.",
-          "src": [
-            {
-              "n": "ariva.de",
-              "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+              "n": "finanzen.at",
+              "u": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-dax-zum-handelsende-fester-1036854667"
             }
           ]
         },
@@ -886,105 +840,126 @@ window.BRIEFING_DATA = {
           "cat": "eco",
           "date": "2026-12-23",
           "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte",
-          "text": "Das DIW sieht eine merkliche Abkühlung vor dem Jahreswechsel, Investitionen der Unternehmen kommen kaum voran; der Einkaufsmanagerindex gab nach, blieb aber über 50.",
+          "text": "Das DIW sieht eine merkliche Abkühlung vor dem Jahreswechsel; Investitionen der Unternehmen kommen kaum voran.",
           "src": [
             {
               "n": "Unternehmeredition",
               "u": "https://www.unternehmeredition.de/deutsche-konjunktur-kuehlt-zum-jahresende-wieder-ab/"
-            },
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-14",
+          "title": "Ifo senkt Wachstumsprognose bis 2028, Inflation soll 2027 auf 3,3 % steigen",
+          "text": "Für 2026 erwartet das ifo-Institut ein Minus von 210.000 Erwerbstätigen; die Arbeitslosenquote liegt bei 6,2 %.",
+          "src": [
             {
-              "n": "onvista",
-              "u": "https://www.onvista.de/news/2026/12-21-diw-deutsche-konjunktur-kuehlt-sich-vor-jahreswechsel-merklich-ab-0-20-26595426"
+              "n": "ms-aktuell",
+              "u": "https://ms-aktuell.de/welt/ifo-konjunkturprognose-14-12-2026/"
             }
           ]
         },
         {
           "cat": "spo",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "today": true,
-          "title": "Darts-WM, Runde drei: Schindler trifft am Abend auf Ratajski",
-          "text": "Martin Schindler (Weltranglisten-12.) spielt in London gegen Krzysztof Ratajski, der die Bilanz 7:3 anführt. Ein Ergebnis lag bis Redaktionsschluss nicht vor.",
-          "src": [
-            {
-              "n": "VAVEL",
-              "u": "https://www.vavel.com/en/more-sport/2026/12/27/1285235-martin-schindler-vs-krzysztof-ratajski-live-set-by-set-score-180s-and-world-darts-championship-.html"
-            },
-            {
-              "n": "sport.de",
-              "u": "https://www.sport.de/news/ne17570358/darts-wm-hier-laeuft-martin-schindler-vskrzysztof-ratajski-heutelive/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-23",
-          "title": "Darts-WM: Hopp deklassiert Nijman 3:0 mit WM-Rekordschnitt",
-          "text": "Max Hopp gewann mit 100,64 Punkten im Average und steht in Runde drei.",
-          "src": [
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/regional/hr/hr-klarer-sieg-gegen-nijman-max-hopp-stuermt-in-runde-drei-der-darts-wm-100.html"
-            },
-            {
-              "n": "Sport1",
-              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-ueberragend-starker-hopp-deklassiert-nijman"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-24",
-          "title": "Darts-WM: Schindler, Springer und Hopp in Runde drei",
-          "text": "Schindler schlug Sedlacek 3:0, Springer gewann 3:1 gegen Arihara.",
+          "title": "Darts-WM: Springer scheidet mit 1:4 gegen Soutar aus",
+          "text": "Alan Soutar gewann mit 99,41 Average klar; Niko Springer kam auf 87,54. Max Hopp spielt am Dienstag gegen Dave Chisnall um den Einzug ins Achtelfinale.",
           "src": [
             {
               "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html"
+              "u": "https://www.zdfheute.de/sport/darts-wm-runde-drei-niko-springer-ergebnis-100.html"
             },
             {
-              "n": "Sport1",
-              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-martin-schindler-stuermt-mit-spektakel-in-runde-drei"
+              "n": "kicker",
+              "u": "https://www.kicker.de/soutar-zu-stark-springer-enttaeuscht-und-scheidet-aus-1284605/artikel"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Vierschanzentournee: Pagnier gewinnt Frauen-Quali, Lindvik die der Männer",
+          "text": "Josephine Pagnier siegte in Oberstdorf vor Maruyama und Prevc; bei den Männern lag Marius Lindvik vorn, alle fünf Deutschen sind im Wettkampf, bester war Karl Geiger auf Rang 13.",
+          "src": [
+            {
+              "n": "skispringen.com",
+              "u": "https://www.skispringen.com/event/vierschanzentournee-oberstdorf-2026-2027-frauen/ergebnis/qualifikation-montag/"
+            },
+            {
+              "n": "Eurosport",
+              "u": "https://www.eurosport.de/skispringen/oberstdorf/2026/vierschanzentournee-heute-live-im-ticker-qualifikation-der-maenner-mit-raimund-und-wellinger-liveticker_lci50032701/liveevent.shtml"
             }
           ]
         },
         {
           "cat": "spo",
           "date": "2026-12-27",
-          "today": true,
-          "title": "Bundesliga in der Winterpause: Rückrunde startet am 8. Januar",
-          "text": "Die Pause dauert bis 7. Januar; am 8. Januar eröffnen Dortmund und Mainz um 20:30 Uhr den 15. Spieltag. Laut Quellen weichen einzelne Termine ab.",
+          "title": "Darts-WM: Schindler wirft Neun-Darter und zieht ins Achtelfinale ein",
+          "text": "Martin Schindler besiegte Krzysztof Ratajski 4:2; im Schlusssatz gelang ihm der erste Neun-Darter eines Deutschen bei einer WM.",
           "src": [
             {
-              "n": "Bundesliga.com",
-              "u": "https://www.bundesliga.com/en/bundesliga/news/winter-break-plans-2026-27-bayern-munich-dortmund-training-camp-friendlies-40472"
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html"
             },
             {
-              "n": "ligadaily.de",
-              "u": "https://ligadaily.de/bundesliga-termine-2026-27/"
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/sport/ueberblick/darts-wm-schindler-wirft-neun-darter-und-gewinnt-4-2-gegen-ratajski/70703497"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Winterpause: BVB hält an Schlotterbeck fest, Köln schließt El-Mala-Abgang aus",
+          "text": "Laut Fabrizio Romano bleibt Nico Schlotterbeck trotz Interesse von Manchester United mindestens bis zum Sommer; Kölns Präsident Stobbe schließt einen Winterwechsel von Said El Mala aus.",
+          "src": [
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/news/ne17571210/transfer-ticker-neues-zum-bvb-und-schlotterbeck/"
+            },
+            {
+              "n": "Sky Sport",
+              "u": "https://sport.sky.de/fussball/artikel/koeln-praesident-stobbe-spricht-machtwort-bei-said-el-mala-und-schliesst-winterwechsel-aus/13627844/34132"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "DWD warnt fast bundesweit vor Sturmböen, in Hochlagen Schnee und Glätte",
+          "text": "Stürmische Böen um 65 km/h an der See und im Bergland, auf dem Brocken und den Alpengipfeln bis etwa 105 km/h; zum Abend lässt der Wind nach. Höchstwerte 6 bis 12 Grad.",
+          "src": [
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101594742/wetter-in-deutschland-dwd-warnt-amtlich-orkanartige-boeen-und-schnee.html"
+            },
+            {
+              "n": "DWD",
+              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Silvesterwetter: kühler, Schauer, Schnee ab 400 bis 600 Metern",
+          "text": "Der DWD erwartet am 31. Dezember 3 bis 8 Grad, Sturmböen an der Nordsee und im Bergland.",
+          "src": [
+            {
+              "n": "nacionale.com",
+              "u": "https://www.nacionale.com/de/articles/wie-wird-das-wetter-an-silvester-2026-dwd-schnee-sturm-nordsee-neujahr"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-27",
-          "today": true,
-          "title": "Kaltfront bringt Wind und Regen, im Süden Schnee ab 700 Metern",
-          "text": "Laut wetter.com und MeteoNews gab es Regen vor allem im Süden und Südwesten, im Norden und Osten lockerte es auf; an Ostsee und Harz waren stürmische Böen möglich. Die Höchstwerte lagen bei etwa 4 bis 10 Grad.",
-          "src": [
-            {
-              "n": "wetter.com",
-              "u": "https://www.wetter.com/news/wetterbericht-fuer-morgen-sonntag-27-dezember-2026-kaltfront-zieht-durch-regen-im-sueden-und-osten-bayerns-vom-muensterland-bis-in-die-lausitz-meist-trocken_aid_6b2f66b712bd59978702253a.html"
-            },
-            {
-              "n": "MeteoNews",
-              "u": "https://meteonews.de/de/Wetter/G2886242/K%C3%B6ln"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "today": true,
           "title": "Silvester: kein bundesweites Böllerverbot, aber Verbotszonen in mehreren Städten",
           "text": "Dobrindt erwartet kein generelles Verbot; Köln, Frankfurt, München und Nürnberg haben lokale Zonen. Der Nabu spricht sich erstmals für eine Länderöffnungsklausel aus.",
           "src": [
