@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-27T19:05:00+01:00",
+  "updated": "2026-12-28T01:10:10+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-27",
-      "title": "Kanal: Tiefgang sinkt auf 49 Fuß",
-      "note": "Neopanamax-Schleusen",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-27T20:15:00+01:00",
@@ -41,6 +34,13 @@ window.BRIEFING_DATA = {
       "start": "2026-12-28T17:45:00+01:00",
       "title": "Vierschanzentournee startet: Männer-Qualifikation Oberstdorf",
       "note": "Frauen-Premiere: Quali 13:30, Wettkampf 15:15 Uhr"
+    },
+    {
+      "country": "pa",
+      "start": "2026-12-28",
+      "title": "Guna Yala: Schiffsverkehr ausgesetzt",
+      "note": "Sektoren 2, 3 und 4, Wetterlage",
+      "allDay": true
     },
     {
       "country": "pa",
@@ -169,39 +169,176 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Vetos von Mulino, Kanal-Tiefgang sinkt auf 49 Fuß, Bananenexporte +34 %, Verkehrsbilanz nach Weihnachten",
+      "tagline": "Mulino koordiniert Hilfe für Südamerika, Kanal-Tiefgang 49 Fuß, IWF mahnt Banken, Beben bei Macaracas",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-26T19:10:15-05:00",
+      "updated": "2026-12-27T19:10:10-05:00",
       "lead": {
-        "title": "Mulino stoppt fünf Gesetze – Kanal stellt sich auf Trockenheit ein",
-        "text": "Am zweiten Weihnachtstag schickte Präsident Mulino fünf Gesetzentwürfe, darunter die Karnevalsförderung, unsigniert an die Asamblea zurück. Wirtschaftlich dominierte der Kanal: Ab Sonntag gilt für Neopanamax-Schiffe ein Tiefgang von 49 Fuß, die 34 Transits pro Tag bleiben vorerst. Die Feiertagsbilanz fiel mit drei Verkehrstoten und einem tödlichen Schusswechsel in El Chorrillo gemischt aus."
+        "title": "Mulino organisiert Hilfe für Flutopfer – Kanal drosselt Tiefgang",
+        "text": "Am Sonntag kündigte Präsident Mulino an, Hilfe für Peru, Ecuador und Paraguay nach El-Niño-Überschwemmungen zu koordinieren. Zugleich gilt im Kanal seit heute 49 Fuß Tiefgang, und der IWF mahnte schärfere Bankenaufsicht an. Im Landesinneren blieb die Erdbebenserie um Macaracas ein Thema."
       },
       "stats": [
         {
-          "label": "Verkehrstote an Weihnachten",
-          "value": "3",
-          "detail": "Jahresbilanz: 366"
+          "label": "Beben in 7 Tagen",
+          "value": "36",
+          "detail": "Heute: M 3,7 bei Macaracas"
         },
         {
-          "label": "Banane exportfähig 2026",
-          "value": "2,48 Mio. Kisten",
-          "detail": "+34 % ggü. 2025 (1,86 Mio.)"
+          "label": "Überfällige Bankkredite",
+          "value": "11,7 %",
+          "detail": "Oktober 2026 (Vorjahr 11,5 %)"
         },
         {
-          "label": "Kanal-Transits pro Tag",
-          "value": "34",
-          "detail": "Tiefgang ab 27.12.: 49 Fuß"
+          "label": "Besucher Jan–Sep",
+          "value": "2,55 Mio.",
+          "detail": "+18,7 % ggü. Vorjahr"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "today": true,
+          "title": "Mulino koordiniert Hilfe für Peru, Ecuador und Paraguay",
+          "text": "Der Präsident beauftragte per Nachricht auf X das Regierungsministerium und Sinaproc, Hilfe für die von El-Niño-Überschwemmungen betroffenen Länder zu organisieren. Art und Termin der Hilfe sind noch offen; das Außenministerium sprach Paraguay zudem sein Beileid aus.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/27/panama-gestionara-ayuda-para-peru-ecuador-y-paraguay-ante-emergencias-por-el-nino/"
+            },
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/panama-enviara-ayuda-humanitaria-a-peru-ecuador-y-paraguay-ante-emergencias-naturales-AI28203838"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Mar-a-Lago-Treffen: nur drei von 14 Staatschefs bestätigt",
+          "text": "Zum Abendessen am 29. Dezember vor dem Treffen „Escudo de las Américas“ haben bislang nur drei der 14 eingeladenen lateinamerikanischen Präsidenten zugesagt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Neue Regeln für Aquakultur: Konzessionen bis 20 Jahre",
+          "text": "Das Exekutivdekret 20 vom 24. Dezember regelt die Branche, mit Konzessionen bis zu 20 Jahren und zehn Jahren Karenz beim Canon, um Investitionen und Jobs anzuziehen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/27/panama-establece-nuevas-reglas-para-la-acuicultura-con-incentivos-para-atraer-inversiones-y-generar-empleos/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "IWF mahnt schärfere Bankenaufsicht an",
+          "text": "Der IWF sieht Risiken bei Bau-, Hypotheken- und Konsumkrediten. Laut Bankenaufsicht waren im Oktober 11,7 % des Kreditportfolios überfällig (Vorjahr 11,5 %).",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/27/el-fmi-pide-reforzar-la-vigilancia-bancaria-en-panama-ante-los-riesgos-en-construccion-hipotecas-y-prestamos-de-consumo/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Tourismus: 2,55 Mio. Besucher bis September (+18,7 %)",
+          "text": "Panamá empfing von Januar bis September 2.548.388 Besucher und liegt damit vor Costa Rica (2,31 Mio., +4,8 %).",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Kanal: Tiefgang seit heute 49 Fuß, Ziel 44 Fuß bis Mai",
+          "text": "Wegen des trockensten Novembers der Kanalgeschichte gilt ab heute 49 Fuß; die ACP schließt eine Senkung von 34 auf 32 Transits pro Tag für Januar/Februar nicht aus.",
+          "src": [
+            {
+              "n": "Hub Panamá",
+              "u": "https://www.hub.com.pa/canal-de-panama-disminuira-el-calado-hasta-49-pies-y-no-descarta-reduccion-de-transitos-diarios/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Erdbeben der Stärke 3,7 bei Macaracas – 36 Beben in einer Woche",
+          "text": "Das Geoforschungsinstitut registrierte vom 21. bis 27. Dezember 36 Beben, vor allem bei Tonosí, Macaracas, Ocú und Soná.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/27/vuelve-a-temblar-la-frontera-entre-panama-y-colombia-mientras-persiste-la-actividad-sismica-en-las-provincias-centrales/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/temblor-panama-este-domingo-instituto-geociencias-reporta-nuevo-evento-sismico-n6102414"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Guna Yala setzt Schiffsverkehr am 27. und 28. Dezember aus",
+          "text": "Wegen schlechten Wetters ruht der See-Personen- und Frachtverkehr in den Sektoren 2, 3 und 4.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Arraiján untersagt Mahnwache zum Jahrestag des Abrisses",
+          "text": "Die Bürgermeisterin genehmigte die geplante „Vigilia Pacífica“ im Parque Mirador de las Américas nicht; sie wurde abgesagt.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-27",
+          "today": true,
+          "title": "Festnahme: Mann überfuhr Ex-Partnerin an Heiligabend",
+          "text": "Der 32-Jährige soll seine Ex-Partnerin in Panamá Este zweimal angefahren haben.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/27/detienen-en-panama-a-un-hombre-que-presuntamente-atropello-dos-veces-a-su-expareja-durante-la-nochebuena/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-26",
           "title": "Mulino schickt fünf Gesetzentwürfe zurück an die Asamblea",
           "text": "Der Präsident gab fünf Projekte als „verfassungswidrig und unzweckmäßig“ unsigniert zurück, darunter Staatshilfe für Karnevalsvereine, die Eingliederung von Vorschuleinrichtungen ins Bildungsministerium und die Physiotherapie-Regulierung. Die Asamblea muss nun über das weitere Vorgehen entscheiden.",
           "src": [
@@ -218,24 +355,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-26",
-          "today": true,
-          "title": "Kanal: Tiefgang sinkt ab 27.12. auf 49 Fuß, 34 Transits bleiben",
-          "text": "Nach dem trockensten November der Geschichte begrenzt die ACP Neopanamax-Schiffe ab Sonntag auf 49 Fuß. Die täglichen Transits bleiben vorerst bei 34; eine Senkung auf 32 ist für Januar/Februar 2027 im Gespräch.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/canal-reducira-a-32-los-transitos-diarios-tras-registrar-el-noviembre-mas-seco-de-su-historia/"
-            },
-            {
-              "n": "Transporte.mx",
-              "u": "https://transporte.mx/canal-de-panama-reduce-calado-a-49-pies-desde-el-27-de-diciembre/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-26",
-          "today": true,
           "title": "Bananenexport wächst 2026 um 34 %",
           "text": "Laut Agrarministerium MIDA stieg die exportfähige Produktion von 1,86 auf rund 2,48 Mio. Kisten. Newsroom Panama weist darauf hin, dass Zahlen aus Bocas del Toro höher liegen und die Differenz ungeklärt ist.",
           "src": [
@@ -252,7 +371,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-26",
-          "today": true,
           "title": "Weihnachten fordert drei Verkehrstote, 366 im Jahr",
           "text": "Bei Unfällen an den Feiertagen starben drei Menschen (zwei Kollisionen, ein Fußgänger); die Jahresbilanz liegt damit bei 366 Verkehrstoten.",
           "src": [
@@ -269,7 +387,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-26",
-          "today": true,
           "title": "Schusswechsel in El Chorrillo: ein Toter, zwei Polizisten verletzt",
           "text": "Bei einer Fahrzeugkontrolle schossen Insassen eines Taxis auf Beamte; ein Verdächtiger starb, drei weitere wurden festgenommen. In Colón stieg die Zahl der Morde im Dezember auf zehn.",
           "src": [
@@ -282,7 +399,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-26",
-          "today": true,
           "title": "Neues Gesetz: Medikamente bei seltenen Krankheiten kostenlos",
           "text": "Medikamente, Material und Hilfsmittel für Patienten mit seltenen Erkrankungen werden in öffentlichen Gesundheitseinrichtungen künftig gratis abgegeben.",
           "src": [
@@ -357,50 +473,6 @@ window.BRIEFING_DATA = {
             {
               "n": "TVN",
               "u": "https://www.tvn-2.com/nacionales/transportistas-advierten-aumentar-fletes-si-no-aprueba-subsidio-diesel_1_2276418.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-21",
-          "title": "Panamá beendet zwei Jahre im UN-Sicherheitsrat",
-          "text": "Mulino dankte dem Team: „Culminamos nuestra misión“. Das Mandat endet am 31. Dezember, Panamá bot sich zugleich als internationaler Vermittler an; Außenminister Martínez-Acha traf Guterres in New York.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/culminamos-nuestra-mision-mulino-destaca-papel-de-panama-en-el-consejo-de-seguridad-de-la-onu-HK28118395"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/21/panama-cierra-su-periodo-como-miembro-no-permanente-del-consejo-de-seguridad/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-21",
-          "title": "Mulino reist zum Treffen „Escudo de las Américas“ in Trumps Club",
-          "text": "Der Präsident nimmt am 29. Dezember in Mar-a-Lago an einem regionalen Sicherheitsforum auf Einladung von Donald Trump teil.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/america/agencias/2026/12/21/el-presidente-de-panama-asistira-a-reunion-del-escudo-de-las-americas-en-el-club-de-trump/"
-            },
-            {
-              "n": "Prensa Latina",
-              "u": "https://prensa-latina.cu/2026/12/21/presidente-panameno-asistira-a-foro-regional-sobre-seguridad-en-eeuu"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-21",
-          "title": "Vier Ex-Beamte der Cortizo-Regierung in anderes Gefängnis verlegt",
-          "text": "Sie gehören zu 17 Häftlingen, die nach El Renacer verlegt wurden; ihnen wird mutmaßliche unerklärte Bereicherung vorgeworfen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/21/cambian-de-prision-a-exfuncionarios-acusados-de-presunto-enriquecimiento-injustificado-en-panama/"
             }
           ]
         },
@@ -501,18 +573,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Estrella de Panamá",
               "u": "https://www.laestrella.com.pa/economia/amazon-web-services-abrira-oficinas-en-panama-en-2027-EI28138084"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-21",
-          "title": "Kupfermine: Regierungskommission führt Dialog in Guásimo",
-          "text": "Die interministerielle Kommission sprach mit Anwohnern in Guásimo (Colón) über die Zukunft der Mine. Eine Entscheidung zur Wiedereröffnung gibt es laut Telemetro nicht.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/futuro-la-mina-cobre-autoridades-llevan-el-dialogo-la-comunidad-guasimo-n6102003"
             }
           ]
         },
@@ -677,46 +737,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Infobae",
               "u": "https://www.infobae.com/panama/2026/12/22/panama-activa-su-sistema-de-salud-publica-para-afrontar-emergencias-durante-la-navidad-y-el-ano-nuevo/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-21",
-          "title": "CSS warnt: Angehörige lassen Senioren in Kliniken zurück",
-          "text": "Nach 48–72 Stunden ohne Abholung stabilisierter Patienten wird ein Verdachtsfall auf Misshandlung gemeldet; Fälle von Misshandlung Älterer stiegen 2026 um 27 %.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/21/the-abandonment-of-elderly-adults-in-hospitals-panamas-css-sends-a-warning/"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/21/fiestas-de-fin-de-ano-elevan-en-panama-el-riesgo-de-abandono-de-los-adultos-mayores-en-los-hospitales/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-21",
-          "title": "Über 20 Menschen vor Taboga aus Seenot gerettet",
-          "text": "Badegäste und Anwohner halfen den Insassen eines Boots, das bei starkem Wellengang im Pazifik in Not geriet.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/21/rescatan-a-mas-de-20-personas-que-viajaban-en-una-embarcacion-que-sufrio-un-percance-por-fuerte-oleaje-en-el-pacifico-panameno/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-21",
-          "title": "Zwei neue Dialyse-Einheiten eröffnet",
-          "text": "Panamá baut die Nierenversorgung mit zwei zusätzlichen Hämodialyse-Einheiten aus.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/21/panama-fortalece-la-atencion-renal-con-dos-nuevas-unidades-de-hemodialisis/"
             }
           ]
         }
