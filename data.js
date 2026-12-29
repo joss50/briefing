@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-29T01:10:07+01:00",
+  "updated": "2026-12-29T19:12:00+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -12,22 +12,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-29",
-      "title": "Darts-WM: Hopp – Chisnall (Runde 3)",
-      "note": "Alexandra Palace London; Nachmittagsession ab 13:30 Uhr",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-29T16:30:00+01:00",
-      "title": "Vierschanzentournee: Männer-Auftaktspringen Oberstdorf",
-      "note": "Zeit laut skispringen.com"
-    },
-    {
-      "country": "de",
       "start": "2026-12-29T20:15:00+01:00",
-      "title": "Darts-WM: 3. Runde, Abendsession",
-      "note": "Sport1"
+      "title": "Darts-WM: Achtelfinale, u. a. van Gerwen – Joyce",
+      "note": "Abendsession, Sport1; Littler – Dekker laut Spielplan 23:15 Uhr"
     },
     {
       "country": "pa",
@@ -80,7 +67,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2026-12-31",
       "title": "Silvester",
-      "note": "Jahreswechsel; Stromsteuersenkung und Spritpreisdeckel ab 1.1.",
+      "note": "Jahreswechsel; Sturmböen an Nordsee und im Bergland erwartet",
       "allDay": true
     },
     {
@@ -100,8 +87,8 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2027-01-01",
-      "title": "Stromsteuersenkung gilt; Spritpreisdeckel soll starten",
-      "note": "Bundesrat billigte beides am 18.12.",
+      "title": "Mindestlohn 14,60 €, Stromsteuersenkung; Spritpreisdeckel soll starten",
+      "note": "Bundesrat billigte Stromsteuer und Deckel am 18.12.",
       "allDay": true
     },
     {
@@ -745,39 +732,76 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "US-Schlag gegen Kuba, DAX sechsten Tag im Plus, Schindlers Neun-Darter, Sturmwarnungen",
+      "tagline": "US-Angriff auf Kuba im UN-Sicherheitsrat, DAX im ruhigen Plus, Tournee-Fehlstart, Hauseinsturz Leverkusen",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-28T19:01:01+01:00",
+      "updated": "2026-12-29T19:12:00+01:00",
       "lead": {
-        "title": "Berlin mahnt nach US-Angriff auf Kuba zur Deeskalation",
-        "text": "Nach den US-Militärschlägen gegen Ziele in Kuba erklärte Regierungssprecher Kornelius, es lägen bislang keine hinreichenden Erkenntnisse für ein völkerrechtskonformes Eingreifen vor; Berlin setze auf Diplomatie. SPD-Chef Klingbeil und die Grünen sprachen von einem Völkerrechtsbruch, der CDU-Politiker Hardt äußerte Verständnis. An der Börse blieb der Schock aus: Der DAX legte zum sechsten Mal in Folge zu, Rüstungswerte wie Rheinmetall gewannen."
+        "title": "Kuba-Krise: Druck auf Merz wächst, UN-Sicherheitsrat berät",
+        "text": "Nach dem US-Angriff auf Kuba verlangen Grüne und Linke vom Kanzler eine klare Verurteilung; die Bundesregierung hatte das Vorgehen zuvor kritisiert, die Union zeigt Verständnis für US-Sicherheitsbedenken. Der UN-Sicherheitsrat kam auf Antrag Chinas und Russlands zusammen. An der Börse blieb es ruhig: Der DAX schloss 0,15 % im Plus bei 26.493,64 Punkten."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "26.454,58",
-          "detail": "+0,57 %, sechster Gewinntag in Folge; Rekordhoch liegt bei 27.001,67"
+          "value": "26.493,64",
+          "detail": "+0,15 %, höchster Stand seit Mitte November; Rekordhoch 27.001,67"
         },
         {
-          "label": "Rheinmetall",
-          "value": "+3,2 %",
-          "detail": "Stärkster DAX-Wert, Schlusskurs 850,60 € nach Kuba-Schlag"
+          "label": "Vierschanzentournee",
+          "value": "Lindvik 308,4",
+          "detail": "Auftaktsieg in Oberstdorf; bester Deutscher Geiger nur auf Rang 16"
         },
         {
-          "label": "Darts-WM",
-          "value": "Neun-Darter",
-          "detail": "Schindler schlug Ratajski 4:2 (Vortag); Springer scheiterte heute 1:4 an Soutar"
+          "label": "Leverkusen",
+          "value": "2 Tote, 6 Vermisste",
+          "detail": "Hauseinsturz nach Explosion; über 300 Einsatzkräfte im Einsatz"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "today": true,
+          "title": "Grüne und Linke fordern von Merz klare Worte zum US-Angriff auf Kuba",
+          "text": "Fraktionschefin Dröge verlangt, Merz solle den Völkerrechtsbruch klar benennen; die Grünen kritisieren, der Kanzler lasse „die Pressestelle die Arbeit machen“. Die Union zeigt Verständnis für US-Sicherheitsbedenken, die SPD sieht einen Völkerrechtsverstoß.",
+          "src": [
+            {
+              "n": "ZDFheute-Liveblog",
+              "u": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+            },
+            {
+              "n": "nd-aktuell",
+              "u": "https://nd-aktuell.de/artikel/1204861.us-angriff-auf-kuba-linke-und-gruene-fordern-klare-reaktion-von-merz.html"
+            },
+            {
+              "n": "Berlin Morgen",
+              "u": "https://berlinmorgen.de/2026/12/28/deutsche-koalition-uneinig-ueber-trumps-militaerschlag-gegen-kuba/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "UN-Sicherheitsrat berät über Kuba – Guterres verurteilt US-Angriffe",
+          "text": "Auf Antrag Chinas und Russlands kam der Rat um 16 Uhr zur Dringlichkeitssitzung zusammen. Die EU-Spitze mahnte zur Zurückhaltung; die Bundesregierung kritisierte das US-Vorgehen und erließ laut Bericht eine Reisewarnung für Kuba.",
+          "src": [
+            {
+              "n": "derStandard",
+              "u": "https://www.derstandard.at/story/3000000356187/usa-nach-milit228rschlag-gegen-kuba-unter-druck?rank=1"
+            },
+            {
+              "n": "ORF",
+              "u": "https://orf.at/stories/3452241/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-28",
           "title": "Bundesregierung zum US-Angriff auf Kuba: keine Erkenntnisse für Völkerrechtskonformität",
           "text": "Regierungssprecher Kornelius mahnte, eine weitere Eskalation zu vermeiden, und verwies auf die UN-Charta. Klingbeil und Grüne sprachen von Völkerrechtsbruch, Unionspolitiker Hardt zeigte Verständnis.",
           "src": [
@@ -798,7 +822,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-28",
-          "today": true,
           "title": "Rüstungsexporte 2026 auf Rekordwert von über 20 Milliarden Euro",
           "text": "Laut Wirtschaftsministerium wurden bis 3. Dezember Exporte über 20,71 Mrd. Euro genehmigt, nach 13,3 Mrd. im Vorjahr; der größte Teil ging in die Ukraine.",
           "src": [
@@ -838,49 +861,108 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "eco",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "today": true,
-          "title": "DAX schließt 0,57 % höher bei 26.454,58 Punkten – sechster Gewinntag in Folge",
-          "text": "Trotz des US-Angriffs auf Kuba legten 30 der 40 Werte zu; Rheinmetall führte mit +3,2 %, BMW verlor 1,2 %. Der Index liegt gut 2 % unter seinem Rekordhoch.",
+          "title": "DAX schließt 0,15 % höher bei 26.493,64 Punkten – ruhiger Jahresend-Handel",
+          "text": "Bei sehr geringen Umsätzen stieg der Index auf den höchsten Stand seit Mitte November; MDax +0,61 % auf 31.508,50. Der Kuba-Angriff belastete die Märkte kaum, Rüstungswerte wie Rheinmetall legten zu.",
           "src": [
             {
-              "n": "ARIVA.DE",
-              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022"
+              "n": "finanzen.net",
+              "u": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-liegt-zum-ende-des-dienstagshandels-im-plus-16136936"
             },
             {
-              "n": "finanzen.at",
-              "u": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-dax-zum-handelsende-fester-1036854667"
+              "n": "ARIVA.DE (dpa-AFX)",
+              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-jahresendrally-auf-12253814"
             }
           ]
         },
         {
           "cat": "eco",
-          "date": "2026-12-23",
-          "title": "DIW-Barometer fällt im Dezember auf 95,1 Punkte",
-          "text": "Das DIW sieht eine merkliche Abkühlung vor dem Jahreswechsel; Investitionen der Unternehmen kommen kaum voran.",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "Verband warnt: Sprit könnte ab Neujahr 30 Cent teurer werden",
+          "text": "Laut dpa-Meldung rechnet ein Verband zum Jahreswechsel mit deutlich höheren Spritpreisen.",
           "src": [
             {
-              "n": "Unternehmeredition",
-              "u": "https://www.unternehmeredition.de/deutsche-konjunktur-kuehlt-zum-jahresende-wieder-ab/"
+              "n": "boersennews (dpa)",
+              "u": "https://boersennews.de/nachrichten/artikel/dpa/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden/5406513"
             }
           ]
         },
         {
           "cat": "eco",
-          "date": "2026-12-14",
-          "title": "Ifo senkt Wachstumsprognose bis 2028, Inflation soll 2027 auf 3,3 % steigen",
-          "text": "Für 2026 erwartet das ifo-Institut ein Minus von 210.000 Erwerbstätigen; die Arbeitslosenquote liegt bei 6,2 %.",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "Neujahr 2027: Mindestlohn steigt auf 14,60 Euro, Minijob-Grenze auf 633 Euro",
+          "text": "Zum 1. Januar steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro; die Mindestzuzahlung für Medikamente soll von 5 auf 7,50 Euro steigen.",
           "src": [
             {
-              "n": "ms-aktuell",
-              "u": "https://ms-aktuell.de/welt/ifo-konjunkturprognose-14-12-2026/"
+              "n": "Bundesregierung",
+              "u": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            },
+            {
+              "n": "Verbraucherzentrale NRW",
+              "u": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "Vierschanzentournee: Lindvik gewinnt Auftakt in Oberstdorf, DSV-Adler ohne Top 15",
+          "text": "Marius Lindvik siegte mit 308,4 Punkten vor Domen Prevc (294,5) und Stephan Embacher (280). Bester Deutscher war Karl Geiger auf Rang 16 – erstmals in 75 Tournee-Jahren kein DSV-Springer unter den ersten 15.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+            },
+            {
+              "n": "kicker",
+              "u": "https://www.kicker.de/lindvik-gewinnt-auftaktspringen-in-oberstdorf-kein-dsv-adler-in-top-10-1284624/artikel"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "Darts-WM: Max Hopp verpasst Achtelfinale mit 2:4 gegen Chisnall",
+          "text": "Der deutsche Rekordteilnehmer scheiterte zum wiederholten Mal in Runde drei; mit Martin Schindler ist nur noch ein Deutscher im Turnier.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/darts-wm-dritte-runde-max-hopp-dave-chisnall-100.html"
+            },
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-thriller-wm-lauf-von-max-hopp-gestoppt"
             }
           ]
         },
         {
           "cat": "spo",
           "date": "2026-12-28",
-          "today": true,
+          "title": "Vierschanzentournee der Frauen: Kvandal gewinnt historische Premiere, Freitag Fünfte",
+          "text": "Eirin Maria Kvandal siegte in Oberstdorf mit 294,8 Punkten vor Nika Prevc und Nozomi Maruyama; beste Deutsche wurde Selina Freitag auf Rang 5.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/skispringen/kvandal-gewinnt-auftaktspringen-in-oberstdorf,audio-vst-frauen-oberstdorf-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-28",
           "title": "Darts-WM: Springer scheidet mit 1:4 gegen Soutar aus",
           "text": "Alan Soutar gewann mit 99,41 Average klar; Niko Springer kam auf 87,54. Max Hopp spielt am Dienstag gegen Dave Chisnall um den Einzug ins Achtelfinale.",
           "src": [
@@ -891,23 +973,6 @@ window.BRIEFING_DATA = {
             {
               "n": "kicker",
               "u": "https://www.kicker.de/soutar-zu-stark-springer-enttaeuscht-und-scheidet-aus-1284605/artikel"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-28",
-          "today": true,
-          "title": "Vierschanzentournee: Pagnier gewinnt Frauen-Quali, Lindvik die der Männer",
-          "text": "Josephine Pagnier siegte in Oberstdorf vor Maruyama und Prevc; bei den Männern lag Marius Lindvik vorn, alle fünf Deutschen sind im Wettkampf, bester war Karl Geiger auf Rang 13.",
-          "src": [
-            {
-              "n": "skispringen.com",
-              "u": "https://www.skispringen.com/event/vierschanzentournee-oberstdorf-2026-2027-frauen/ergebnis/qualifikation-montag/"
-            },
-            {
-              "n": "Eurosport",
-              "u": "https://www.eurosport.de/skispringen/oberstdorf/2026/vierschanzentournee-heute-live-im-ticker-qualifikation-der-maenner-mit-raimund-und-wellinger-liveticker_lci50032701/liveevent.shtml"
             }
           ]
         },
@@ -928,89 +993,57 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-28",
-          "today": true,
-          "title": "Winterpause: BVB hält an Schlotterbeck fest, Köln schließt El-Mala-Abgang aus",
-          "text": "Laut Fabrizio Romano bleibt Nico Schlotterbeck trotz Interesse von Manchester United mindestens bis zum Sommer; Kölns Präsident Stobbe schließt einen Winterwechsel von Said El Mala aus.",
-          "src": [
-            {
-              "n": "sport.de",
-              "u": "https://www.sport.de/news/ne17571210/transfer-ticker-neues-zum-bvb-und-schlotterbeck/"
-            },
-            {
-              "n": "Sky Sport",
-              "u": "https://sport.sky.de/fussball/artikel/koeln-praesident-stobbe-spricht-machtwort-bei-said-el-mala-und-schliesst-winterwechsel-aus/13627844/34132"
-            }
-          ]
-        },
-        {
           "cat": "soc",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "today": true,
-          "title": "DWD warnt fast bundesweit vor Sturmböen, in Hochlagen Schnee und Glätte",
-          "text": "Stürmische Böen um 65 km/h an der See und im Bergland, auf dem Brocken und den Alpengipfeln bis etwa 105 km/h; zum Abend lässt der Wind nach. Höchstwerte 6 bis 12 Grad.",
+          "title": "Leverkusen: Nach Hauseinsturz zwei Tote, sechs Vermisste – Ermittlungen gegen Bewohner",
+          "text": "Das vierstöckige Haus mit acht Wohnungen war am Montagmorgen nach einer Explosion eingestürzt; über 300 Einsatzkräfte suchen weiter nach Überlebenden. Gegen einen 56-jährigen Bewohner wird ermittelt.",
           "src": [
+            {
+              "n": "tt.com",
+              "u": "https://www.tt.com/artikel/30950013/zwei-tote-sechs-vermisste-ermittlungen-gegen-bewohner-nach-explosion-in-leverkusen"
+            },
             {
               "n": "t-online",
-              "u": "https://www.t-online.de/nachrichten/panorama/wetter/id_101594742/wetter-in-deutschland-dwd-warnt-amtlich-orkanartige-boeen-und-schnee.html"
-            },
-            {
-              "n": "DWD",
-              "u": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+              "u": "https://koeln.t-online.de/region/koeln/id_101595698/haus-explosion-in-leverkusen-tote-identifiziert-zwei-tote-identifiziert.html"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "today": true,
-          "title": "Silvesterwetter: kühler, Schauer, Schnee ab 400 bis 600 Metern",
-          "text": "Der DWD erwartet am 31. Dezember 3 bis 8 Grad, Sturmböen an der Nordsee und im Bergland.",
-          "src": [
-            {
-              "n": "nacionale.com",
-              "u": "https://www.nacionale.com/de/articles/wie-wird-das-wetter-an-silvester-2026-dwd-schnee-sturm-nordsee-neujahr"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "title": "Silvester: kein bundesweites Böllerverbot, aber Verbotszonen in mehreren Städten",
-          "text": "Dobrindt erwartet kein generelles Verbot; Köln, Frankfurt, München und Nürnberg haben lokale Zonen. Der Nabu spricht sich erstmals für eine Länderöffnungsklausel aus.",
+          "title": "Start des Feuerwerkverkaufs: lange Schlangen, erste Unfälle, Zoll-Funde an der Grenze",
+          "text": "In Lübeck und Weinstadt kam es bereits zu Zwischenfällen. Die niederländische Polizei beschlagnahmte an der Grenze über 600 kg Böller; Berlin setzt 4.000 Polizisten ein und weist nur drei Verbotszonen aus.",
           "src": [
             {
               "n": "Yahoo Nachrichten",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-27-dezem-2026-060043995.html"
+              "u": "https://de.nachrichten.yahoo.com/war-unmenschlich-heute-b%C3%B6llerverkauf-startet-113800418.html"
             },
             {
-              "n": "Joyn Newstime",
-              "u": "https://newstime.joyn.de/themen/panorama/silvester2026-wann-beim-feuerwerk-ein-bussgeld-droht-233817"
+              "n": "Tagesspiegel",
+              "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-silvester-niederlandische-polizei-beschlagnahmt-boller-an-der-grenze-16460843.html"
+            },
+            {
+              "n": "aktien.news",
+              "u": "https://www.aktien.news/verkaufsstart-fur-silvesterfeuerwerk-erste-unfalle-und-scharfe-grenzkontrollen"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-26",
-          "title": "Rückreiseverkehr: ADAC und Bahn erwarten volle Straßen und Züge",
-          "text": "Der ADAC nannte A1, A3, A7 und A8 als staugefährdet; die Bahn rechnet mit rund 5 % mehr Fernverkehrsreisenden als 2025.",
+          "date": "2026-12-29",
+          "today": true,
+          "title": "Silvesterwetter: wechselhaft und windig, Prognosen zu Schnee uneinheitlich",
+          "text": "Der DWD warnt vor Sturmböen an der Nordsee und im Bergland, dazu Schauer; Berliner Medien kündigen einen Kälteeinbruch mit Schnee ab etwa 400 Metern an.",
           "src": [
             {
-              "n": "hessenschau",
-              "u": "https://www.hessenschau.de/panorama/verkehr-vor-weihnachten-bahn-erwartet-volle-zuege-adac-warnt-vor-staus-v1,reiseverkehr-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-26",
-          "title": "Schüsse in Therme in Bad Saarow – Mann schwer verletzt",
-          "text": "Die Täter sind laut Meldung noch flüchtig.",
-          "src": [
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109"
+            },
             {
-              "n": "Yahoo Nachrichten",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-26-dezem-2026-110025921.html"
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/silvesterwetter-in-deutschland-bringt-schauer-und-kurze-gewitter/70708780"
             }
           ]
         }
