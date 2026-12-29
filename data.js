@@ -1,22 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-28T19:01:01+01:00",
+  "updated": "2026-12-29T01:10:07+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-28",
-      "title": "Naviferia in Victoriano Lorenzo (Abschluss 2026)",
-      "note": "40.000 Weihnachtstüten des IMA",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-28",
-      "title": "Guna Yala: Schiffsverkehr ausgesetzt",
-      "note": "Sektoren 2, 3 und 4, Wetterlage",
-      "allDay": true
-    },
     {
       "country": "pa",
       "start": "2026-12-29",
@@ -108,7 +94,7 @@ window.BRIEFING_DATA = {
       "country": "pa",
       "start": "2027-01-01",
       "title": "Dieselsubvention: Frist für Umschichtung",
-      "note": "Ohne Asamblea-Beschluss in Gefahr",
+      "note": "Asamblea-Kommission genehmigte am 28.12. 30 Mio. US-$",
       "allDay": true
     },
     {
@@ -151,39 +137,167 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino koordiniert Hilfe für Südamerika, Kanal-Tiefgang 49 Fuß, IWF mahnt Banken, Beben bei Macaracas",
+      "tagline": "Spritsubvention gesichert, Sorge um Kuba-Eskalation, Flugstreichungen, Busunfall in Panamá Oeste",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-27T19:10:10-05:00",
+      "updated": "2026-12-28T19:10:07-05:00",
       "lead": {
-        "title": "Mulino organisiert Hilfe für Flutopfer – Kanal drosselt Tiefgang",
-        "text": "Am Sonntag kündigte Präsident Mulino an, Hilfe für Peru, Ecuador und Paraguay nach El-Niño-Überschwemmungen zu koordinieren. Zugleich gilt im Kanal seit heute 49 Fuß Tiefgang, und der IWF mahnte schärfere Bankenaufsicht an. Im Landesinneren blieb die Erdbebenserie um Macaracas ein Thema."
+        "title": "Asamblea sichert Spritsubvention – Kuba-Krise erreicht Tocumen",
+        "text": "Die Haushaltskommission gab am Montag 30 Mio. US-$ frei, damit die Subvention für Diesel und Benzin im ersten Quartal 2027 weiterläuft. Zugleich zeigte sich die Regierung besorgt über den US-Schlag in Havanna; am Flughafen Tocumen fielen Kuba-Flüge aus. Im Verkehr gab es einen Busunfall mit 16 Verletzten."
       },
       "stats": [
         {
-          "label": "Beben in 7 Tagen",
-          "value": "36",
-          "detail": "Heute: M 3,7 bei Macaracas"
+          "label": "Spritsubvention",
+          "value": "30 Mio. US-$",
+          "detail": "Umschichtung für Q1 2027 genehmigt"
         },
         {
-          "label": "Überfällige Bankkredite",
-          "value": "11,7 %",
-          "detail": "Oktober 2026 (Vorjahr 11,5 %)"
+          "label": "Befristete Verträge",
+          "value": "76,1 %",
+          "detail": "331.942 Verträge Jan–Nov 2026"
         },
         {
-          "label": "Besucher Jan–Sep",
-          "value": "2,55 Mio.",
-          "detail": "+18,7 % ggü. Vorjahr"
+          "label": "Busunfall Panamá Oeste",
+          "value": "16 Verletzte",
+          "detail": "Einer in kritischem Zustand"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "today": true,
+          "title": "Haushaltskommission gibt 30 Mio. US-$ für Spritsubvention 2027 frei",
+          "text": "Die Comisión de Presupuesto genehmigte die Umschichtung, die die Subvention für die ersten drei Monate 2027 sichern soll und Fahrpreis- und Frachterhöhungen vermeiden helfen soll. Mulino hatte zuvor um schnelle Entscheidung gebeten.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/economia/comision-de-presupuesto-aprueba-30-millones-para-subsidio-al-combustible-en-2027-HK28225929"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/politica/el-subsidio-al-combustible-suma-otros-30-millones-para-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Panamá besorgt über US-Militärschlag in Havanna",
+          "text": "Die Regierung äußerte „tiefe Besorgnis“ über die Ereignisse in Havanna und rief dazu auf, Handlungen zu vermeiden, die die Spannungen verschärfen. Kuba wirft den USA eine Verletzung seiner Souveränität vor.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-28-de-diciembre-de-2026/"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Rund 1.000 Häftlinge kommen für Strafminderung infrage",
+          "text": "Regierungsministerin Dinoska Montalvo bestätigte, dass etwa 1.000 Insassen Kandidaten für eine Strafminderung sind; die Gefängnisbevölkerung liegt bei knapp 24.915 Personen.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/28/al-menos-mil-privados-de-libertad-son-candidatos-en-panama-para-una-proxima-rebaja-de-pena/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Flugstreichungen nach Kuba wegen FAA-Vorgaben",
+          "text": "Am Tocumen wurden Verbindungen mit Kuba für den 28. Dezember gestrichen, nachdem die US-Luftfahrtbehörde FAA Auflagen erlassen hatte.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/28/panama-registra-cancelaciones-de-vuelos-vinculados-con-cuba-por-disposiciones-de-la-administracion-federal-de-aviacion/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "331.942 Arbeitsverträge bis November, drei Viertel befristet",
+          "text": "Von Januar bis November wurden 331.942 Verträge registriert, 76,1 % davon befristet. Die Arbeitslosenquote lag laut Umfrage vom August bei 8,5 %.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/28/panama-supera-los-331000-contratos-laborales-en-2026-pero-tres-de-cada-cuatro-son-temporales/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Fußball-Jahresabschluss: Tor von Josué „Yayita“ Vergara",
+          "text": "Panamá América meldet zum Jahresende ein Tor von Josué Vergara; Metro Libre berichtet zugleich über starke Platzierungen panamaischer Leichtathleten in den südamerikanischen Bestenlisten. Spielergebnisse des Tages lagen nicht vor.",
+          "src": [
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/trazo-del-dia/trazo-del-dia-28-de-diciembre-de-2026-1283947"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-28-de-diciembre-de-2026-GN28168068"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Lkw fährt auf Bus auf: 16 Verletzte in Panamá Oeste",
+          "text": "Auf der Strecke Antón–Panamá wurden 16 Menschen verletzt, einer davon kritisch.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/28/camion-embiste-autobus-y-deja-un-saldo-de-16-heridos-y-uno-en-estado-critico-en-panama-oeste/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "Drei Erdstöße am Montag registriert",
+          "text": "Das Geoforschungsinstitut meldete binnen 14 Stunden drei vorläufige Beben, zwei davon nahe panamaischem Gebiet.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/instituto-de-geociencias-reporta-tres-sismos-en-menos-de-14-horas-este-lunes-FK28222986"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-28",
+          "today": true,
+          "title": "IMHPA: vereinzelte Schauer, am Nachmittag Regen an der Karibik",
+          "text": "Vormittags sind Schauer in Panamá Oeste, im Norden von Coclé und im Bergland möglich, nachmittags regnet es in der Karibikregion.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/imhpa-como-estaran-las-condiciones-del-tiempo-panama-este-lunes-28-diciembre-n6102440"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-27",
           "title": "Mulino koordiniert Hilfe für Peru, Ecuador und Paraguay",
           "text": "Der Präsident beauftragte per Nachricht auf X das Regierungsministerium und Sinaproc, Hilfe für die von El-Niño-Überschwemmungen betroffenen Länder zu organisieren. Art und Termin der Hilfe sind noch offen; das Außenministerium sprach Paraguay zudem sein Beileid aus.",
           "src": [
@@ -200,7 +314,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-27",
-          "today": true,
           "title": "Mar-a-Lago-Treffen: nur drei von 14 Staatschefs bestätigt",
           "text": "Zum Abendessen am 29. Dezember vor dem Treffen „Escudo de las Américas“ haben bislang nur drei der 14 eingeladenen lateinamerikanischen Präsidenten zugesagt.",
           "src": [
@@ -213,7 +326,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-27",
-          "today": true,
           "title": "Neue Regeln für Aquakultur: Konzessionen bis 20 Jahre",
           "text": "Das Exekutivdekret 20 vom 24. Dezember regelt die Branche, mit Konzessionen bis zu 20 Jahren und zehn Jahren Karenz beim Canon, um Investitionen und Jobs anzuziehen.",
           "src": [
@@ -226,7 +338,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-27",
-          "today": true,
           "title": "IWF mahnt schärfere Bankenaufsicht an",
           "text": "Der IWF sieht Risiken bei Bau-, Hypotheken- und Konsumkrediten. Laut Bankenaufsicht waren im Oktober 11,7 % des Kreditportfolios überfällig (Vorjahr 11,5 %).",
           "src": [
@@ -239,7 +350,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-27",
-          "today": true,
           "title": "Tourismus: 2,55 Mio. Besucher bis September (+18,7 %)",
           "text": "Panamá empfing von Januar bis September 2.548.388 Besucher und liegt damit vor Costa Rica (2,31 Mio., +4,8 %).",
           "src": [
@@ -252,7 +362,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-27",
-          "today": true,
           "title": "Kanal: Tiefgang seit heute 49 Fuß, Ziel 44 Fuß bis Mai",
           "text": "Wegen des trockensten Novembers der Kanalgeschichte gilt ab heute 49 Fuß; die ACP schließt eine Senkung von 34 auf 32 Transits pro Tag für Januar/Februar nicht aus.",
           "src": [
@@ -265,7 +374,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-27",
-          "today": true,
           "title": "Erdbeben der Stärke 3,7 bei Macaracas – 36 Beben in einer Woche",
           "text": "Das Geoforschungsinstitut registrierte vom 21. bis 27. Dezember 36 Beben, vor allem bei Tonosí, Macaracas, Ocú und Soná.",
           "src": [
@@ -282,7 +390,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-27",
-          "today": true,
           "title": "Guna Yala setzt Schiffsverkehr am 27. und 28. Dezember aus",
           "text": "Wegen schlechten Wetters ruht der See-Personen- und Frachtverkehr in den Sektoren 2, 3 und 4.",
           "src": [
@@ -295,7 +402,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-27",
-          "today": true,
           "title": "Arraiján untersagt Mahnwache zum Jahrestag des Abrisses",
           "text": "Die Bürgermeisterin genehmigte die geplante „Vigilia Pacífica“ im Parque Mirador de las Américas nicht; sie wurde abgesagt.",
           "src": [
@@ -308,7 +414,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-27",
-          "today": true,
           "title": "Festnahme: Mann überfuhr Ex-Partnerin an Heiligabend",
           "text": "Der 32-Jährige soll seine Ex-Partnerin in Panamá Este zweimal angefahren haben.",
           "src": [
@@ -427,38 +532,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-22",
-          "title": "USA widerrufen Visa von fünf Panamaern wegen mutmaßlicher China-Nähe",
-          "text": "Das US-Außenministerium traf neun Personen aus Belize, Jamaika, Panamá und Trinidad und Tobago; es wirft ihnen vor, den Einfluss der KP Chinas in Infrastruktur, Telekommunikation und Energie ausgeweitet zu haben. Belege wurden laut Tico Times nicht veröffentlicht, Peking wies das Vorgehen zurück.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/estados-unidos-revoca-visas-a-cinco-panamenos-por-presuntos-nexos-con-china-PJ28121806"
-            },
-            {
-              "n": "Tico Times",
-              "u": "https://ticotimes.net/2026/12/22/us-revokes-visas-panama-belize-caribbean-china"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-22",
-          "title": "Dieselsubvention: Mittelumschichtung weiter nicht beschlossen",
-          "text": "Die 30 Mio. US-$ liegen laut La Estrella weiter in der Haushaltskommission, deren Sitzung vom 15. Dezember mangels Quorums ausfiel. Transporteure drohen ohne die Mittel mit höheren Frachtpreisen.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/subsidio-al-diesel-en-riesgo-mulino-pide-a-la-asamblea-aprobar-el-traslado-de-partida-FC28081657"
-            },
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/transportistas-advierten-aumentar-fletes-si-no-aprueba-subsidio-diesel_1_2276418.html"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-25",
           "title": "Fischer halten an Streik am 5. Januar fest",
@@ -527,34 +600,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Infobae Panamá",
               "u": "https://www.infobae.com/panama/2026/12/23/juzgado-admite-denuncia-colectiva-por-supuestas-practicas-monopolisticas-de-seis-bancos-que-operan-en-la-plaza-panamena/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "Tocumen erwartet über 425.000 Passagiere an den Feiertagen",
-          "text": "Der 22. Dezember gilt mit rund 16.111 Ankünften und Abflügen als verkehrsreichster Tag der Festtagsperiode.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/aeropuerto-de-tocumen-en-panama-preve-movilizar-mas-de-425000-pasajeros-durante-las-fiestas-de-fin-de-ano/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-22",
-          "title": "Amazon Web Services will 2027 Präsenz in Panamá aufbauen",
-          "text": "Laut AIG-Chef Adolfo Fábrega ist der Start für März 2027 geplant, Standort, Investitionssumme und Jobs sind offen. Verknüpft ist das Vorhaben mit einer staatlichen Cloud unter Cable & Wireless; La Estrella nennt dagegen noch kein festes Startdatum.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/economia/amazon-web-services-abrira-operaciones-en-panama/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/economia/amazon-web-services-abrira-oficinas-en-panama-en-2027-EI28138084"
             }
           ]
         },
@@ -691,34 +736,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Telemetro",
               "u": "https://www.telemetro.com/nacionales/el-24-diciembre-es-dia-libre-panama-esto-establece-el-decreto-del-gobierno-n6102070"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "title": "Sechs Festnahmen nach Mord an zwei US-Amerikanerinnen in Chiriquí",
-          "text": "Die Verdächtigen, alle Panamaer, wurden wegen der Tat vom 14. November auf einer Finca in Bugaba gefasst. Die Regierung hatte danach die Operation „Bugaba Segura“ mit über 200 Einsatzkräften gestartet.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/capturan-a-seis-sospechosos-por-el-asesinato-de-dos-estadounidenses-en-una-finca-en-panama/"
-            },
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-22",
-          "title": "Blaue Alarmstufe im Gesundheitswesen für Weihnachten und Neujahr",
-          "text": "Das Minsa aktiviert sie am 24., 25. und 31. Dezember sowie am 1. Januar 2027 landesweit, um Notfälle abzufangen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/22/panama-activa-su-sistema-de-salud-publica-para-afrontar-emergencias-durante-la-navidad-y-el-ano-nuevo/"
             }
           ]
         }
