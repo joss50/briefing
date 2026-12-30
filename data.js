@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-30T01:10:22+01:00",
+  "updated": "2026-12-30T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-29T20:15:00+01:00",
-      "title": "Darts-WM: Achtelfinale, u. a. van Gerwen – Joyce",
-      "note": "Abendsession, Sport1; Littler – Dekker laut Spielplan 23:15 Uhr"
-    },
     {
       "country": "pa",
       "start": "2026-12-30",
@@ -18,15 +12,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2026-12-30T14:00:00+01:00",
-      "title": "Xetra: letzter Handelstag 2026 (Schluss 14 Uhr)",
-      "note": "Silvester bleibt die Börse geschlossen"
-    },
-    {
-      "country": "de",
-      "start": "2026-12-30T16:30:00+01:00",
-      "title": "Vierschanzentournee: Quali Garmisch-Partenkirchen",
-      "note": "Männer, live in der ARD"
+      "start": "2026-12-30T20:15:00+01:00",
+      "title": "Darts-WM: Achtelfinale Humphries – Wattimena",
+      "note": "Abendsession, Sport1"
     },
     {
       "country": "pa",
@@ -57,17 +45,24 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "de",
-      "start": "2026-12-31",
-      "title": "Silvester",
-      "note": "Jahreswechsel; Sturmböen an Nordsee und im Bergland erwartet",
-      "allDay": true
-    },
-    {
       "country": "pa",
       "start": "2026-12-31",
       "title": "Öffentliche Ämter schließen mittags",
       "note": "Silvester: Straßensperrungen der Alcaldía; Kliniken arbeiten weiter",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-31",
+      "title": "Vierschanzentournee der Frauen: Garmisch-Partenkirchen",
+      "note": "Zweite Station der Premieren-Tournee; Männer-Quali am Silvestertag",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2026-12-31",
+      "title": "Silvester: Gen-Z-Proteste und Wetter",
+      "note": "Zwölf Versammlungen angemeldet; Sturmböen an der Nordsee, Schnee ab ca. 400 m",
       "allDay": true
     },
     {
@@ -87,8 +82,15 @@ window.BRIEFING_DATA = {
     {
       "country": "de",
       "start": "2027-01-01",
-      "title": "Mindestlohn 14,60 €, Stromsteuersenkung; Spritpreisdeckel soll starten",
-      "note": "Bundesrat billigte Stromsteuer und Deckel am 18.12.",
+      "title": "Neujahr: Mindestlohn 14,60 €, Stromsteuersenkung, Deutschlandticket 66,80 €",
+      "note": "Tankrabatt endet; Spritpreisdeckel erst ab 6.1.",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-01",
+      "title": "Neujahrsspringen Garmisch-Partenkirchen",
+      "note": "Vierschanzentournee der Männer",
       "allDay": true
     },
     {
@@ -99,10 +101,31 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2027-01-03",
+      "title": "Darts-WM: Finale",
+      "note": "Ally Pally, London",
+      "allDay": true
+    },
+    {
       "country": "pa",
       "start": "2027-01-05",
       "title": "Angedrohter Fischerstreik",
       "note": "Falls keine Einigung erzielt wird",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-05",
+      "title": "Inflation Dezember (vorläufig)",
+      "note": "Erwartung laut Analysten ca. 2,9 %",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-06",
+      "title": "Spritpreisdeckel tritt in Kraft",
+      "note": "Bundesweiter Höchstpreis",
       "allDay": true
     },
     {
@@ -117,6 +140,13 @@ window.BRIEFING_DATA = {
       "start": "2027-01-08T20:30:00+01:00",
       "title": "Bundesliga-Rückrunde: Dortmund – Mainz",
       "note": "Winterpause endet; 15. Spieltag"
+    },
+    {
+      "country": "de",
+      "start": "2027-01-13",
+      "title": "Handball-WM der Männer beginnt",
+      "note": "Turnier bis Ende Januar",
+      "allDay": true
     }
   ],
   "countries": [
@@ -822,35 +852,99 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "US-Angriff auf Kuba im UN-Sicherheitsrat, DAX im ruhigen Plus, Tournee-Fehlstart, Hauseinsturz Leverkusen",
+      "tagline": "Leverkusen: acht Tote und Haftbefehl, DAX-Jahresplus von rund 8,5 %, Karlsruhe zu Asyl am Flughafen, Silvesterproteste",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-29T19:12:00+01:00",
+      "updated": "2026-12-30T19:05:00+01:00",
       "lead": {
-        "title": "Kuba-Krise: Druck auf Merz wächst, UN-Sicherheitsrat berät",
-        "text": "Nach dem US-Angriff auf Kuba verlangen Grüne und Linke vom Kanzler eine klare Verurteilung; die Bundesregierung hatte das Vorgehen zuvor kritisiert, die Union zeigt Verständnis für US-Sicherheitsbedenken. Der UN-Sicherheitsrat kam auf Antrag Chinas und Russlands zusammen. An der Börse blieb es ruhig: Der DAX schloss 0,15 % im Plus bei 26.493,64 Punkten."
+        "title": "Hauseinsturz in Leverkusen: Acht Tote, Haftbefehl wegen Mordes",
+        "text": "Nach dem Einsturz des Hauses in Leverkusen wurde der letzte Vermisste tot geborgen; die Suche ist beendet, acht Menschen starben, darunter ein siebenjähriges Mädchen. Gegen einen 56-jährigen, schwer verletzten Bewohner erging Haftbefehl wegen achtfachen Mordes. Daneben prägten der DAX-Jahresschluss nahe am Rekord, ein Karlsruher Urteil zu Asylverfahren am Flughafen und die Debatte um den Spritpreisdeckel den Tag."
       },
       "stats": [
         {
           "label": "DAX-Schluss",
-          "value": "26.493,64",
-          "detail": "+0,15 %, höchster Stand seit Mitte November; Rekordhoch 27.001,67"
-        },
-        {
-          "label": "Vierschanzentournee",
-          "value": "Lindvik 308,4",
-          "detail": "Auftaktsieg in Oberstdorf; bester Deutscher Geiger nur auf Rang 16"
+          "value": "26.585,06",
+          "detail": "+0,35 % am letzten Handelstag; Jahresplus rund 8,5 %, nach acht Gewinntagen in Folge"
         },
         {
           "label": "Leverkusen",
-          "value": "2 Tote, 6 Vermisste",
-          "detail": "Hauseinsturz nach Explosion; über 300 Einsatzkräfte im Einsatz"
+          "value": "8 Tote",
+          "detail": "Letzter Vermisster geborgen; Haftbefehl gegen 56-jährigen Bewohner"
+        },
+        {
+          "label": "Tankrabatt-Ende",
+          "value": "≈ 17 Cent/l",
+          "detail": "Entlastung entfällt zum 1.1.; Spritpreisdeckel erst ab 6.1."
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Verfassungsgericht stärkt Rechtsschutz bei Asyl-Flughafenverfahren",
+          "text": "Karlsruhe gab zwei Verfassungsbeschwerden von Frauen aus Somalia statt, deren Eilanträge im Frankfurter Flughafenverfahren abgelehnt worden waren. Das Verwaltungsgericht habe ihr Recht auf effektiven Rechtsschutz verletzt; ein Asylanspruch folgt daraus nicht.",
+          "src": [
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt/100281076.html"
+            },
+            {
+              "n": "beck-aktuell",
+              "u": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2BvR1735/26-2BvR1788/26-asylgrenzverfahren-flughafen-asyl-2026-12-30"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Reiche dämpft Erwartungen an den Spritpreisdeckel",
+          "text": "Die Wirtschaftsministerin sagt, der ab 6. Januar geltende Deckel könne höchstens Margen begrenzen und keine Preise senken. Der Bundesrat hatte ihn zuvor gebilligt.",
+          "src": [
+            {
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-30-ministerin-reiche-daempft-erwartungen-an-spritpreisdeckel-0-10-26598199"
+            },
+            {
+              "n": "web.de",
+              "u": "https://web.de/magazine/wirtschaft/reiche-daempft-erwartungen-spritpreisdeckel-43098740"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "„Gen Z regelt“ ruft zu Silvesterprotesten gegen die Regierung auf",
+          "text": "Die Bewegung mobilisiert für den 31. Dezember gegen Sozialkürzungen, Aufrüstung und eine mögliche Wehrpflicht; die Polizei hat zwölf Versammlungen registriert. Ein Teil der Bewegung warnt vor Gewalt und rät von der Teilnahme an der „Silvester Action“ ab.",
+          "src": [
+            {
+              "n": "Weser-Kurier",
+              "u": "https://www.weser-kurier.de/bremen/gen-z-regelt-ruft-zu-protest-an-silvester-in-bremen-auf-doc893fwzklptf1jj9468fa"
+            },
+            {
+              "n": "Apollo News",
+              "u": "https://apollo-news.net/silvester-action-linksradikale-gen-z-bewegung-ruft-zu-protesten-in-der-silvesternacht-auf/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Umfrage: Fast jeder Zweite erwartet Merz-Aus im Jahr 2027",
+          "text": "Laut einer Jahresend-Umfrage glaubt knapp die Hälfte der Deutschen, dass Merz nicht bis Ende 2027 Kanzler bleibt; selbst unter SPD-Anhängern trauen ihm nur 39 % den Verbleib zu.",
+          "src": [
+            {
+              "n": "news.de",
+              "u": "https://www.news.de/politik/860302537/friedrich-merz-bekommt-umfrage-knall-vor-silvester-fast-jeder-zweite-waehler-erwartet-das-kanzler-aus-im-naechsten-jahr/1/"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "date": "2026-12-29",
@@ -910,72 +1004,49 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-28",
-          "title": "Rüstungsexporte 2026 auf Rekordwert von über 20 Milliarden Euro",
-          "text": "Laut Wirtschaftsministerium wurden bis 3. Dezember Exporte über 20,71 Mrd. Euro genehmigt, nach 13,3 Mrd. im Vorjahr; der größte Teil ging in die Ukraine.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-27",
-          "title": "AfD-Prüfung: Bundesrat, Dobrindt und Grüne mit unterschiedlichen Wegen",
-          "text": "Der Bundesrat will mehrheitlich eine Bund-Länder-Arbeitsgruppe, Innenminister Dobrindt ein Richtergremium. Die Grünen bereiten einen Gruppenantrag im Bundestag vor, Fraktionschefin Dröge spricht von einer Gewissensentscheidung; Kanzler Merz hält ein Verbotsverfahren für falsch.",
-          "src": [
-            {
-              "n": "Handelsblatt",
-              "u": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html"
-            },
-            {
-              "n": "ms-aktuell",
-              "u": "https://ms-aktuell.de/welt/afd-verbot-gruppenantrag-27-12-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-27",
-          "title": "Wadephul fordert von neuer israelischer Regierung schnelle Gaza-Hilfe",
-          "text": "Außenminister Wadephul rief die neue israelische Regierung auf, die Hilfe für Gaza rasch umzusetzen.",
-          "src": [
-            {
-              "n": "Yahoo Nachrichten",
-              "u": "https://de.nachrichten.yahoo.com/nachrichten-tages-27-dezem-2026-060043995.html"
-            }
-          ]
-        },
-        {
           "cat": "eco",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "today": true,
-          "title": "DAX schließt 0,15 % höher bei 26.493,64 Punkten – ruhiger Jahresend-Handel",
-          "text": "Bei sehr geringen Umsätzen stieg der Index auf den höchsten Stand seit Mitte November; MDax +0,61 % auf 31.508,50. Der Kuba-Angriff belastete die Märkte kaum, Rüstungswerte wie Rheinmetall legten zu.",
+          "title": "DAX beendet 2026 mit Plus von rund 8,5 % bei 26.585 Punkten",
+          "text": "Am verkürzten letzten Handelstag schloss der DAX nach acht Gewinntagen in Folge 0,35 % im Plus und damit nahe am Rekordhoch. Größte Jahresgewinner waren Bayer, Deutsche Börse und Symrise, Verlierer Rheinmetall sowie BMW, Mercedes und VW.",
           "src": [
             {
-              "n": "finanzen.net",
-              "u": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-liegt-zum-ende-des-dienstagshandels-im-plus-16136936"
+              "n": "onvista",
+              "u": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
             },
             {
               "n": "ARIVA.DE (dpa-AFX)",
-              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-jahresendrally-auf-12253814"
+              "u": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-12254479"
             }
           ]
         },
         {
           "cat": "eco",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "today": true,
-          "title": "Verband warnt: Sprit könnte ab Neujahr 30 Cent teurer werden",
-          "text": "Laut dpa-Meldung rechnet ein Verband zum Jahreswechsel mit deutlich höheren Spritpreisen.",
+          "title": "Tankrabatt endet: Sprit ab Neujahr deutlich teurer",
+          "text": "Die befristete Energiesteuersenkung (knapp 17 Cent je Liter) läuft aus, der Spritpreisdeckel greift aber erst am 6. Januar. Eine erneute Steuersenkung schließt die Bundesregierung derzeit aus.",
           "src": [
             {
-              "n": "boersennews (dpa)",
-              "u": "https://boersennews.de/nachrichten/artikel/dpa/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden/5406513"
+              "n": "web.de",
+              "u": "https://web.de/magazine/wirtschaft/reiche-daempft-erwartungen-spritpreisdeckel-43098740"
+            },
+            {
+              "n": "Radio Frankfurt",
+              "u": "https://radiofrankfurt.de/spritpreisdeckel-bleibt-es-beim-zeitplan-fuer-den-6-januar/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Wirtschaftsweiser Truger hält Steuererhöhungen für kaum vermeidbar",
+          "text": "Angesichts der ab 2028 erwarteten Löcher im Bundeshaushalt sieht Achim Truger kaum Spielraum ohne höhere Steuern.",
+          "src": [
+            {
+              "n": "news.de",
+              "u": "https://www.news.de/panorama/860304265/30-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-30-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
             }
           ]
         },
@@ -1014,6 +1085,22 @@ window.BRIEFING_DATA = {
             {
               "n": "kicker",
               "u": "https://www.kicker.de/lindvik-gewinnt-auftaktspringen-in-oberstdorf-kein-dsv-adler-in-top-10-1284624/artikel"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-29",
+          "title": "Darts-WM: Littler schlägt Dekker 4:1 und steht im Viertelfinale",
+          "text": "Der Weltranglistenerste erreichte zum vierten Mal in vier WM-Teilnahmen die Runde der letzten Acht.",
+          "src": [
+            {
+              "n": "sport.ORF.at",
+              "u": "https://sport.orf.at/stories/3166795/"
+            },
+            {
+              "n": "sport.de",
+              "u": "https://www.sport.de/news/ne17575389/darts-wm--luke-littler-gewinnt-seltsames-match-und-noergelt/"
             }
           ]
         },
@@ -1067,35 +1154,53 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-27",
-          "title": "Darts-WM: Schindler wirft Neun-Darter und zieht ins Achtelfinale ein",
-          "text": "Martin Schindler besiegte Krzysztof Ratajski 4:2; im Schlusssatz gelang ihm der erste Neun-Darter eines Deutschen bei einer WM.",
+          "cat": "soc",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Hauseinsturz Leverkusen: Acht Tote, Haftbefehl gegen Bewohner",
+          "text": "Der letzte Vermisste wurde tot geborgen, die Suche ist beendet; unter den Toten ist ein siebenjähriges Mädchen. Gegen einen 56-jährigen, schwer verletzten Bewohner erging Haftbefehl wegen achtfachen Mordes.",
           "src": [
             {
               "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html"
+              "u": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
             },
             {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/sport/ueberblick/darts-wm-schindler-wirft-neun-darter-und-gewinnt-4-2-gegen-ratajski/70703497"
+              "n": "Tagesspiegel (dpa)",
+              "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-hauseinsturz-in-leverkusen-letzter-vermisster-tot-geborgen--auch-siebenjahrige-unter-den-toten-16464008.html"
             }
           ]
         },
         {
           "cat": "soc",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "today": true,
-          "title": "Leverkusen: Nach Hauseinsturz zwei Tote, sechs Vermisste – Ermittlungen gegen Bewohner",
-          "text": "Das vierstöckige Haus mit acht Wohnungen war am Montagmorgen nach einer Explosion eingestürzt; über 300 Einsatzkräfte suchen weiter nach Überlebenden. Gegen einen 56-jährigen Bewohner wird ermittelt.",
+          "title": "Silvesterwetter: mild und windig, Schnee nur in höheren Lagen",
+          "text": "Laut DWD sind 5 bis 10 Grad zu erwarten, in der Neujahrsnacht Schnee ab etwa 400 Metern sowie Sturmböen an der Nordsee und auf dem Brocken. Die Prognosen zu Schneemengen weichen stark voneinander ab.",
           "src": [
             {
-              "n": "tt.com",
-              "u": "https://www.tt.com/artikel/30950013/zwei-tote-sechs-vermisste-ermittlungen-gegen-bewohner-nach-explosion-in-leverkusen"
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/panorama/wetter-deutschland-bis-silvester-100.html"
             },
             {
-              "n": "t-online",
-              "u": "https://koeln.t-online.de/region/koeln/id_101595698/haus-explosion-in-leverkusen-tote-identifiziert-zwei-tote-identifiziert.html"
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-30",
+          "today": true,
+          "title": "Neujahr 2027: Deutschlandticket 66,80 €, höhere Zuzahlungen, Altersvorsorgedepot",
+          "text": "Zum Jahreswechsel steigt das Deutschlandticket von 63 auf 66,80 Euro, gesetzliche Zuzahlungen für Arzneimittel und Klinikaufenthalte klettern laut Berichten um 50 %. Das Altersvorsorgedepot ersetzt für Neuverträge die Riester-Rente; die Tabaksteuer steigt.",
+          "src": [
+            {
+              "n": "VerbraucherService Bayern",
+              "u": "https://www.verbraucherservice-bayern.de/themen/verbraucherrecht/2027-gesetzesaenderungen-im-ueberblick"
+            },
+            {
+              "n": "web.de",
+              "u": "https://web.de/magazine/ratgeber/finanzen-verbraucher/grosse-ueberblick-aendert-2027-43059322"
             }
           ]
         },
@@ -1117,23 +1222,6 @@ window.BRIEFING_DATA = {
             {
               "n": "aktien.news",
               "u": "https://www.aktien.news/verkaufsstart-fur-silvesterfeuerwerk-erste-unfalle-und-scharfe-grenzkontrollen"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Silvesterwetter: wechselhaft und windig, Prognosen zu Schnee uneinheitlich",
-          "text": "Der DWD warnt vor Sturmböen an der Nordsee und im Bergland, dazu Schauer; Berliner Medien kündigen einen Kälteeinbruch mit Schnee ab etwa 400 Metern an.",
-          "src": [
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109"
-            },
-            {
-              "n": "ad-hoc-news",
-              "u": "https://www.ad-hoc-news.de/unterhaltung/kultur/silvesterwetter-in-deutschland-bringt-schauer-und-kurze-gewitter/70708780"
             }
           ]
         }
