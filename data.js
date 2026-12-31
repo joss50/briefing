@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-31T01:10:11+01:00",
+  "updated": "2026-12-31T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2026-12-30T20:15:00+01:00",
-      "title": "Darts-WM: Achtelfinale Humphries – Wattimena",
-      "note": "Abendsession, Sport1"
-    },
     {
       "country": "pa",
       "start": "2026-12-31",
@@ -59,6 +53,12 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2026-12-31T19:15:00+01:00",
+      "title": "Neujahrsansprache von Kanzler Merz",
+      "note": "ZDF 19:15, ARD 20:10"
+    },
+    {
       "country": "pa",
       "start": "2027-01-01",
       "title": "Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
@@ -87,6 +87,13 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
+      "country": "de",
+      "start": "2027-01-01",
+      "title": "Darts-WM: Viertelfinale, u. a. Humphries – Gilding",
+      "note": "Ally Pally, London",
+      "allDay": true
+    },
+    {
       "country": "pa",
       "start": "2027-01-02",
       "title": "Neue Sitzungsperiode der Asamblea: Rede Mulinos zur Lage der Nation",
@@ -94,17 +101,17 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "de",
-      "start": "2027-01-03",
-      "title": "Darts-WM: Finale",
-      "note": "Ally Pally, London",
-      "allDay": true
-    },
-    {
       "country": "pa",
       "start": "2027-01-03",
       "title": "Windwarnung des IMHPA endet",
       "note": "Böen über 70 km/h im Bergland möglich",
+      "allDay": true
+    },
+    {
+      "country": "de",
+      "start": "2027-01-03",
+      "title": "Darts-WM: Finale",
+      "note": "Ally Pally, London",
       "allDay": true
     },
     {
@@ -509,39 +516,55 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Leverkusen: acht Tote und Haftbefehl, DAX-Jahresplus von rund 8,5 %, Karlsruhe zu Asyl am Flughafen, Silvesterproteste",
+      "tagline": "Merz-Neujahrsansprache, Leverkusen: Haftbefehl wegen achtfachen Mordes, DAX-Jahresplus 8,5 %, Prevc gewinnt Quali in Garmisch",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-30T19:05:00+01:00",
+      "updated": "2026-12-31T19:05:00+01:00",
       "lead": {
-        "title": "Hauseinsturz in Leverkusen: Acht Tote, Haftbefehl wegen Mordes",
-        "text": "Nach dem Einsturz des Hauses in Leverkusen wurde der letzte Vermisste tot geborgen; die Suche ist beendet, acht Menschen starben, darunter ein siebenjähriges Mädchen. Gegen einen 56-jährigen, schwer verletzten Bewohner erging Haftbefehl wegen achtfachen Mordes. Daneben prägten der DAX-Jahresschluss nahe am Rekord, ein Karlsruher Urteil zu Asylverfahren am Flughafen und die Debatte um den Spritpreisdeckel den Tag."
+        "title": "Leverkusen: Haftbefehl wegen achtfachen Mordes nach Hauseinsturz",
+        "text": "Nach dem Einsturz des Hauses in Leverkusen-Alkenrath (acht Tote) erging Haftbefehl gegen den schwer verletzten 56-jährigen Bewohner: Er soll ein Feuer gelegt und eine Explosion ausgelöst haben. Am Silvestertag standen zudem die Neujahrsansprache von Kanzler Merz mit Reformversprechen, Silvesterprotest und Böllerverbotszonen im Mittelpunkt; der DAX hatte 2026 am Vortag mit +8,5 % abgeschlossen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss",
+          "label": "DAX-Schluss 2026 (30.12.)",
           "value": "26.585,06",
-          "detail": "+0,35 % am letzten Handelstag; Jahresplus rund 8,5 %, nach acht Gewinntagen in Folge"
+          "detail": "Jahresplus rund 8,5 %; 31.12. kein Handel"
         },
         {
           "label": "Leverkusen",
           "value": "8 Tote",
-          "detail": "Letzter Vermisster geborgen; Haftbefehl gegen 56-jährigen Bewohner"
+          "detail": "Haftbefehl wegen achtfachen Mordes gegen 56-Jährigen"
         },
         {
-          "label": "Tankrabatt-Ende",
-          "value": "≈ 17 Cent/l",
-          "detail": "Entlastung entfällt zum 1.1.; Spritpreisdeckel erst ab 6.1."
+          "label": "Quali Garmisch",
+          "value": "Prevc 157,0",
+          "detail": "Geiger bester Deutscher auf Rang 20"
         }
       ],
       "items": [
         {
           "cat": "pol",
+          "title": "Merz-Neujahrsansprache: Werben um Geduld bei Reformen und Zusammenhalt",
+          "text": "Laut vorab veröffentlichten Auszügen kündigt der Kanzler Reformen bei Gesundheit, Pflege und Rente an, warnt vor Spaltung und will die Ukraine weiter stark unterstützen. Die Ansprache läuft am Abend in ZDF (19:15) und ARD (20:10).",
+          "src": [
+            {
+              "n": "Handelsblatt",
+              "u": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html"
+            },
+            {
+              "n": "t-online",
+              "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html"
+            }
+          ],
+          "date": "2026-12-31",
+          "today": true
+        },
+        {
+          "cat": "pol",
           "date": "2026-12-30",
-          "today": true,
           "title": "Verfassungsgericht stärkt Rechtsschutz bei Asyl-Flughafenverfahren",
           "text": "Karlsruhe gab zwei Verfassungsbeschwerden von Frauen aus Somalia statt, deren Eilanträge im Frankfurter Flughafenverfahren abgelehnt worden waren. Das Verwaltungsgericht habe ihr Recht auf effektiven Rechtsschutz verletzt; ein Asylanspruch folgt daraus nicht.",
           "src": [
@@ -558,7 +581,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-30",
-          "today": true,
           "title": "Reiche dämpft Erwartungen an den Spritpreisdeckel",
           "text": "Die Wirtschaftsministerin sagt, der ab 6. Januar geltende Deckel könne höchstens Margen begrenzen und keine Preise senken. Der Bundesrat hatte ihn zuvor gebilligt.",
           "src": [
@@ -575,7 +597,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-30",
-          "today": true,
           "title": "„Gen Z regelt“ ruft zu Silvesterprotesten gegen die Regierung auf",
           "text": "Die Bewegung mobilisiert für den 31. Dezember gegen Sozialkürzungen, Aufrüstung und eine mögliche Wehrpflicht; die Polizei hat zwölf Versammlungen registriert. Ein Teil der Bewegung warnt vor Gewalt und rät von der Teilnahme an der „Silvester Action“ ab.",
           "src": [
@@ -592,7 +613,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-30",
-          "today": true,
           "title": "Umfrage: Fast jeder Zweite erwartet Merz-Aus im Jahr 2027",
           "text": "Laut einer Jahresend-Umfrage glaubt knapp die Hälfte der Deutschen, dass Merz nicht bis Ende 2027 Kanzler bleibt; selbst unter SPD-Anhängern trauen ihm nur 39 % den Verbleib zu.",
           "src": [
@@ -605,7 +625,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-29",
-          "today": true,
           "title": "Grüne und Linke fordern von Merz klare Worte zum US-Angriff auf Kuba",
           "text": "Fraktionschefin Dröge verlangt, Merz solle den Völkerrechtsbruch klar benennen; die Grünen kritisieren, der Kanzler lasse „die Pressestelle die Arbeit machen“. Die Union zeigt Verständnis für US-Sicherheitsbedenken, die SPD sieht einen Völkerrechtsverstoß.",
           "src": [
@@ -626,7 +645,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "pol",
           "date": "2026-12-29",
-          "today": true,
           "title": "UN-Sicherheitsrat berät über Kuba – Guterres verurteilt US-Angriffe",
           "text": "Auf Antrag Chinas und Russlands kam der Rat um 16 Uhr zur Dringlichkeitssitzung zusammen. Die EU-Spitze mahnte zur Zurückhaltung; die Bundesregierung kritisierte das US-Vorgehen und erließ laut Bericht eine Reisewarnung für Kuba.",
           "src": [
@@ -663,9 +681,8 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-30",
-          "today": true,
           "title": "DAX beendet 2026 mit Plus von rund 8,5 % bei 26.585 Punkten",
-          "text": "Am verkürzten letzten Handelstag schloss der DAX nach acht Gewinntagen in Folge 0,35 % im Plus und damit nahe am Rekordhoch. Größte Jahresgewinner waren Bayer, Deutsche Börse und Symrise, Verlierer Rheinmetall sowie BMW, Mercedes und VW.",
+          "text": "Am verkürzten letzten Handelstag (30.12.) schloss der DAX bei 26.585,06 Punkten, rund 0,4 % im Plus und nach acht Gewinntagen in Folge, gut 1 % unter dem Rekordhoch. Größte Jahresgewinner: Bayer, Deutsche Börse, Symrise; Verlierer: Rheinmetall, BMW, Mercedes, VW. Am 31.12. wird nicht gehandelt.",
           "src": [
             {
               "n": "onvista",
@@ -680,7 +697,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-30",
-          "today": true,
           "title": "Tankrabatt endet: Sprit ab Neujahr deutlich teurer",
           "text": "Die befristete Energiesteuersenkung (knapp 17 Cent je Liter) läuft aus, der Spritpreisdeckel greift aber erst am 6. Januar. Eine erneute Steuersenkung schließt die Bundesregierung derzeit aus.",
           "src": [
@@ -697,7 +713,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-30",
-          "today": true,
           "title": "Wirtschaftsweiser Truger hält Steuererhöhungen für kaum vermeidbar",
           "text": "Angesichts der ab 2028 erwarteten Löcher im Bundeshaushalt sieht Achim Truger kaum Spielraum ohne höhere Steuern.",
           "src": [
@@ -710,7 +725,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2026-12-29",
-          "today": true,
           "title": "Neujahr 2027: Mindestlohn steigt auf 14,60 Euro, Minijob-Grenze auf 633 Euro",
           "text": "Zum 1. Januar steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro; die Mindestzuzahlung für Medikamente soll von 5 auf 7,50 Euro steigen.",
           "src": [
@@ -726,8 +740,40 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "spo",
+          "title": "Vierschanzentournee: Prevc gewinnt Quali in Garmisch, Geiger bester Deutscher auf Rang 20",
+          "text": "Domen Prevc siegte mit 157,0 Punkten vor Tschofenig (155,9) und Embacher (154,6). Acht von neun DSV-Springern qualifizierten sich fürs Neujahrsspringen; Philipp Raimund wurde 32.",
+          "src": [
+            {
+              "n": "skispringen.com",
+              "u": "https://www.skispringen.com/vierschanzentournee-domen-prevc-gewinnt-qualifikation-in-garmisch-partenkirchen-nur-ein-dsv-adler-unter-den-besten-25/"
+            },
+            {
+              "n": "Sportschau",
+              "u": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner-qualifikation-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-qualifikation-maenner-100.html"
+            }
+          ],
+          "date": "2026-12-31",
+          "today": true
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-30",
+          "title": "Darts-WM: Humphries schlägt Wattimena 4:1, Schindler scheidet gegen Gilding aus",
+          "text": "Luke Humphries erreichte das Viertelfinale (Average 100,88) und trifft dort auf Andrew Gilding. Martin Schindler verlor 3:4 gegen Gilding; damit ist kein Deutscher mehr im Turnier.",
+          "src": [
+            {
+              "n": "Sport1",
+              "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-humphries-locker-weiter-smith-besiegt-bunting"
+            },
+            {
+              "n": "Sky Sport Austria",
+              "u": "https://www.skysportaustria.at/viertelfinale-ex-darts-weltmeister-humphries-locker-weiter/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
           "date": "2026-12-29",
-          "today": true,
           "title": "Vierschanzentournee: Lindvik gewinnt Auftakt in Oberstdorf, DSV-Adler ohne Top 15",
           "text": "Marius Lindvik siegte mit 308,4 Punkten vor Domen Prevc (294,5) und Stephan Embacher (280). Bester Deutscher war Karl Geiger auf Rang 16 – erstmals in 75 Tournee-Jahren kein DSV-Springer unter den ersten 15.",
           "src": [
@@ -764,7 +810,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2026-12-29",
-          "today": true,
           "title": "Darts-WM: Max Hopp verpasst Achtelfinale mit 2:4 gegen Chisnall",
           "text": "Der deutsche Rekordteilnehmer scheiterte zum wiederholten Mal in Runde drei; mit Martin Schindler ist nur noch ein Deutscher im Turnier.",
           "src": [
@@ -812,25 +857,40 @@ window.BRIEFING_DATA = {
         },
         {
           "cat": "soc",
-          "date": "2026-12-30",
-          "today": true,
-          "title": "Hauseinsturz Leverkusen: Acht Tote, Haftbefehl gegen Bewohner",
-          "text": "Der letzte Vermisste wurde tot geborgen, die Suche ist beendet; unter den Toten ist ein siebenjähriges Mädchen. Gegen einen 56-jährigen, schwer verletzten Bewohner erging Haftbefehl wegen achtfachen Mordes.",
+          "title": "Silvester: Feuerwerk-Verbotszonen in Berlin, Polizei stellt tonnenweise Böller sicher",
+          "text": "Berlin weist Verbotszonen (u. a. Alexanderplatz) von 18 Uhr bis 6 Uhr aus; ein bundesweites Böllerverbot gibt es nicht. In Dortmund beschlagnahmte die Polizei über 81.000 illegale Böller und Raketen (über zwei Tonnen).",
           "src": [
             {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+              "n": "Tagesspiegel",
+              "u": "https://tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-polizei-und-feuerwehr-ziehen-erste-bilanz--grosser-run-auf-pfannkuchen-und-kase-16459350.html"
             },
             {
-              "n": "Tagesspiegel (dpa)",
-              "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-hauseinsturz-in-leverkusen-letzter-vermisster-tot-geborgen--auch-siebenjahrige-unter-den-toten-16464008.html"
+              "n": "ZDFheute",
+              "u": "https://zdfheute.de/panorama/boeller-feuerwerk-illegal-silvester-100.html"
+            }
+          ],
+          "date": "2026-12-31",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-30",
+          "title": "Hauseinsturz Leverkusen: Haftbefehl wegen achtfachen Mordes, Verdacht auf Brandstiftung und Explosion",
+          "text": "Das Amtsgericht Köln erließ am 30.12. Haftbefehl gegen den 56-jährigen Bewohner, der schwer verletzt im künstlichen Koma liegt; er soll ein Feuer gelegt und so eine Explosion ausgelöst haben. Acht Menschen starben, die genaue Explosionsursache prüfen noch Sachverständige.",
+          "src": [
+            {
+              "n": "Polizei Köln",
+              "u": "https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen"
+            },
+            {
+              "n": "t-online",
+              "u": "https://koeln.t-online.de/region/koeln/id_101597888/hauseinsturz-in-leverkusen-ermittlungen-wegen-achtfachen-mordes.html"
             }
           ]
         },
         {
           "cat": "soc",
           "date": "2026-12-30",
-          "today": true,
           "title": "Silvesterwetter: mild und windig, Schnee nur in höheren Lagen",
           "text": "Laut DWD sind 5 bis 10 Grad zu erwarten, in der Neujahrsnacht Schnee ab etwa 400 Metern sowie Sturmböen an der Nordsee und auf dem Brocken. Die Prognosen zu Schneemengen weichen stark voneinander ab.",
           "src": [
@@ -847,7 +907,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-30",
-          "today": true,
           "title": "Neujahr 2027: Deutschlandticket 66,80 €, höhere Zuzahlungen, Altersvorsorgedepot",
           "text": "Zum Jahreswechsel steigt das Deutschlandticket von 63 auf 66,80 Euro, gesetzliche Zuzahlungen für Arzneimittel und Klinikaufenthalte klettern laut Berichten um 50 %. Das Altersvorsorgedepot ersetzt für Neuverträge die Riester-Rente; die Tabaksteuer steigt.",
           "src": [
@@ -864,7 +923,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-29",
-          "today": true,
           "title": "Start des Feuerwerkverkaufs: lange Schlangen, erste Unfälle, Zoll-Funde an der Grenze",
           "text": "In Lübeck und Weinstadt kam es bereits zu Zwischenfällen. Die niederländische Polizei beschlagnahmte an der Grenze über 600 kg Böller; Berlin setzt 4.000 Polizisten ein und weist nur drei Verbotszonen aus.",
           "src": [
