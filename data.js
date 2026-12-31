@@ -1,15 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-30T19:05:00+01:00",
+  "updated": "2026-12-31T01:10:11+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-30",
-      "title": "Fischer: Frist der technischen Runde",
-      "note": "Streik für 5.1. angedroht",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2026-12-30T20:15:00+01:00",
@@ -96,7 +89,7 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2027-01-02",
-      "title": "Neue Sitzungsperiode der Asamblea Nacional beginnt",
+      "title": "Neue Sitzungsperiode der Asamblea: Rede Mulinos zur Lage der Nation",
       "note": "Wahlrechtsreformen als Schwerpunkt",
       "allDay": true
     },
@@ -105,6 +98,13 @@ window.BRIEFING_DATA = {
       "start": "2027-01-03",
       "title": "Darts-WM: Finale",
       "note": "Ally Pally, London",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-03",
+      "title": "Windwarnung des IMHPA endet",
+      "note": "Böen über 70 km/h im Bergland möglich",
       "allDay": true
     },
     {
@@ -154,39 +154,198 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mulino bei Trump in Mar-a-Lago, 1 Mrd. US-$ für die CSS, Deponiebrand Penonomé, MERS-Wachsamkeit",
+      "tagline": "Martinelli im Odebrecht-Fall verurteilt, 5 % Wachstum, Windwarnung zum Jahreswechsel",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-29T19:10:22-05:00",
+      "updated": "2026-12-30T19:10:11-05:00",
       "lead": {
-        "title": "Mulino reist trotz Kuba-Krise zum „Escudo de las Américas“-Dinner",
-        "text": "Im Zeichen des US-Schlags gegen Kuba nahm Präsident Mulino am Abendessen der Schutzschild-Allianz in Mar-a-Lago teil und bot Panamá als Verhandlungsort für USA und Kuba an. Daheim überwies der Staat über eine Milliarde US-$ an die Sozialversicherung CSS, während ein Deponiebrand in Penonomé die Feuerwehr stundenlang band."
+        "title": "Martinelli im Odebrecht-Prozess zu zehn Jahren Haft verurteilt",
+        "text": "Ein Gericht verurteilte Ex-Präsident Ricardo Martinelli wegen Geldwäsche im Odebrecht-Fall zu 120 Monaten Haft und gut 11 Mio. US-$ Geldstrafe; unter den elf Verurteilten sind auch frühere Minister. Mulino zog zugleich eine positive Jahresbilanz mit 5 % Wachstum und stellte Trumps Kanal-Darstellung richtig."
       },
       "stats": [
         {
-          "label": "CSS-Überweisung",
-          "value": "1.004,64 Mio. US-$",
-          "detail": "Rentenfonds, Gesetz 462/2025"
+          "label": "Urteil Martinelli",
+          "value": "120 Monate",
+          "detail": "Odebrecht, 11 Verurteilte, 11 Freisprüche"
         },
         {
-          "label": "Escudo de las Américas",
-          "value": "19 Länder",
-          "detail": "Dinner 18 Uhr in Mar-a-Lago"
+          "label": "BIP-Wachstum 2026",
+          "value": "ca. 5 %",
+          "detail": "Arbeitslosigkeit 4,4 %"
         },
         {
-          "label": "Deponiebrand Penonomé",
-          "value": "> 12 Stunden",
-          "detail": "Feuerwehr im Dauereinsatz"
+          "label": "Drogenfunde 2026",
+          "value": "> 95 t",
+          "detail": "Wert rund 2,7 Mrd. US-$"
         }
       ],
       "items": [
         {
           "cat": "pol",
+          "title": "Ex-Präsident Martinelli im Odebrecht-Fall zu 120 Monaten Haft verurteilt",
+          "text": "Eine Richterin sprach Ricardo Martinelli wegen Geldwäsche schuldig und verhängte 120 Monate Haft plus rund 11,25 Mio. US-$ Geldstrafe; elf Angeklagte wurden verurteilt, elf freigesprochen. Das Urteil ist anfechtbar.",
+          "src": [
+            {
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/panama/nacionales/caso-odebrecht-jueza-condena-a-ricardo-martinelli-a-120-meses-DO28263220"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/30/el-expresidente-martinelli-es-declarado-culpable-por-el-caso-odebrecht-en-panama/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "pol",
+          "title": "Mulino korrigiert Trump: Kanal wurde verhandelt, nicht für einen Dollar gekauft",
+          "text": "Präsident Mulino widersprach Trumps Aussage zum Kanal und betonte, der Kanal sei panamaisch und bleibe es.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/30/mulino-corrige-a-trump-no-lograron-el-canal-de-panama-pagando-1-dolar-sino-negociando/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "pol",
+          "title": "Mulino hält am 2. Januar die Rede zur Lage der Nation",
+          "text": "Zum Beginn der neuen Sitzungsperiode spricht der Präsident am Samstag vor der Asamblea Nacional.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "eco",
+          "title": "Mulino erwartet 5 % Wachstum zum Jahresabschluss",
+          "text": "Der Präsident nannte zudem eine Arbeitslosenquote von 4,4 % und bezeichnete die Sicherheit weiter als größte Herausforderung seiner Regierung.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/30/el-presidente-de-panama-preve-un-crecimiento-economico-del-5-para-el-cierre-del-ano/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "eco",
+          "title": "Kanal: Behörde plant 34 Transits täglich, Tiefgang bis 44 Fuß",
+          "text": "Nach dem trockensten November der Geschichte erholten sich die Wasserreserven im Dezember teilweise; eine Senkung auf 32 Transits bleibt wegen der Unsicherheit möglich.",
+          "src": [
+            {
+              "n": "PortalPortuario",
+              "u": "https://portalportuario.cl/canal-de-panama-preve-mantener-34-transitos-diarios-y-reducir-calado-a-44-pies/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "eco",
+          "title": "Copa Airlines nimmt Flüge von und nach Kuba wieder auf",
+          "text": "Ab dem 30. Dezember fliegt Copa wieder nach Kuba, zunächst nur tagsüber.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "IMHPA warnt vor starken Winden zum Jahreswechsel",
+          "text": "Die Vigilanzwarnung gilt bis Sonntag, in Bergregionen sind Böen über 70 km/h möglich; ab dem 31. Dezember soll der Wind deutlich zunehmen.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/clima-panama-imhpa-advierte-fuertes-vientos-las-fiestas-ano-nuevo-2027-n6102764"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "2026 fast 600 Tötungsdelikte in Panamá",
+          "text": "Das Jahr dürfte laut Telemetro mit rund 600 Morden enden.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/panama-registra-cerca-600-homicidios-el-2026-n6102665"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "Über 95 Tonnen Drogen 2026 beschlagnahmt, Wert 2,7 Mrd. US-$",
+          "text": "Sicherheitsminister Ábrego nannte 95.158 Pakete, darunter 58.610 Kokain; Panamá lobte die Zusammenarbeit mit El Salvador.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/america/agencias/2026/12/30/panama-incauta-mas-de-95-toneladas-de-droga-en-2026-valorada-en-2700-millones-de-dolares/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "Festnahme wegen mutmaßlichen Waffenschmuggels aus den USA",
+          "text": "Eine Frau wurde in der Hauptstadt im Zusammenhang mit Waffen- und Sprengstoffsendungen festgenommen, so die Staatsanwaltschaft.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/30/detienen-a-mujer-en-panama-por-presunto-trafico-de-armas-desde-estados-unidos/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "Ciudad Judicial soll 15 Mio. US-$ Miete pro Jahr sparen",
+          "text": "Der Komplex für 15 Dienststellen entsteht auf zehn Hektar in Curundú.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/30/en-panama-la-ciudad-judicial-apunta-a-ahorrar-usd-15-millones-anuales-en-alquileres/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "soc",
+          "title": "Publio De Gracia bleibt in vorläufiger Haft",
+          "text": "Der frühere DGI-Chef bleibt weiter in Untersuchungshaft.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
+            }
+          ],
+          "date": "2026-12-30",
+          "today": true
+        },
+        {
+          "cat": "pol",
           "date": "2026-12-29",
-          "today": true,
           "title": "Mulino beim „Escudo de las Américas“-Dinner in Mar-a-Lago",
           "text": "Der Präsident nahm trotz des US-Schlags gegen Kuba an dem von Trump ausgerichteten Abendessen (18 Uhr) teil; dem Bündnis gehören 19 Länder an, mehrere der 14 eingeladenen Staatschefs fehlten. Panamá bot sein Staatsgebiet als Gastgeber für Gespräche zwischen USA und Kuba an; ein bilaterales Treffen mit Trump war nicht angekündigt.",
           "src": [
@@ -205,22 +364,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Panamá warnt UN vor militärischer Eskalation in der Karibik",
-          "text": "Laut „Entérate rápido“ mahnte Panamá bei den Vereinten Nationen vor Eskalationsrisiken; die Bischofskonferenz rief zu Solidarität mit dem kubanischen Volk auf.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-29-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-29",
-          "today": true,
           "title": "Regierung überweist 1.004,64 Mio. US-$ an die Sozialversicherung CSS",
           "text": "Der Betrag fließt in den Fonds Único Solidario zur Rentenfinanzierung (Gesetz 462 von 2025). Das Finanzministerium sagt, das Fiskalziel 2026 werde dadurch nicht gefährdet.",
           "src": [
@@ -235,35 +380,8 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Finanzministerium zahlt letzte Dezember-Gehälter, erste Digitale Fiskallotterie",
-          "text": "Die Zahlungen der zweiten Dezemberhälfte an Staatsbedienstete wurden freigegeben; zugleich war die erste Ziehung der Lotería Fiscal Digital angesetzt.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/economia"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Krypto-Markt unbekannt: Panamá bereitet sich auf Gafilat-Prüfung vor",
-          "text": "Das Land kennt nach eigenen Angaben die Größe seines Kryptowerte-Marktes nicht und bewertet die Risiken vor der Evaluierung durch die Geldwäsche-Organisation Gafilat.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/economia/panama-desconoce-el-tamano-del-mercado-de-criptoactivos-y-evalua-sus-riesgos-previo-al-examen-del-gafilat-EM28242666"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "date": "2026-12-29",
-          "today": true,
           "title": "Deponiebrand in Penonomé: Feuerwehr kämpft seit über 12 Stunden",
           "text": "Giftiger Rauch zieht über eine Fernstraße und Nachbargemeinden.",
           "src": [
@@ -276,69 +394,12 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-29",
-          "today": true,
-          "title": "Gericht verweigert Ex-DGI-Chef Publio De Gracia Hafterleichterung",
-          "text": "Die Richterin lehnte Hausarrest ab; er bleibt wegen unerklärten Vermögenszuwachses und Geldwäsche in Untersuchungshaft.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/niegan-a-ex-director-de-la-dgi-publio-de-gracia-cambio-de-medida-cautelar/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/jueza-niega-arresto-domiciliario-a-publio-de-gracia-y-mantiene-su-detencion-provisional-FM28245154"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "MERS-Alarm: Panamá hält Überwachung aufrecht, keine Fälle in Amerika",
-          "text": "Die Gesundheitsbehörden verweisen auf eine internationale Warnung; bislang sind in den Amerikas keine Fälle gemeldet.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-29-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Lebensmitteltüten für Erdbebenopfer in vier zentralen Provinzen",
-          "text": "Das IMA begann die Verteilung an Betroffene des Bebens vom 9. Oktober.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-28-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-29",
-          "today": true,
           "title": "Silvester: Stadt Panamá kündigt Kontrollen und Straßensperrungen an",
           "text": "Die Alcaldía nennt Einschränkungen für die Neujahrsfeiern; öffentliche Ämter schließen am 31. Dezember mittags, Kliniken von CSS, Minsa und IDAAN arbeiten weiter.",
           "src": [
             {
               "n": "Telemetro",
               "u": "https://telemetro.com/nacionales/oficinas-publicas-panama-horarios-atencion-y-excepciones-este-31-diciembre-n6102622"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-29",
-          "today": true,
-          "title": "Wetter: Schauer am Mittag, bis 33 °C in Panamá-Stadt",
-          "text": "Die Prognose sieht Schauer um die Mittagszeit und Höchstwerte um 33 °C.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-29-de-diciembre-de-2026/"
             }
           ]
         },
@@ -355,46 +416,6 @@ window.BRIEFING_DATA = {
             {
               "n": "La Prensa",
               "u": "https://www.prensa.com/politica/el-subsidio-al-combustible-suma-otros-30-millones-para-2027/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-28",
-          "title": "Panamá besorgt über US-Militärschlag in Havanna",
-          "text": "Die Regierung äußerte „tiefe Besorgnis“ über die Ereignisse in Havanna und rief dazu auf, Handlungen zu vermeiden, die die Spannungen verschärfen. Kuba wirft den USA eine Verletzung seiner Souveränität vor.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-28-de-diciembre-de-2026/"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-28",
-          "title": "Rund 1.000 Häftlinge kommen für Strafminderung infrage",
-          "text": "Regierungsministerin Dinoska Montalvo bestätigte, dass etwa 1.000 Insassen Kandidaten für eine Strafminderung sind; die Gefängnisbevölkerung liegt bei knapp 24.915 Personen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/28/al-menos-mil-privados-de-libertad-son-candidatos-en-panama-para-una-proxima-rebaja-de-pena/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-28",
-          "title": "Flugstreichungen nach Kuba wegen FAA-Vorgaben",
-          "text": "Am Tocumen wurden Verbindungen mit Kuba für den 28. Dezember gestrichen, nachdem die US-Luftfahrtbehörde FAA Auflagen erlassen hatte.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/28/panama-registra-cancelaciones-de-vuelos-vinculados-con-cuba-por-disposiciones-de-la-administracion-federal-de-aviacion/"
             }
           ]
         },
@@ -423,170 +444,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Metro Libre",
               "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-28-de-diciembre-de-2026-GN28168068"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-28",
-          "title": "Lkw fährt auf Bus auf: 16 Verletzte in Panamá Oeste",
-          "text": "Auf der Strecke Antón–Panamá wurden 16 Menschen verletzt, einer davon kritisch.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/28/camion-embiste-autobus-y-deja-un-saldo-de-16-heridos-y-uno-en-estado-critico-en-panama-oeste/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-28",
-          "title": "Drei Erdstöße am Montag registriert",
-          "text": "Das Geoforschungsinstitut meldete binnen 14 Stunden drei vorläufige Beben, zwei davon nahe panamaischem Gebiet.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/instituto-de-geociencias-reporta-tres-sismos-en-menos-de-14-horas-este-lunes-FK28222986"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-28",
-          "title": "IMHPA: vereinzelte Schauer, am Nachmittag Regen an der Karibik",
-          "text": "Vormittags sind Schauer in Panamá Oeste, im Norden von Coclé und im Bergland möglich, nachmittags regnet es in der Karibikregion.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/imhpa-como-estaran-las-condiciones-del-tiempo-panama-este-lunes-28-diciembre-n6102440"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-27",
-          "title": "Mulino koordiniert Hilfe für Peru, Ecuador und Paraguay",
-          "text": "Der Präsident beauftragte per Nachricht auf X das Regierungsministerium und Sinaproc, Hilfe für die von El-Niño-Überschwemmungen betroffenen Länder zu organisieren. Art und Termin der Hilfe sind noch offen; das Außenministerium sprach Paraguay zudem sein Beileid aus.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/america/agencias/2026/12/27/panama-gestionara-ayuda-para-peru-ecuador-y-paraguay-ante-emergencias-por-el-nino/"
-            },
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/panama-enviara-ayuda-humanitaria-a-peru-ecuador-y-paraguay-ante-emergencias-naturales-AI28203838"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-27",
-          "title": "Mar-a-Lago-Treffen: nur drei von 14 Staatschefs bestätigt",
-          "text": "Zum Abendessen am 29. Dezember vor dem Treffen „Escudo de las Américas“ haben bislang nur drei der 14 eingeladenen lateinamerikanischen Präsidenten zugesagt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-27",
-          "title": "Neue Regeln für Aquakultur: Konzessionen bis 20 Jahre",
-          "text": "Das Exekutivdekret 20 vom 24. Dezember regelt die Branche, mit Konzessionen bis zu 20 Jahren und zehn Jahren Karenz beim Canon, um Investitionen und Jobs anzuziehen.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/27/panama-establece-nuevas-reglas-para-la-acuicultura-con-incentivos-para-atraer-inversiones-y-generar-empleos/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-27",
-          "title": "IWF mahnt schärfere Bankenaufsicht an",
-          "text": "Der IWF sieht Risiken bei Bau-, Hypotheken- und Konsumkrediten. Laut Bankenaufsicht waren im Oktober 11,7 % des Kreditportfolios überfällig (Vorjahr 11,5 %).",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/27/el-fmi-pide-reforzar-la-vigilancia-bancaria-en-panama-ante-los-riesgos-en-construccion-hipotecas-y-prestamos-de-consumo/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-27",
-          "title": "Tourismus: 2,55 Mio. Besucher bis September (+18,7 %)",
-          "text": "Panamá empfing von Januar bis September 2.548.388 Besucher und liegt damit vor Costa Rica (2,31 Mio., +4,8 %).",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-27",
-          "title": "Kanal: Tiefgang seit heute 49 Fuß, Ziel 44 Fuß bis Mai",
-          "text": "Wegen des trockensten Novembers der Kanalgeschichte gilt ab heute 49 Fuß; die ACP schließt eine Senkung von 34 auf 32 Transits pro Tag für Januar/Februar nicht aus.",
-          "src": [
-            {
-              "n": "Hub Panamá",
-              "u": "https://www.hub.com.pa/canal-de-panama-disminuira-el-calado-hasta-49-pies-y-no-descarta-reduccion-de-transitos-diarios/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "title": "Erdbeben der Stärke 3,7 bei Macaracas – 36 Beben in einer Woche",
-          "text": "Das Geoforschungsinstitut registrierte vom 21. bis 27. Dezember 36 Beben, vor allem bei Tonosí, Macaracas, Ocú und Soná.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/27/vuelve-a-temblar-la-frontera-entre-panama-y-colombia-mientras-persiste-la-actividad-sismica-en-las-provincias-centrales/"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/temblor-panama-este-domingo-instituto-geociencias-reporta-nuevo-evento-sismico-n6102414"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "title": "Guna Yala setzt Schiffsverkehr am 27. und 28. Dezember aus",
-          "text": "Wegen schlechten Wetters ruht der See-Personen- und Frachtverkehr in den Sektoren 2, 3 und 4.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "title": "Arraiján untersagt Mahnwache zum Jahrestag des Abrisses",
-          "text": "Die Bürgermeisterin genehmigte die geplante „Vigilia Pacífica“ im Parque Mirador de las Américas nicht; sie wurde abgesagt.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-27-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-27",
-          "title": "Festnahme: Mann überfuhr Ex-Partnerin an Heiligabend",
-          "text": "Der 32-Jährige soll seine Ex-Partnerin in Panamá Este zweimal angefahren haben.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/27/detienen-en-panama-a-un-hombre-que-presuntamente-atropello-dos-veces-a-su-expareja-durante-la-nochebuena/"
             }
           ]
         },
@@ -623,82 +480,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "soc",
-          "date": "2026-12-26",
-          "title": "Weihnachten fordert drei Verkehrstote, 366 im Jahr",
-          "text": "Bei Unfällen an den Feiertagen starben drei Menschen (zwei Kollisionen, ein Fußgänger); die Jahresbilanz liegt damit bei 366 Verkehrstoten.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/"
-            },
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/26/panama-tuvo-una-navidad-entre-homicidios-accidentes-mortales-y-operativos-policiales/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-26",
-          "title": "Schusswechsel in El Chorrillo: ein Toter, zwei Polizisten verletzt",
-          "text": "Bei einer Fahrzeugkontrolle schossen Insassen eines Taxis auf Beamte; ein Verdächtiger starb, drei weitere wurden festgenommen. In Colón stieg die Zahl der Morde im Dezember auf zehn.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/26/un-muerto-y-dos-policias-heridos-saldo-de-un-intercambio-de-disparos-en-el-chorrillo-panama/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-26",
-          "title": "Neues Gesetz: Medikamente bei seltenen Krankheiten kostenlos",
-          "text": "Medikamente, Material und Hilfsmittel für Patienten mit seltenen Erkrankungen werden in öffentlichen Gesundheitseinrichtungen künftig gratis abgegeben.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/26/panama-establece-por-ley-la-gratuidad-de-los-medicamentos-para-pacientes-con-enfermedades-raras/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-25",
-          "title": "Mulino beruft Carlos Arturo Hoyos Boyd in den Vorstand von Petroterminal",
-          "text": "Der Präsident ernannte Hoyos Boyd in das Direktorium der Petroterminal de Panamá.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-25-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-24",
-          "title": "Mulino gibt fünf Gesetzentwürfe unsigniert an die Asamblea zurück",
-          "text": "Der Präsident hält die Vorhaben für verfassungswidrig und unzweckmäßig, darunter Staatshilfe für Karnevalsjuntas, Schulkantinen und -uniformen sowie die Physiotherapie-Reform. Beim Karneval stören zudem Haushaltsregeln, die Contraloría hatte Einwände.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-devuelve-cinco-proyectos-ley-sancionar-la-asamblea-nacional-cuales-son-n6102314"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-24",
-          "title": "Mulino unterzeichnet Gesetze 570, 571 und 572",
-          "text": "Die Gesetze betreffen Sozialschutz, Migrationsregeln für Sportprofis und die politisch-administrative Gliederung der zentralen Provinzen.",
-          "src": [
-            {
-              "n": "ECO TV",
-              "u": "https://www.ecotvpanama.com/politica/mulino-devuelve-sancionar-cinco-proyectos-ley-la-asamblea-nacional-inexequibles-e-inconvenientes-n6102327"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-25",
           "title": "Fischer halten an Streik am 5. Januar fest",
@@ -711,30 +492,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "eco",
-          "date": "2026-12-25",
-          "title": "DGI gibt 9 Mio. US-$ für sicherere Steuerplattformen aus",
-          "text": "Die Steuerbehörde schrieb die Modernisierung der IT-Systeme aus, in denen Daten der Steuerzahler verarbeitet werden.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/25/panama-destinara-nueve-millones-de-dolares-a-reforzar-la-seguridad-de-sus-plataformas-tributarias/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-24",
-          "title": "Warenkorb in Minisupermärkten steigt auf 368,20 US-$",
-          "text": "In der ersten Dezemberhälfte verteuerte sich der Korb vor allem durch Hähnchen und Reis um 7,73 US-$; im Supermarkt kostet er 313,20 US-$.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/canasta-basica-sube-siete-dolares-minisuper-abarroteria-primera-quincena-diciembre_1_2276636.html"
-            }
-          ]
-        },
-        {
           "cat": "spo",
           "date": "2026-12-24",
           "title": "Panamas Fußballexporte: 173 Profis im Ausland, Rang 6 von 41",
@@ -743,106 +500,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Metro Libre",
               "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-24-de-diciembre-de-2026-BO28151365"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-25",
-          "title": "Vermisste 14-Jährige und ein Mann tot in einem Auto gefunden",
-          "text": "Das am 24. Dezember vermisste Mädchen wurde in der Nacht zum Feiertag tot aufgefunden, zuvor war Amber-Alarm ausgelöst worden. Die Todesursachen waren am Morgen nicht bestätigt.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/25/navidad-de-luto-en-panama-hallan-sin-vida-a-una-adolescente-desaparecida-de-14-anos-y-a-un-hombre-dentro-de-un-vehiculo/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-25",
-          "title": "Verkehrsbilanz: 136 Festnahmen, drei Verkehrstote",
-          "text": "In 24 Stunden registrierte die Polizei 1.122 Verstöße, darunter 314 Tempo- und 18 Alkoholfälle. In Chame und La Chorrera starben zwei Motorradfahrer, auf der Boyd Roosevelt ein Fußgänger.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/25/navidad-de-luto-en-panama-hallan-sin-vida-a-una-adolescente-desaparecida-de-14-anos-y-a-un-hombre-dentro-de-un-vehiculo/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-25",
-          "title": "Hohe Gezeiten: Sinaproc-Warnung gilt bis 26. Dezember",
-          "text": "An der Pazifikküste gilt bis 23:59 Uhr am 26.12. die Warnung vor Springfluten, an der Karibik bis 27.12. vor Wind und Seegang.",
-          "src": [
-            {
-              "n": "Infobae",
-              "u": "https://www.infobae.com/panama/2026/12/23/la-influencia-de-la-luna-provocara-mareas-de-hasta-524-metros-en-el-litoral-pacifico-de-panama-durante-navidad/"
-            },
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/sinaproc-emite-aviso-preventivo-vientos-y-oleajes-el-caribe-panameno-el-27-diciembre-n6102240"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-25",
-          "title": "Gericht ordnet U-Haft für zwei Panamaer wegen Migrantenschmuggels an",
-          "text": "Die Tat soll sich am 29. November im Gebiet Tortí ereignet haben.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/tribunal-ordena-detencion-provisional-para-dos-panamenos-por-presunto-trafico-ilicito-de-migrantes/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "title": "Nochebuena: Hitze, kaum Regen, extreme UV-Strahlung",
-          "text": "IMHPA erwartet bis zu 36 °C und sehr hohe bis extreme UV-Werte; Sinaproc hielt die Hitzewarnung (gefühlt bis 42 °C) bis 20 Uhr aufrecht.",
-          "src": [
-            {
-              "n": "TVN",
-              "u": "https://www.tvn-2.com/nacionales/clima-panama-calor-radiacion-ultravioleta-pocas-lluvias-pronostico-del-clima-hoy-24-de-diciembre-de-2026_1_2276779.html"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "title": "Verkehr Richtung Landesinneres fließt, keine Spurumkehr nötig",
-          "text": "Laut Polizei war bis Mittag auf der Panamericana keine Umkehr der Fahrspuren nötig; Einsatzkräfte der Verkehrspolizei sind im Weihnachtseinsatz.",
-          "src": [
-            {
-              "n": "La Estrella de Panamá",
-              "u": "https://www.laestrella.com.pa/panama/nacional/sin-inversion-de-carriles-asi-se-encuentra-el-trafico-hacia-el-interior-este-24-de-diciembre-NN28168511"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "title": "Minsa startet Plan 2026–2030 gegen Salz und Transfette",
-          "text": "Mit Unterstützung von OPS und INCAP soll der Natriumkonsum sinken und industrielle Transfette sollen verschwinden; Grundlage ist das neue Gesetz 564.",
-          "src": [
-            {
-              "n": "PAHO/OPS",
-              "u": "https://www.paho.org/es/noticias/23-12-2026-panama-lanza-plan-accion-2026-2030-para-reducir-sodio-eliminar-grasas-trans"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2026-12-24",
-          "title": "Mides findet Sozialhilfe-Empfänger mit Taxi- und Buskonzessionen",
-          "text": "Beim ersten Datenabgleich mit der ATTT tauchten Begünstigte mit Konzessionen und bis zu vier Fahrzeugen auf; Zahlen nannte das Ministerium nicht.",
-          "src": [
-            {
-              "n": "La Prensa",
-              "u": "https://www.prensa.com/sociedad/mides-detecta-beneficiarios-de-subsidios-y-ayudas-sociales-con-cupos-de-transporte-y-hasta-cuatro-vehiculos/"
             }
           ]
         }
