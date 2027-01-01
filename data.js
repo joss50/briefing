@@ -1,7 +1,7 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2027-01-01T01:10:15+01:00",
+  "updated": "2027-01-01T19:05:00+01:00",
   "agenda": [
     {
       "country": "pa",
@@ -9,26 +9,6 @@ window.BRIEFING_DATA = {
       "title": "Oleaje-Warnung für die Karibikküste (Sinaproc)",
       "note": "Gilt bis 2.1.; stärkster Wellengang am 1./2. Januar",
       "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-31",
-      "title": "Vierschanzentournee der Frauen: Garmisch-Partenkirchen",
-      "note": "Zweite Station der Premieren-Tournee; Männer-Quali am Silvestertag",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-31",
-      "title": "Silvester: Gen-Z-Proteste und Wetter",
-      "note": "Zwölf Versammlungen angemeldet; Sturmböen an der Nordsee, Schnee ab ca. 400 m",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2026-12-31T19:15:00+01:00",
-      "title": "Neujahrsansprache von Kanzler Merz",
-      "note": "ZDF 19:15, ARD 20:10"
     },
     {
       "country": "pa",
@@ -52,24 +32,9 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2027-01-01",
-      "title": "Neujahr: Mindestlohn 14,60 €, Stromsteuersenkung, Deutschlandticket 66,80 €",
-      "note": "Tankrabatt endet; Spritpreisdeckel erst ab 6.1.",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2027-01-01",
-      "title": "Neujahrsspringen Garmisch-Partenkirchen",
-      "note": "Vierschanzentournee der Männer",
-      "allDay": true
-    },
-    {
-      "country": "de",
-      "start": "2027-01-01",
-      "title": "Darts-WM: Viertelfinale, u. a. Humphries – Gilding",
-      "note": "Ally Pally, London",
-      "allDay": true
+      "start": "2027-01-01T20:15:00+01:00",
+      "title": "Darts-WM Viertelfinale: Humphries – Gilding",
+      "note": "Anschließend 22:15 Uhr Littler – Cross; Ally Pally, London"
     },
     {
       "country": "pa",
@@ -117,7 +82,7 @@ window.BRIEFING_DATA = {
       "country": "de",
       "start": "2027-01-06",
       "title": "Spritpreisdeckel tritt in Kraft",
-      "note": "Bundesweiter Höchstpreis",
+      "note": "Bundesweiter Höchstpreis, zunächst befristet",
       "allDay": true
     },
     {
@@ -606,35 +571,116 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Merz-Neujahrsansprache, Leverkusen: Haftbefehl wegen achtfachen Mordes, DAX-Jahresplus 8,5 %, Prevc gewinnt Quali in Garmisch",
+      "tagline": "Jahreswechsel: Spritpreise +17 Cent, Mindestlohn 14,60 €, Deschwanden gewinnt Neujahrsspringen, Silvesterbilanz",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2026-12-31T19:05:00+01:00",
+      "updated": "2027-01-01T19:05:00+01:00",
       "lead": {
-        "title": "Leverkusen: Haftbefehl wegen achtfachen Mordes nach Hauseinsturz",
-        "text": "Nach dem Einsturz des Hauses in Leverkusen-Alkenrath (acht Tote) erging Haftbefehl gegen den schwer verletzten 56-jährigen Bewohner: Er soll ein Feuer gelegt und eine Explosion ausgelöst haben. Am Silvestertag standen zudem die Neujahrsansprache von Kanzler Merz mit Reformversprechen, Silvesterprotest und Böllerverbotszonen im Mittelpunkt; der DAX hatte 2026 am Vortag mit +8,5 % abgeschlossen."
+        "title": "Jahreswechsel 2027: höhere Spritpreise, neuer Mindestlohn und eine weitgehend friedliche Silvesternacht",
+        "text": "Mit dem Jahreswechsel endete der Tankrabatt: Sprit wurde laut ADAC um knapp 17 Cent je Liter teurer, zugleich gilt der Mindestlohn von 14,60 Euro. Die Silvesternacht verlief überwiegend friedlich, forderte aber zwei Tote durch Feuerwerk und 409 Festnahmen in Berlin. Am Feiertag ruhte der Börsenhandel; der DAX hatte 2026 mit rund +8,5 % abgeschlossen."
       },
       "stats": [
         {
-          "label": "DAX-Schluss 2026 (30.12.)",
-          "value": "26.585,06",
-          "detail": "Jahresplus rund 8,5 %; 31.12. kein Handel"
+          "label": "Super E10 / Diesel (ADAC, Neujahr 8:15)",
+          "value": "2,053 € / 2,256 €",
+          "detail": "Knapp 17 Cent mehr nach Ende des Tankrabatts"
         },
         {
-          "label": "Leverkusen",
-          "value": "8 Tote",
-          "detail": "Haftbefehl wegen achtfachen Mordes gegen 56-Jährigen"
+          "label": "Mindestlohn seit 1.1.",
+          "value": "14,60 €",
+          "detail": "Vorher 13,90 €; Minijob-Grenze 633 €"
         },
         {
-          "label": "Quali Garmisch",
-          "value": "Prevc 157,0",
-          "detail": "Geiger bester Deutscher auf Rang 20"
+          "label": "Neujahrsspringen Garmisch",
+          "value": "Deschwanden 151,5",
+          "detail": "Abbruch nach Durchgang 1; Wellinger bester Deutscher (7.)"
         }
       ],
       "items": [
+        {
+          "cat": "eco",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Spritpreise steigen nach Ende des Tankrabatts um knapp 17 Cent",
+          "text": "Laut ADAC kostete Super E10 am Neujahrsmorgen im Bundesschnitt 2,053 Euro, Diesel 2,256 Euro. Der geplante Spritpreisdeckel soll nach den meisten Berichten ab dem 6. Januar greifen.",
+          "src": [
+            {
+              "n": "Tagesspiegel/dpa",
+              "u": "https://www.tagesspiegel.de/wirtschaft/dpa-autofahren-teurerer-sprit-autofahrern-droht-preissprung-ab-neujahr-16465476.html"
+            },
+            {
+              "n": "netz-trends.de",
+              "u": "https://www.netz-trends.de/spritpreise-diesel-neujahr-januar-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Jahreswechsel: Mindestlohn steigt auf 14,60 Euro, Deutschlandticket kostet 66,80 Euro",
+          "text": "Seit heute gilt der höhere Mindestlohn (zuvor 13,90 Euro), die Minijob-Grenze steigt auf 633 Euro. Das Deutschlandticket wird von 63 auf 66,80 Euro teurer.",
+          "src": [
+            {
+              "n": "Bundesregierung",
+              "u": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            },
+            {
+              "n": "DATEV",
+              "u": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/Gesetzliche-Neuregelungen-im-Januar-2027"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Neujahrsspringen: Deschwanden gewinnt nach Wind-Abbruch, Wellinger Siebter",
+          "text": "In Garmisch-Partenkirchen wurde nach dem ersten Durchgang abgebrochen; Gregor Deschwanden (SUI) siegte vor Jan Hörl (AUT) und Marius Lindvik (NOR). Bester Deutscher war Andreas Wellinger auf Rang sieben, Lindvik bleibt Tourneeführender.",
+          "src": [
+            {
+              "n": "skispringen.com",
+              "u": "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/"
+            },
+            {
+              "n": "ad-hoc-news",
+              "u": "https://www.ad-hoc-news.de/politik/neujahrsspringen-garmisch-deschwanden-siegt-wellinger-wird-siebter/70717005"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Silvesternacht überwiegend friedlich, aber zwei Tote durch Feuerwerk",
+          "text": "Zwei Männer starben bei Feuerwerksunfällen in Niedersachsen und Brandenburg. Die Berliner Polizei meldet 409 Festnahmen und 28 verletzte Beamte im Silvestereinsatz.",
+          "src": [
+            {
+              "n": "taz",
+              "u": "https://taz.de/Bilanz-der-Silvesternacht/!6242338/"
+            },
+            {
+              "n": "derHauptstadtbrief",
+              "u": "https://www.derhauptstadtbrief.de/silvesternacht-in-berlin-409-festnahmen-und-28-verletzte-polizisten/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "DWD warnte an Neujahr vor Orkanböen im Schwarzwald",
+          "text": "Zum Jahreswechsel blieb es windig; in der Silvesternacht kam es laut Berichten auch zu sturmbedingten Unfällen.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten/dpa",
+              "u": "https://de.nachrichten.yahoo.com/heftige-unwetter-kalifornien-neujahrsparade-abgesagt-234249565.html"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "title": "Merz-Neujahrsansprache: Werben um Geduld bei Reformen und Zusammenhalt",
@@ -649,8 +695,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html"
             }
           ],
-          "date": "2026-12-31",
-          "today": true
+          "date": "2026-12-31"
         },
         {
           "cat": "pol",
@@ -749,26 +794,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "pol",
-          "date": "2026-12-28",
-          "title": "Bundesregierung zum US-Angriff auf Kuba: keine Erkenntnisse für Völkerrechtskonformität",
-          "text": "Regierungssprecher Kornelius mahnte, eine weitere Eskalation zu vermeiden, und verwies auf die UN-Charta. Klingbeil und Grüne sprachen von Völkerrechtsbruch, Unionspolitiker Hardt zeigte Verständnis.",
-          "src": [
-            {
-              "n": "Yahoo Nachrichten",
-              "u": "https://de.nachrichten.yahoo.com/us-angriff-kuba-scharfe-kritik-111115625.html"
-            },
-            {
-              "n": "web.de",
-              "u": "https://web.de/magazine/politik/us-politik/verletzung-voelkerrechts-aggression-reaktionen-angriff-kuba-43091960"
-            },
-            {
-              "n": "Berliner Zeitung",
-              "u": "https://www.berliner-zeitung.de/article/trump-bombt-in-havanna-und-berlin-nimmt-es-zur-kenntnis-10741068"
-            }
-          ]
-        },
-        {
           "cat": "eco",
           "date": "2026-12-30",
           "title": "DAX beendet 2026 mit Plus von rund 8,5 % bei 26.585 Punkten",
@@ -842,8 +867,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner-qualifikation-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-qualifikation-maenner-100.html"
             }
           ],
-          "date": "2026-12-31",
-          "today": true
+          "date": "2026-12-31"
         },
         {
           "cat": "spo",
@@ -914,38 +938,6 @@ window.BRIEFING_DATA = {
           ]
         },
         {
-          "cat": "spo",
-          "date": "2026-12-28",
-          "title": "Vierschanzentournee der Frauen: Kvandal gewinnt historische Premiere, Freitag Fünfte",
-          "text": "Eirin Maria Kvandal siegte in Oberstdorf mit 294,8 Punkten vor Nika Prevc und Nozomi Maruyama; beste Deutsche wurde Selina Freitag auf Rang 5.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html"
-            },
-            {
-              "n": "Sportschau",
-              "u": "https://www.sportschau.de/wintersport/skispringen/kvandal-gewinnt-auftaktspringen-in-oberstdorf,audio-vst-frauen-oberstdorf-100.html"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-28",
-          "title": "Darts-WM: Springer scheidet mit 1:4 gegen Soutar aus",
-          "text": "Alan Soutar gewann mit 99,41 Average klar; Niko Springer kam auf 87,54. Max Hopp spielt am Dienstag gegen Dave Chisnall um den Einzug ins Achtelfinale.",
-          "src": [
-            {
-              "n": "ZDFheute",
-              "u": "https://www.zdfheute.de/sport/darts-wm-runde-drei-niko-springer-ergebnis-100.html"
-            },
-            {
-              "n": "kicker",
-              "u": "https://www.kicker.de/soutar-zu-stark-springer-enttaeuscht-und-scheidet-aus-1284605/artikel"
-            }
-          ]
-        },
-        {
           "cat": "soc",
           "title": "Silvester: Feuerwerk-Verbotszonen in Berlin, Polizei stellt tonnenweise Böller sicher",
           "text": "Berlin weist Verbotszonen (u. a. Alexanderplatz) von 18 Uhr bis 6 Uhr aus; ein bundesweites Böllerverbot gibt es nicht. In Dortmund beschlagnahmte die Polizei über 81.000 illegale Böller und Raketen (über zwei Tonnen).",
@@ -959,8 +951,7 @@ window.BRIEFING_DATA = {
               "u": "https://zdfheute.de/panorama/boeller-feuerwerk-illegal-silvester-100.html"
             }
           ],
-          "date": "2026-12-31",
-          "today": true
+          "date": "2026-12-31"
         },
         {
           "cat": "soc",
