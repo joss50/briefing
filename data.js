@@ -1,41 +1,13 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2026-12-31T19:05:00+01:00",
+  "updated": "2027-01-01T01:10:15+01:00",
   "agenda": [
     {
       "country": "pa",
       "start": "2026-12-31",
-      "title": "ACP: Auswahl der Bieter für Corozal, Telfers und Gaspipeline",
-      "note": "Bis Jahresende erwartet",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "Panamá-Mandat im UN-Sicherheitsrat endet",
-      "note": "Zweijährige Mitgliedschaft 2025–2026",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "US-Lazarettschiff USNS Comfort erreicht Panamá",
-      "note": "Gesundheitsmission „Promesa Continua 2027“",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "„Las Doce“: Jahreswechsel an der Cinta Costera",
-      "note": "Veranstaltung der Stadtverwaltung",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "Öffentliche Ämter schließen mittags",
-      "note": "Silvester: Straßensperrungen der Alcaldía; Kliniken arbeiten weiter",
+      "title": "Oleaje-Warnung für die Karibikküste (Sinaproc)",
+      "note": "Gilt bis 2.1.; stärkster Wellengang am 1./2. Januar",
       "allDay": true
     },
     {
@@ -60,8 +32,14 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "pa",
+      "start": "2026-12-31T20:00:00-05:00",
+      "title": "„Las Doce“: Jahreswechsel an der Cinta Costera",
+      "note": "Gratisfest der Stadtverwaltung bis 4 Uhr, ca. 45.000 Gäste erwartet"
+    },
+    {
+      "country": "pa",
       "start": "2027-01-01",
-      "title": "Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
+      "title": "Neujahr (Feiertag); Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
       "note": "Handelskammer fordert Leitfäden",
       "allDay": true
     },
@@ -97,7 +75,7 @@ window.BRIEFING_DATA = {
       "country": "pa",
       "start": "2027-01-02",
       "title": "Neue Sitzungsperiode der Asamblea: Rede Mulinos zur Lage der Nation",
-      "note": "Wahlrechtsreformen als Schwerpunkt",
+      "note": "Verfassungsprozess und Wahlrechtsreformen erwartet",
       "allDay": true
     },
     {
@@ -112,6 +90,13 @@ window.BRIEFING_DATA = {
       "start": "2027-01-03",
       "title": "Darts-WM: Finale",
       "note": "Ally Pally, London",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-04",
+      "title": "Alexandra Marotta übernimmt kommissarisch die Steuerbehörde DGI",
+      "note": "Nachfolge des zurückgetretenen Camilo Valdés",
       "allDay": true
     },
     {
@@ -139,7 +124,7 @@ window.BRIEFING_DATA = {
       "country": "pa",
       "start": "2027-01-08",
       "title": "Neue Spritpreise und Reis-Importentscheidung",
-      "note": "Sitzung zur möglichen Reiseinfuhr 2027",
+      "note": "Preisrevision im 14-Tage-Rhythmus; Sitzung zur möglichen Reiseinfuhr 2027",
       "allDay": true
     },
     {
@@ -161,35 +146,176 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Martinelli im Odebrecht-Fall verurteilt, 5 % Wachstum, Windwarnung zum Jahreswechsel",
+      "tagline": "Mandat im UN-Sicherheitsrat endet, DGI-Chef tritt ab, Silvesterfest an der Cinta Costera",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-30T19:10:11-05:00",
+      "updated": "2026-12-31T19:10:15-05:00",
       "lead": {
-        "title": "Martinelli im Odebrecht-Prozess zu zehn Jahren Haft verurteilt",
-        "text": "Ein Gericht verurteilte Ex-Präsident Ricardo Martinelli wegen Geldwäsche im Odebrecht-Fall zu 120 Monaten Haft und gut 11 Mio. US-$ Geldstrafe; unter den elf Verurteilten sind auch frühere Minister. Mulino zog zugleich eine positive Jahresbilanz mit 5 % Wachstum und stellte Trumps Kanal-Darstellung richtig."
+        "title": "Panamá beendet sein Mandat im UN-Sicherheitsrat – Jahreswechsel mit Windwarnung und Großfest",
+        "text": "Zum 31. Dezember endete Panamás zweijährige Mitgliedschaft im UN-Sicherheitsrat; die Cancillería dankte dem Botschafter Eloy Alfaro de Alba und seinem Team und bot sich als internationaler Vermittler an. Innenpolitisch trat DGI-Chef Camilo Valdés ab, die Regierung sammelte zugleich Bilanzzahlen zur Sicherheit. Am Abend feierte die Hauptstadt an der Cinta Costera, begleitet von Hitze, Oleaje-Warnung und Mahnungen vor Pyrotechnik."
       },
       "stats": [
         {
-          "label": "Urteil Martinelli",
-          "value": "120 Monate",
-          "detail": "Odebrecht, 11 Verurteilte, 11 Freisprüche"
+          "label": "Gangstrukturen",
+          "value": "121",
+          "detail": "2026 aktiv, 2024 noch 180 (−32,8 %)"
         },
         {
-          "label": "BIP-Wachstum 2026",
-          "value": "ca. 5 %",
-          "detail": "Arbeitslosigkeit 4,4 %"
+          "label": "„Las Doce“ Cinta Costera",
+          "value": "ca. 45.000",
+          "detail": "Gäste erwartet, ab 20 Uhr mit acht Acts"
         },
         {
-          "label": "Drogenfunde 2026",
-          "value": "> 95 t",
-          "detail": "Wert rund 2,7 Mrd. US-$"
+          "label": "Kanal-Transits/Tag",
+          "value": "34",
+          "detail": "Senkung auf 32 ab Jan./Feb. 2027 möglich"
         }
       ],
       "items": [
+        {
+          "cat": "pol",
+          "date": "2026-12-31",
+          "today": true,
+          "title": "Panamá beendet Mandat im UN-Sicherheitsrat",
+          "text": "Die zweijährige Mitgliedschaft 2025–2026 endet am 31. Dezember. Die Cancillería nennt Haiti, Ukraine, Gaza und Sudan als Themen und bietet Panamá als Vermittler an.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/panama-concluye-su-mandato-en-el-consejo-de-seguridad-de-la-onu-DP28270443"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/nacionales/panama-concluye-su-mandato-en-el-consejo-de-seguridad-de-la-onu-y-agradece-a-su-equipo-diplomatico-OO28269227"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-31",
+          "today": true,
+          "title": "Minseg: Gangstrukturen um 32,8 % auf 121 gesunken",
+          "text": "Laut Sicherheitsministerium sank die Zahl identifizierter Gangstrukturen von 180 (2024) auf 121 aktive in 2026.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-31-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-31",
+          "today": true,
+          "title": "„Las Doce“: Silvesterfest mit ca. 45.000 Gästen an der Cinta Costera",
+          "text": "Die Alcaldía lädt ab 20 Uhr bis 4 Uhr zu kostenlosem Programm mit acht Künstlern und Feuerwerk; die Polizei öffnet Spurumkehr Richtung Westen am 31.12. und 1.1.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/fiesta-fin-ano-nuevo-2027-gratis-cinta-costera-alcaldia-de-panama_1_2275939.html"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-31-de-diciembre-de-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-31",
+          "today": true,
+          "title": "Pyrotechnik: Zwei Kinder verlieren Sehkraft, eines Finger",
+          "text": "Der Hospital del Niño zählt 2026 14 Feuerwerksfälle, neun im Dezember. MiAmbiente warnt zudem vor Waldbränden durch Wunschballons in der Trockenzeit.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/31/dos-ninos-pierden-la-vision-y-otro-sufrio-amputaciones-de-varios-dedos-provocados-por-el-uso-de-artefactos-pirotecnicos/"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2026/12/30/fin-de-ano-con-riesgos-globos-del-deseo-y-pirotecnia-amenazan-bosques-y-animales-silvestres-en-panama/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-31",
+          "today": true,
+          "title": "Silvester heiß und meist klar, Oleaje-Warnung an der Karibikküste",
+          "text": "Der IMHPA erwartet 31–35 °C und extreme UV-Strahlung; Sinaproc warnt bis 2. Januar vor Wellengang in der Karibik.",
+          "src": [
+            {
+              "n": "TVN",
+              "u": "https://www.tvn-2.com/nacionales/clima-panama-2026-despedira-altas-temperaturas-cielos-despejados-pronostico-del-tiempo-31-de-diciembre-de-2026_1_2277645.html"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/emiten-aviso-de-prevencion-por-oleaje-en-el-caribe-panameno-durante-el-fin-de-ano/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-30",
+          "title": "Bewegung fordert parallele Verfassunggebende Versammlung",
+          "text": "„Unidos por la Democracia“ bat Mulino in einem Schreiben vom 30.12. um eine parallele Constituyente und nationalen Dialog. Mulino will im Januar den Weg zu einer Constituyente einleiten, ohne parallele Versammlung.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/unidos-la-democracia-pide-al-presidente-mulino-convocar-una-asamblea-constituyente-paralela-n6102862"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/mulino-iniciara-en-enero-de-2027-la-ruta-hacia-una-asamblea-constituyente/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2026-12-30",
+          "title": "DGI-Chef Camilo Valdés tritt zurück, Marotta übernimmt am 4. Januar",
+          "text": "Das Finanzministerium bestätigte den Abgang; Subdirektorin Alexandra Marotta leitet die Behörde kommissarisch. Gründe nannte das MEF nicht, La Prensa verweist auf ein angespanntes Verhältnis zu Minister Chapman.",
+          "src": [
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/economia/camilo-valdes-renuncia-a-la-direccion-general-de-ingresos-confirma-fuente-del-mef/"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2026/12/alexandra-marotta-asumira-la-direccion-de-la-dgi-a-partir-del-4-de-enero/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-30",
+          "title": "Béisbol juvenil: Meister Panamá Oeste stellt Auswahl für 2027 vor",
+          "text": "Die Vaqueros stellten am 30.12. ihre Auswahl für das Turnier 2027 vor; am 31.12. stand der Jahresabschlusslauf „Ascenso al Cerro Ancón“ an. Ligaergebnisse des Tages lagen nicht vor.",
+          "src": [
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-30-de-diciembre-de-2026-MM28248589"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2026-12-30",
+          "title": "Sportjahr 2026: Bocas del Toro Béisbol-Meister, Gold bei Zentralamerikaspielen",
+          "text": "Bocas del Toro wurde nach Sieg im siebten Finalspiel gegen Chiriquí Meister im Béisbol Mayor; die Auswahl gewann Gold bei den Zentralamerika- und Karibikspielen (1:0 gegen Nicaragua).",
+          "src": [
+            {
+              "n": "RPC",
+              "u": "https://www.rpctv.com/beisbol-mayor-panama/beisbol/momentos-2026-bocas-del-toro-bicampeon-conquistar-el-beisbol-mayor-2026-n6102585"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/deportes/deporte-panameno-en-2026-los-resultados-que-marcaron-el-ano/"
+            }
+          ]
+        },
         {
           "cat": "pol",
           "title": "Ex-Präsident Martinelli im Odebrecht-Fall zu 120 Monaten Haft verurteilt",
@@ -204,8 +330,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/america/agencias/2026/12/30/el-expresidente-martinelli-es-declarado-culpable-por-el-caso-odebrecht-en-panama/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "pol",
@@ -217,8 +342,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/america/agencias/2026/12/30/mulino-corrige-a-trump-no-lograron-el-canal-de-panama-pagando-1-dolar-sino-negociando/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "pol",
@@ -230,8 +354,7 @@ window.BRIEFING_DATA = {
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "eco",
@@ -243,8 +366,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/panama/2026/12/30/el-presidente-de-panama-preve-un-crecimiento-economico-del-5-para-el-cierre-del-ano/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "eco",
@@ -256,8 +378,7 @@ window.BRIEFING_DATA = {
               "u": "https://portalportuario.cl/canal-de-panama-preve-mantener-34-transitos-diarios-y-reducir-calado-a-44-pies/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "eco",
@@ -269,8 +390,7 @@ window.BRIEFING_DATA = {
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -282,8 +402,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.telemetro.com/nacionales/clima-panama-imhpa-advierte-fuertes-vientos-las-fiestas-ano-nuevo-2027-n6102764"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -295,8 +414,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.telemetro.com/nacionales/panama-registra-cerca-600-homicidios-el-2026-n6102665"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -308,8 +426,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/america/agencias/2026/12/30/panama-incauta-mas-de-95-toneladas-de-droga-en-2026-valorada-en-2700-millones-de-dolares/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -321,8 +438,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/panama/2026/12/30/detienen-a-mujer-en-panama-por-presunto-trafico-de-armas-desde-estados-unidos/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -334,8 +450,7 @@ window.BRIEFING_DATA = {
               "u": "https://www.infobae.com/panama/2026/12/30/en-panama-la-ciudad-judicial-apunta-a-ahorrar-usd-15-millones-anuales-en-alquileres/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "soc",
@@ -347,8 +462,7 @@ window.BRIEFING_DATA = {
               "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-30-de-diciembre-de-2026/"
             }
           ],
-          "date": "2026-12-30",
-          "today": true
+          "date": "2026-12-30"
         },
         {
           "cat": "pol",
@@ -483,30 +597,6 @@ window.BRIEFING_DATA = {
             {
               "n": "MIDA",
               "u": "https://mida.gob.pa/2026/12/04/asistencia-fitosanitaria-del-mida-clave-para-el-crecimiento-de-un-34-en-la-produccion-bananera-panamena/"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-25",
-          "title": "Fischer halten an Streik am 5. Januar fest",
-          "text": "Eine technische Runde hat bis 30. Dezember Zeit, die Beschwerden über Behördenmaßnahmen zu klären.",
-          "src": [
-            {
-              "n": "Destino Panamá",
-              "u": "https://destinopanama.com.pa/2026/12/enterate-rapido-del-25-de-diciembre-de-2026/"
-            }
-          ]
-        },
-        {
-          "cat": "spo",
-          "date": "2026-12-24",
-          "title": "Panamas Fußballexporte: 173 Profis im Ausland, Rang 6 von 41",
-          "text": "Der „Caldo Deportivo“ von Metro Libre verweist auf eine Studie zu Panamas Spielern im Ausland; das Land liegt unter 41 Exportnationen auf Platz 6.",
-          "src": [
-            {
-              "n": "Metro Libre",
-              "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-24-de-diciembre-de-2026-BO28151365"
             }
           ]
         }
