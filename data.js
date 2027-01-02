@@ -1,35 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2027-01-01T19:05:00+01:00",
+  "updated": "2027-01-02T01:10:08+01:00",
   "agenda": [
-    {
-      "country": "pa",
-      "start": "2026-12-31",
-      "title": "Oleaje-Warnung für die Karibikküste (Sinaproc)",
-      "note": "Gilt bis 2.1.; stärkster Wellengang am 1./2. Januar",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2026-12-31T20:00:00-05:00",
-      "title": "„Las Doce“: Jahreswechsel an der Cinta Costera",
-      "note": "Gratisfest der Stadtverwaltung bis 4 Uhr, ca. 45.000 Gäste erwartet"
-    },
-    {
-      "country": "pa",
-      "start": "2027-01-01",
-      "title": "Neujahr (Feiertag); Substanzgesetz (Ley 526) gilt ab neuem Steuerjahr",
-      "note": "Handelskammer fordert Leitfäden",
-      "allDay": true
-    },
-    {
-      "country": "pa",
-      "start": "2027-01-01",
-      "title": "Dieselsubvention: Frist für Umschichtung",
-      "note": "Asamblea-Kommission genehmigte am 28.12. 30 Mio. US-$",
-      "allDay": true
-    },
     {
       "country": "de",
       "start": "2027-01-01T20:15:00+01:00",
@@ -39,9 +12,22 @@ window.BRIEFING_DATA = {
     {
       "country": "pa",
       "start": "2027-01-02",
-      "title": "Neue Sitzungsperiode der Asamblea: Rede Mulinos zur Lage der Nation",
-      "note": "Verfassungsprozess und Wahlrechtsreformen erwartet",
+      "title": "Mulino hält Rede zur Lage der Nation vor der Asamblea",
+      "note": "Start der 2. Sitzungsperiode bis 30.4.; Verfassungsprozess und Cobre Panamá erwartet",
       "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-02",
+      "title": "Oleaje-Warnung Karibik endet",
+      "note": "Wellen bis 2,3 m; Pazifik-Warnung bis 3.1.",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-02T20:00:00-05:00",
+      "title": "Béisbol Juvenil: Saisonstart",
+      "note": "Colón – Darién (Bula), Chiriquí – Veraguas (Serracín); Panamá Oeste – Coclé 20:30 in La Chorrera"
     },
     {
       "country": "pa",
@@ -61,7 +47,7 @@ window.BRIEFING_DATA = {
       "country": "pa",
       "start": "2027-01-04",
       "title": "Alexandra Marotta übernimmt kommissarisch die Steuerbehörde DGI",
-      "note": "Nachfolge des zurückgetretenen Camilo Valdés",
+      "note": "Nachfolge des zurückgetretenen Camilo Valdés; Sinaproc-Regenwarnung endet 23:59",
       "allDay": true
     },
     {
@@ -111,39 +97,199 @@ window.BRIEFING_DATA = {
       "id": "pa",
       "name": "Panamá",
       "short": "PA",
-      "tagline": "Mandat im UN-Sicherheitsrat endet, DGI-Chef tritt ab, Silvesterfest an der Cinta Costera",
+      "tagline": "Mulino-Rede steht bevor, Lazarettschiff Comfort verschoben, BIP +7,1 %, Kaltfront und Oleaje",
       "colors": {
         "primary": "#2f6fde",
         "secondary": "#d52b1e",
         "glow": "rgba(47,111,222,.28)"
       },
-      "updated": "2026-12-31T19:10:15-05:00",
+      "updated": "2027-01-01T19:10:08-05:00",
       "lead": {
-        "title": "Panamá beendet sein Mandat im UN-Sicherheitsrat – Jahreswechsel mit Windwarnung und Großfest",
-        "text": "Zum 31. Dezember endete Panamás zweijährige Mitgliedschaft im UN-Sicherheitsrat; die Cancillería dankte dem Botschafter Eloy Alfaro de Alba und seinem Team und bot sich als internationaler Vermittler an. Innenpolitisch trat DGI-Chef Camilo Valdés ab, die Regierung sammelte zugleich Bilanzzahlen zur Sicherheit. Am Abend feierte die Hauptstadt an der Cinta Costera, begleitet von Hitze, Oleaje-Warnung und Mahnungen vor Pyrotechnik."
+        "title": "Neujahr in Panamá: Mulino-Rede steht bevor, Besuch der USNS Comfort verschoben",
+        "text": "Am Feiertag stand die für Samstag angesetzte Rede Mulinos zur Lage der Nation vor der Asamblea im Mittelpunkt, erwartet werden Aussagen zu Verfassungsreform und Cobre Panamá. Die USA verschoben zugleich den Besuch des Lazarettschiffs USNS Comfort ohne neuen Termin. Wirtschaftlich zog das MEF mit 7,1 % BIP-Wachstum im dritten Quartal Bilanz, während Sinaproc vor Regen, Wind und Oleaje warnt."
       },
       "stats": [
         {
-          "label": "Gangstrukturen",
-          "value": "121",
-          "detail": "2026 aktiv, 2024 noch 180 (−32,8 %)"
+          "label": "BIP 3. Quartal",
+          "value": "+7,1 %",
+          "detail": "Jan.–Sept. +6,1 %; CEPAL 2027: +4,1 %"
         },
         {
-          "label": "„Las Doce“ Cinta Costera",
-          "value": "ca. 45.000",
-          "detail": "Gäste erwartet, ab 20 Uhr mit acht Acts"
+          "label": "Guardianes 2027",
+          "value": "202",
+          "detail": "Einheiten an 35 Punkten in acht Provinzen"
         },
         {
-          "label": "Kanal-Transits/Tag",
-          "value": "34",
-          "detail": "Senkung auf 32 ab Jan./Feb. 2027 möglich"
+          "label": "Super 95 bis 8.1.",
+          "value": "1,123 B/.",
+          "detail": "je Liter; Diesel 1,086"
         }
       ],
       "items": [
         {
           "cat": "pol",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "today": true,
+          "title": "Mulino hält am Samstag den Bericht zur Lage der Nation",
+          "text": "Zum Start der zweiten Sitzungsperiode (2. Januar bis 30. April) spricht der Präsident vor der Asamblea. Erwartet werden Aussagen zur Verfassungsreform und zur Zukunft der Kupfermine Cobre Panamá.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/politica/mulino-rendira-cuentas-a-la-nacion-este-2-de-enero-ante-la-asamblea-nacional-PA28286548"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2027/01/mulino-rendira-su-informe-a-la-nacion-ante-la-asamblea-este-sabado-2-de-enero/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "USA verschieben Besuch des Lazarettschiffs USNS Comfort",
+          "text": "Die US-Botschaft nennt „sich ändernde operative Erfordernisse“; einen neuen Termin gibt es noch nicht. Geplant waren kostenlose Behandlungen im Atlapa-Kongresszentrum und rund 88 Operationen an Bord.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/estados-unidos-pospone-la-visita-del-buque-hospital-usns-comfort-a-panama-DB28291460"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/estados-unidos-pospone-visita-del-buque-hospital-usns-comfort-panama-n6102886"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Chinas Botschafter besucht Darién und übergibt Spenden",
+          "text": "Zhang Xiangyan bereiste drei Distrikte und vier Corregimientos und übergab u. a. Solarpaneele, Rucksäcke und Spielzeug.",
+          "src": [
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2027/01/enterate-rapido-1-de-enero-de-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "MEF-Bilanz 2026: BIP wuchs im 3. Quartal um 7,1 %",
+          "text": "Getragen von Handel (+9,7 %) und Transport (+14,6 %) liegt das Wachstum Januar–September bei 6,1 %. Die CEPAL erwartet für 2027 und 2028 je 4,1 %; das Wachstum kommt laut Infobae bei den Löhnen noch nicht an.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/mef-presenta-balance-economico-2026-pib-crece-71-y-cepal-proyecta-41-2027-n6102827"
+            },
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2027/01/01/crecimiento-interanual-de-71-respalda-el-balance-economico-de-panama-para-2026/"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Benzinpreise bleiben bis 8. Januar unverändert niedrig",
+          "text": "Super 95 kostet 1,123 B/. je Liter, Super 91 1,009 und Diesel 1,086; die nächste Revision steht im 14-Tage-Rhythmus um den 8. Januar an.",
+          "src": [
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/navidad-2026-precios-la-gasolina-y-el-diesel-bajaran-panama-el-8-enero-2027-n6102241"
+            },
+            {
+              "n": "Metro Libre",
+              "u": "https://www.metrolibre.com/economia/precios-de-los-combustibles-bajan-desde-el-25-de-diciembre-en-panama-DO28156533"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Béisbol Juvenil 2027 startet am Samstag mit sechs Spielen",
+          "text": "Die 58. Landesmeisterschaft mit zwölf Teams läuft bis 2. März (132 Spiele Hauptrunde). Eröffnung: Panamá Oeste – Coclé in La Chorrera, dazu Colón – Darién und Chiriquí – Veraguas. Ergebnisse des 1. Januar lagen nicht vor.",
+          "src": [
+            {
+              "n": "RPC",
+              "u": "https://www.rpctv.com/beisbol-juvenil-panama/beisbol/beisbol-juvenil-2027-cuales-son-los-partidos-la-fecha-inaugural-n6102638"
+            },
+            {
+              "n": "La Prensa",
+              "u": "https://www.prensa.com/deportes/panama-oeste-y-cocle-abren-el-campeonato-nacional-de-beisbol-juvenil-2027/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Sinaproc warnt bis 4. Januar vor Regen und starkem Wind",
+          "text": "Eine Kaltfront bringt Böen von 25–60 km/h, im Bergland mehr; Erdrutsche und Flussanstiege sind möglich. Karibik-Oleaje bis 2,3 m (bis 2. Januar), Pazifik-Warnung bis 3. Januar.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/lluvias-intermitentes-en-panama-estas-son-las-zonas-bajo-aviso-de-sinaproc-DA28287895"
+            },
+            {
+              "n": "Telemetro",
+              "u": "https://www.telemetro.com/nacionales/ano-nuevo-panama-advierten-fuerte-oleaje-el-caribe-y-olas-23-metros-n6102807"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Operativ „Guardianes 2027“: 202 Einheiten an 35 Punkten",
+          "text": "Sinaproc sichert in acht Provinzen Strände und Flüsse und warnt vor Alkohol beim Baden.",
+          "src": [
+            {
+              "n": "La Estrella de Panamá",
+              "u": "https://www.laestrella.com.pa/panama/nacional/sinaproc-refuerza-la-vigilancia-en-ocho-provincias-con-el-operativo-guardianes-2027-AA28287502"
+            },
+            {
+              "n": "Destino Panamá",
+              "u": "https://destinopanama.com.pa/2027/01/sinaproc-despliega-presencia-preventiva-en-35-puntos-del-pais/"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "today": true,
+          "title": "Erster Mord 2027 in Colón in der Neujahrsnacht",
+          "text": "Ein 35-Jähriger wurde bei einer Feier in Cristóbal erschossen. Die Provinz zählte im Dezember 12 Morde.",
+          "src": [
+            {
+              "n": "Panamá América",
+              "u": "https://www.panamaamerica.com.pa/provincias/colon-se-registra-el-primer-homicidio-de-2027-durante-la-madrugada-de-ano-nuevo-en-cristobal-1284160"
+            },
+            {
+              "n": "El Siglo",
+              "u": "https://elsiglo.com.pa/cronica-roja/colon-arranco-2027-violento-mataron-a-balazos-a-un-hombre-en-ano-nuevo-LA28287286"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2026-12-31",
+          "title": "1.500 Drogenpakete in Container im Hafen von Colón beschlagnahmt",
+          "text": "Die Polizei fand die Ladung auf einer Route von Nicaragua nach Großbritannien.",
+          "src": [
+            {
+              "n": "Infobae",
+              "u": "https://www.infobae.com/panama/2027/01/01/panama-incauta-droga-en-una-ruta-de-nicaragua-a-reino-unido/"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2026-12-31",
           "title": "Panamá beendet Mandat im UN-Sicherheitsrat",
           "text": "Die zweijährige Mitgliedschaft 2025–2026 endet am 31. Dezember. Die Cancillería nennt Haiti, Ukraine, Gaza und Sudan als Themen und bietet Panamá als Vermittler an.",
           "src": [
@@ -160,7 +306,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-31",
-          "today": true,
           "title": "Minseg: Gangstrukturen um 32,8 % auf 121 gesunken",
           "text": "Laut Sicherheitsministerium sank die Zahl identifizierter Gangstrukturen von 180 (2024) auf 121 aktive in 2026.",
           "src": [
@@ -173,7 +318,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-31",
-          "today": true,
           "title": "„Las Doce“: Silvesterfest mit ca. 45.000 Gästen an der Cinta Costera",
           "text": "Die Alcaldía lädt ab 20 Uhr bis 4 Uhr zu kostenlosem Programm mit acht Künstlern und Feuerwerk; die Polizei öffnet Spurumkehr Richtung Westen am 31.12. und 1.1.",
           "src": [
@@ -190,7 +334,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-31",
-          "today": true,
           "title": "Pyrotechnik: Zwei Kinder verlieren Sehkraft, eines Finger",
           "text": "Der Hospital del Niño zählt 2026 14 Feuerwerksfälle, neun im Dezember. MiAmbiente warnt zudem vor Waldbränden durch Wunschballons in der Trockenzeit.",
           "src": [
@@ -207,7 +350,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2026-12-31",
-          "today": true,
           "title": "Silvester heiß und meist klar, Oleaje-Warnung an der Karibikküste",
           "text": "Der IMHPA erwartet 31–35 °C und extreme UV-Strahlung; Sinaproc warnt bis 2. Januar vor Wellengang in der Karibik.",
           "src": [
@@ -530,38 +672,6 @@ window.BRIEFING_DATA = {
             {
               "n": "Metro Libre",
               "u": "https://www.metrolibre.com/caldo-deportivo/caldo-deportivo-del-28-de-diciembre-de-2026-GN28168068"
-            }
-          ]
-        },
-        {
-          "cat": "pol",
-          "date": "2026-12-26",
-          "title": "Mulino schickt fünf Gesetzentwürfe zurück an die Asamblea",
-          "text": "Der Präsident gab fünf Projekte als „verfassungswidrig und unzweckmäßig“ unsigniert zurück, darunter Staatshilfe für Karnevalsvereine, die Eingliederung von Vorschuleinrichtungen ins Bildungsministerium und die Physiotherapie-Regulierung. Die Asamblea muss nun über das weitere Vorgehen entscheiden.",
-          "src": [
-            {
-              "n": "Telemetro",
-              "u": "https://www.telemetro.com/nacionales/presidente-mulino-devuelve-cinco-proyectos-ley-sancionar-la-asamblea-nacional-cuales-son-n6102314"
-            },
-            {
-              "n": "Presidencia",
-              "u": "https://www.presidencia.gob.pa/publicacion/por-inexequibles-e-inconvenientes-mulino-devuelve-proyectos-de-ley-a-la-asamblea"
-            }
-          ]
-        },
-        {
-          "cat": "eco",
-          "date": "2026-12-26",
-          "title": "Bananenexport wächst 2026 um 34 %",
-          "text": "Laut Agrarministerium MIDA stieg die exportfähige Produktion von 1,86 auf rund 2,48 Mio. Kisten. Newsroom Panama weist darauf hin, dass Zahlen aus Bocas del Toro höher liegen und die Differenz ungeklärt ist.",
-          "src": [
-            {
-              "n": "Newsroom Panama",
-              "u": "https://newsroompanama.com/2026/12/26/despite-regional-crisis-banana-exports-in-panama-grow-34/"
-            },
-            {
-              "n": "MIDA",
-              "u": "https://mida.gob.pa/2026/12/04/asistencia-fitosanitaria-del-mida-clave-para-el-crecimiento-de-un-34-en-la-produccion-bananera-panamena/"
             }
           ]
         }
