@@ -1,14 +1,8 @@
 // Inhalte des Briefings. Für ein Update nur diese Datei ersetzen.
 window.BRIEFING_DATA = {
   "owner": "",
-  "updated": "2027-01-02T01:10:08+01:00",
+  "updated": "2027-01-02T19:05:00+01:00",
   "agenda": [
-    {
-      "country": "de",
-      "start": "2027-01-01T20:15:00+01:00",
-      "title": "Darts-WM Viertelfinale: Humphries – Gilding",
-      "note": "Anschließend 22:15 Uhr Littler – Cross; Ally Pally, London"
-    },
     {
       "country": "pa",
       "start": "2027-01-02",
@@ -30,6 +24,12 @@ window.BRIEFING_DATA = {
       "note": "Colón – Darién (Bula), Chiriquí – Veraguas (Serracín); Panamá Oeste – Coclé 20:30 in La Chorrera"
     },
     {
+      "country": "de",
+      "start": "2027-01-02T20:45:00+01:00",
+      "title": "Darts-WM Halbfinale: Smith – Joyce",
+      "note": "Anschließend ca. 22:45 Uhr Littler – Humphries; Ally Pally, London"
+    },
+    {
       "country": "pa",
       "start": "2027-01-03",
       "title": "Windwarnung des IMHPA endet",
@@ -38,9 +38,15 @@ window.BRIEFING_DATA = {
     },
     {
       "country": "de",
-      "start": "2027-01-03",
+      "start": "2027-01-03T21:00:00+01:00",
       "title": "Darts-WM: Finale",
-      "note": "Ally Pally, London",
+      "note": "Ally Pally, London"
+    },
+    {
+      "country": "de",
+      "start": "2027-01-04",
+      "title": "Xetra-Handel startet ins Börsenjahr 2027",
+      "note": "DAX zuletzt bei 26.585 Punkten",
       "allDay": true
     },
     {
@@ -51,17 +57,24 @@ window.BRIEFING_DATA = {
       "allDay": true
     },
     {
-      "country": "pa",
+      "country": "de",
       "start": "2027-01-05",
-      "title": "Angedrohter Fischerstreik",
-      "note": "Falls keine Einigung erzielt wird",
+      "title": "Inflation Dezember (vorläufig)",
+      "note": "Erwartung laut Analysten ca. 2,9 %",
       "allDay": true
     },
     {
       "country": "de",
       "start": "2027-01-05",
-      "title": "Inflation Dezember (vorläufig)",
-      "note": "Erwartung laut Analysten ca. 2,9 %",
+      "title": "Vierschanzentournee: Finale in Bischofshofen",
+      "note": "Entscheidung in der Frauen-Gesamtwertung",
+      "allDay": true
+    },
+    {
+      "country": "pa",
+      "start": "2027-01-05",
+      "title": "Angedrohter Fischerstreik",
+      "note": "Falls keine Einigung erzielt wird",
       "allDay": true
     },
     {
@@ -681,39 +694,185 @@ window.BRIEFING_DATA = {
       "id": "de",
       "name": "Deutschland",
       "short": "DE",
-      "tagline": "Jahreswechsel: Spritpreise +17 Cent, Mindestlohn 14,60 €, Deschwanden gewinnt Neujahrsspringen, Silvesterbilanz",
+      "tagline": "Iran-Krise im Kabinett, Rentenstreit, DAX-Pause, Darts-Halbfinals und winterliche Glätte",
       "colors": {
         "primary": "#dd2a1b",
         "secondary": "#f2c230",
         "glow": "rgba(242,194,48,.22)"
       },
-      "updated": "2027-01-01T19:05:00+01:00",
+      "updated": "2027-01-02T19:05:00+01:00",
       "lead": {
-        "title": "Jahreswechsel 2027: höhere Spritpreise, neuer Mindestlohn und eine weitgehend friedliche Silvesternacht",
-        "text": "Mit dem Jahreswechsel endete der Tankrabatt: Sprit wurde laut ADAC um knapp 17 Cent je Liter teurer, zugleich gilt der Mindestlohn von 14,60 Euro. Die Silvesternacht verlief überwiegend friedlich, forderte aber zwei Tote durch Feuerwerk und 409 Festnahmen in Berlin. Am Feiertag ruhte der Börsenhandel; der DAX hatte 2026 mit rund +8,5 % abgeschlossen."
+        "title": "Iran-Eskalation beschäftigt die Bundesregierung",
+        "text": "Nach neuen US-israelischen Angriffen auf den Iran tagte das Sicherheitskabinett per Telefonschalte, der Krisenstab im Auswärtigen Amt kam zusammen. Die Regierung zeigte sich „sehr besorgt“ und forderte Zurückhaltung und Verhandlungen. Innenpolitisch bleibt die Koalition beim Rentenstreit zum Jahresstart festgefahren."
       },
       "stats": [
         {
-          "label": "Super E10 / Diesel (ADAC, Neujahr 8:15)",
-          "value": "2,053 € / 2,256 €",
-          "detail": "Knapp 17 Cent mehr nach Ende des Tankrabatts"
+          "label": "DAX (letzter Schluss, 30.12.)",
+          "value": "26.585",
+          "detail": "Börse geschlossen, Jahresplus 2026 ca. 8,6 %; Handel ab Montag"
         },
         {
-          "label": "Mindestlohn seit 1.1.",
-          "value": "14,60 €",
-          "detail": "Vorher 13,90 €; Minijob-Grenze 633 €"
+          "label": "Silvester Berlin",
+          "value": "409 Festnahmen",
+          "detail": "39 verletzte Einsatzkräfte; bundesweit zwei Feuerwerkstote"
         },
         {
-          "label": "Neujahrsspringen Garmisch",
-          "value": "Deschwanden 151,5",
-          "detail": "Abbruch nach Durchgang 1; Wellinger bester Deutscher (7.)"
+          "label": "Darts-WM Halbfinals",
+          "value": "ab 20:45 Uhr",
+          "detail": "Smith–Joyce, danach Littler–Humphries; Finale Sonntag 21 Uhr"
         }
       ],
       "items": [
         {
+          "cat": "pol",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Iran-Eskalation: Bundesregierung „sehr besorgt“, Sicherheitskabinett tagt",
+          "text": "Nach neuen US-israelischen Angriffen auf den Iran berief Kanzler Merz das Sicherheitskabinett zur Telefonschalte ein; Regierungssprecher Kornelius mahnte Zurückhaltung und eine rasche Rückkehr zu Verhandlungen an. Auch der Krisenstab im Auswärtigen Amt kam zusammen.",
+          "src": [
+            {
+              "n": "Yahoo Nachrichten",
+              "u": "https://de.nachrichten.yahoo.com/neuen-angriffen-usa-israels-iran-121524915.html"
+            },
+            {
+              "n": "Mannheim24",
+              "u": "https://www.mannheim24.de/politik-wirtschaft/iran-angriffe-bundesregierung-beraet-im-sicherheitskabinett-zr-94661898.html"
+            }
+          ]
+        },
+        {
+          "cat": "pol",
+          "date": "2027-01-01",
+          "title": "Koalition streitet zum Jahresstart über Rente und Einkommensteuer",
+          "text": "Der Kabinettsbeschluss zur Rente wurde ins neue Jahr verschoben; zusätzlich belasten der Streit um die Einkommensteuer und Klingbeils Reichensteuer-Pläne Schwarz-Rot. Der Bundestag tritt erst in der zweiten Januarwoche wieder zusammen.",
+          "src": [
+            {
+              "n": "WirtschaftsWoche",
+              "u": "https://www.wiwo.de/politik/deutschland/bundesregierung-2027-vor-diesen-aufgaben-steht-schwarz-rot/100272359.html"
+            },
+            {
+              "n": "Echo24",
+              "u": "https://www.echo24.de/welt/merz-2027-rente-steuern-und-wahlen-belasten-die-koalition-zr-94660706.html"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "DAX: Börse am Samstag geschlossen, Jahresstart am Montag",
+          "text": "Der letzte Schlussstand war 26.585 Punkte (30.12.), das Jahresplus 2026 betrug rund 8,6 %. Der Xetra-Handel beginnt am 4. Januar wieder; als wichtige Unterstützung gilt die Marke um 25.750 Punkte.",
+          "src": [
+            {
+              "n": "aktien.news",
+              "u": "https://www.aktien.news/dax-schliesst-2026-mit-86-prozent-plus-rally-ohne-ki-werte"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/dax-wochenausblick-4-bis-8-januar-2027"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Datenwoche: Inflation und Arbeitsmarkt zum Jahresstart",
+          "text": "Analysten erwarten für Dezember eine vorläufige Inflationsrate von rund 2,9 % und eine Arbeitslosenquote von 6,4 %. Die Institute rechnen für 2027 nur mit 0,7 bis 1,1 % Wachstum.",
+          "src": [
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/datenwoche-zum-jahresstart-inflation-arbeitsmarkt-us-jobs-was-bewegt-den-dax"
+            },
+            {
+              "n": "aktiencheck.de",
+              "u": "https://aktiencheck.de/artikel/konjunkturprognose-2027-institute-sehen-07-bis-11-wachstum-traegt-das-den-dax"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Darts-WM: Halbfinals am Abend mit Smith–Joyce und Littler–Humphries",
+          "text": "Im Alexandra Palace stehen ab 20:45 Uhr Ross Smith gegen Ryan Joyce und anschließend Luke Littler gegen Luke Humphries an; das Finale folgt am Sonntag um 21 Uhr. Littler hatte zuvor Cross geschlagen.",
+          "src": [
+            {
+              "n": "Sport1",
+              "u": "https://sport1.de/news/darts-sport/pdc-darts-wm/2027/01/darts-wm-heute-live-im-free-tv-stream-ticker-halbfinale-mit-littler-humphries-und-smith"
+            },
+            {
+              "n": "Sky Sport Austria",
+              "u": "https://www.skysportaustria.at/traum-halbfinale-fix-littler-schlaegt-cross-und-trifft-auf-humphries/"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Vierschanzentournee der Frauen: Maruyama gewinnt in Innsbruck, Scharfenberg Achte",
+          "text": "Die Japanerin Nozomi Maruyama siegte am Bergisel und liegt nur noch 3,2 Punkte hinter Spitzenreiterin Prevc; beste Deutsche wurde Anna-Fay Scharfenberg auf Rang acht. Die Entscheidung fällt am 5. Januar in Bischofshofen.",
+          "src": [
+            {
+              "n": "skispringen.com",
+              "u": "https://www.skispringen.com/vierschanzentournee-nozomi-maruyama-siegt-in-innsbruck-und-rueckt-nika-prevc-gefaehrlich-nahe/"
+            },
+            {
+              "n": "freenet",
+              "u": "https://mail.freenet.de/sport/wintersport/scharfenberg-achte-in-innsbruck-maruyama-siegt-40540204.html"
+            }
+          ]
+        },
+        {
+          "cat": "spo",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Biathlon-Staffel der Männer: Deutschland Vierter, Tschechien überrascht",
+          "text": "In Pokljuka gewann Tschechien sensationell; das DSV-Quartett um Strelow, Kaiser, Nawrath und Horn blieb als Vierter ohne Podest.",
+          "src": [
+            {
+              "n": "ZDFheute",
+              "u": "https://www.zdfheute.de/sport/wintersport/biathlon-staffel-maenner-pokljuka-ergebnis-deutschland-100.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-02",
+          "today": true,
+          "title": "Winterlich unbeständig: Glättegefahr in der Nacht zum Sonntag",
+          "text": "Der DWD warnt vor Schnee-, Graupel- und Regenschauern mit Tiefstwerten bis -4 Grad und Glätte, im Bergland fallen regional 5 bis 10 cm Neuschnee. Im Osten gab es zunächst noch stürmische Böen.",
+          "src": [
+            {
+              "n": "DWD",
+              "u": "https://www.dwd.de/DE/wetter/vorhersage_aktuell/vhs_brd_node.html"
+            },
+            {
+              "n": "ZDFheute",
+              "u": "https://zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
+            }
+          ]
+        },
+        {
+          "cat": "soc",
+          "date": "2027-01-01",
+          "title": "Silvesterbilanz: Berlin meldet 409 Festnahmen und 39 verletzte Einsatzkräfte",
+          "text": "Bundesweit starben zwei Menschen durch Feuerwerk; Einsatzkräfte wurden in mehreren Großstädten mit Pyrotechnik angegriffen, insgesamt verlief die Nacht überwiegend friedlich.",
+          "src": [
+            {
+              "n": "Berliner Zeitung",
+              "u": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669"
+            },
+            {
+              "n": "Tagesspiegel",
+              "u": "https://www.tagesspiegel.de/gesellschaft/panorama/200-festnahmen-in-berlin-pyro-angriffe-auf-sicherheitskrafte-so-lief-die-silvesternacht-in-deutschland--eine-erste-bilanz-16472270.html"
+            }
+          ]
+        },
+        {
           "cat": "eco",
           "date": "2027-01-01",
-          "today": true,
           "title": "Spritpreise steigen nach Ende des Tankrabatts um knapp 17 Cent",
           "text": "Laut ADAC kostete Super E10 am Neujahrsmorgen im Bundesschnitt 2,053 Euro, Diesel 2,256 Euro. Der geplante Spritpreisdeckel soll nach den meisten Berichten ab dem 6. Januar greifen.",
           "src": [
@@ -730,7 +889,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "eco",
           "date": "2027-01-01",
-          "today": true,
           "title": "Jahreswechsel: Mindestlohn steigt auf 14,60 Euro, Deutschlandticket kostet 66,80 Euro",
           "text": "Seit heute gilt der höhere Mindestlohn (zuvor 13,90 Euro), die Minijob-Grenze steigt auf 633 Euro. Das Deutschlandticket wird von 63 auf 66,80 Euro teurer.",
           "src": [
@@ -747,7 +905,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "spo",
           "date": "2027-01-01",
-          "today": true,
           "title": "Neujahrsspringen: Deschwanden gewinnt nach Wind-Abbruch, Wellinger Siebter",
           "text": "In Garmisch-Partenkirchen wurde nach dem ersten Durchgang abgebrochen; Gregor Deschwanden (SUI) siegte vor Jan Hörl (AUT) und Marius Lindvik (NOR). Bester Deutscher war Andreas Wellinger auf Rang sieben, Lindvik bleibt Tourneeführender.",
           "src": [
@@ -764,24 +921,6 @@ window.BRIEFING_DATA = {
         {
           "cat": "soc",
           "date": "2027-01-01",
-          "today": true,
-          "title": "Silvesternacht überwiegend friedlich, aber zwei Tote durch Feuerwerk",
-          "text": "Zwei Männer starben bei Feuerwerksunfällen in Niedersachsen und Brandenburg. Die Berliner Polizei meldet 409 Festnahmen und 28 verletzte Beamte im Silvestereinsatz.",
-          "src": [
-            {
-              "n": "taz",
-              "u": "https://taz.de/Bilanz-der-Silvesternacht/!6242338/"
-            },
-            {
-              "n": "derHauptstadtbrief",
-              "u": "https://www.derhauptstadtbrief.de/silvesternacht-in-berlin-409-festnahmen-und-28-verletzte-polizisten/"
-            }
-          ]
-        },
-        {
-          "cat": "soc",
-          "date": "2027-01-01",
-          "today": true,
           "title": "DWD warnte an Neujahr vor Orkanböen im Schwarzwald",
           "text": "Zum Jahreswechsel blieb es windig; in der Silvesternacht kam es laut Berichten auch zu sturmbedingten Unfällen.",
           "src": [
